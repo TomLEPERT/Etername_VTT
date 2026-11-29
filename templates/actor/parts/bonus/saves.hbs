@@ -1,0 +1,10 @@
+<section class="bonus-pane" data-bonus-panel="saves" hidden>
+  <header class="bonus-pane-heading"><div><h3>{{localize "ETERN.BONUSES.SAVES_TITLE"}}</h3></div></header>
+  <div class="bonus-save-grid">
+  {{#each system.saves as |save key|}}
+    <label class="bonus-save-field"><span>{{localize (lookup ../saveLabelKeys key)}}</span>
+      <input type="number" name="system.bonuses.saves.{{key}}" value="{{lookup ../system.bonuses.saves key}}" step="1">
+    </label>
+  {{/each}}
+  </div>
+</section>

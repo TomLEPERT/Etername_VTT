@@ -1,0 +1,32 @@
+/** Onglet Métiers — cartes parchemin et encadrements de la fiche Etern’Âme. */
+.etername-sheet .et-professions-panel { padding: 14px; color: #30291f; }
+.etername-sheet .et-professions-title { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 13px 17px; border: 2px solid #453d34; border-radius: 12px; background: #dcd8d0; margin-bottom: 14px; }
+.etername-sheet .et-professions-title h2 { color: #30281f; margin: 2px 0; font-size: 1.4rem; }
+.etername-sheet .et-professions-title p { margin: 0; color: #5d5143; font-size: .88rem; }
+.etername-sheet .et-professions-kicker { color: #6f4e2d; text-transform: uppercase; font-size: .74rem; font-weight: 900; letter-spacing: .09em; }
+.etername-sheet .et-profession-drop { padding: 13px 16px; color: #65523e; background: #eae3d6; border: 2px dashed #9d8569; border-radius: 10px; margin-bottom: 14px; text-align: center; font-weight: 750; }
+.etername-sheet .et-profession-dragover .et-profession-drop { background: #f9ebce; border-color: #af6a24; }
+.etername-sheet .et-profession-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+.etername-sheet .et-profession-card { background: #dfdbd4; border: 2px solid #443b31; border-radius: 12px; padding: 12px; min-width: 0; }
+.etername-sheet .et-profession-card.is-empty { border-style: dashed; opacity: .85; min-height: 120px; }
+.etername-sheet .et-profession-card-head { display: flex; align-items: center; gap: 9px; padding-bottom: 9px; border-bottom: 1px solid #9d9080; }
+.etername-sheet .et-profession-card-head img { border: 1px solid #766859; border-radius: 7px; object-fit: cover; background: #eee9df; }
+.etername-sheet .et-profession-card-head h3 { color: #332a20; font-size: 1.2rem; margin: 0; }
+.etername-sheet .et-profession-card-head small { color: #64513f; }
+.etername-sheet .et-profession-head-label { flex: 1; min-width: 0; }
+.etername-sheet .et-profession-number { display: inline-flex; align-items: center; justify-content: center; background: #4b3d31; color: #fff4dc; border-radius: 50%; min-width: 26px; height: 26px; font-weight: 900; }
+.etername-sheet .et-profession-card-head > strong { color: #4b3d31; }
+.etername-sheet .et-profession-card-head button, .etername-sheet .et-profession-component button { width: 30px; height: 30px; color: #44352a; background: #e9ddcb; border: 1px solid #a4937f; border-radius: 6px; flex-shrink: 0; }
+.etername-sheet .et-profession-description { color: #493d32; line-height: 1.5; margin: 12px 2px; white-space: pre-line; }
+.etername-sheet .et-profession-section { margin-top: 8px; background: #f3eee5; border: 1px solid #b7a996; border-radius: 8px; overflow: hidden; }
+.etername-sheet .et-profession-section summary { padding: 9px 12px; color: #3b3026; background: #e7ddcf; font-weight: 900; cursor: pointer; }
+.etername-sheet .et-profession-section summary span { margin-left: 8px; color: #795b39; }
+.etername-sheet .et-profession-component { border-top: 1px solid #c1b5a5; padding: 10px 12px; }
+.etername-sheet .et-profession-component-top { display: flex; align-items: center; gap: 7px; }
+.etername-sheet .et-profession-component-top strong { flex: 1; color: #3b2c20; }
+.etername-sheet .et-profession-component-top span { color: #705234; font-weight: 850; white-space: nowrap; }
+.etername-sheet .et-profession-component p { margin: 5px 0 0; white-space: pre-line; line-height: 1.45; color: #51463a; }
+.etername-sheet .et-profession-owned { background: #ddd8cf; border: 1px solid #5d4d3b; border-radius: 10px; margin-top: 16px; padding: 12px; }
+.etername-sheet .et-profession-owned h3 { color: #392c20; }
+.etername-sheet .et-profession-owned button { width: auto; display: inline-flex; align-items: center; gap: 8px; margin: 3px; padding: 6px 10px; border: 1px solid #9f8d74; background: #eee6d8; color: #43372c; }
+@media (max-width: 850px) { .etername-sheet .et-profession-grid { grid-template-columns: 1fr; } .etername-sheet .et-professions-title { flex-direction: column; align-items: start; } }

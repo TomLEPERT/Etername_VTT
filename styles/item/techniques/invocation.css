@@ -1,0 +1,53 @@
+.etername-item-sheet .invocation-attribute-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--etern-space-md);
+}
+
+.etername-item-sheet .invocation-attribute-card {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: var(--etern-space-md);
+  align-items: center;
+  padding: var(--etern-space-md) 12px;
+  border-radius: var(--etern-radius-xl);
+  border: 1px solid rgba(67, 56, 44, 0.16);
+  background: rgba(255, 255, 255, 0.74);
+}
+
+.etername-item-sheet .invocation-attribute-card--error {
+  border-color: rgba(148, 35, 35, 0.28);
+  background: rgba(148, 35, 35, 0.08);
+}
+
+.etername-item-sheet .invocation-attribute-card__abbr {
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.etername-item-sheet .invocation-attribute-card__label {
+  min-width: 0;
+}
+
+.etername-item-sheet .invocation-attribute-card input {
+  width: 76px;
+}
+
+/* Invocation : titre et action de puissance bien séparés sur le parchemin. */
+.etername-item-sheet.invocation-sheet .invocation-power-boon-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.etername-item-sheet.invocation-sheet .et-parchment-body .invocation-power-boon-head h3 {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+}
+.etername-item-sheet.invocation-sheet .invocation-power-boon-head .sheet-action-button {
+  flex: 0 0 auto;
+  width: auto;
+  margin-left: auto;
+}

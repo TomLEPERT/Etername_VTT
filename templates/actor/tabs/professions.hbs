@@ -1,0 +1,55 @@
+{{!-- Les métiers sélectionnés utilisent les deux emplacements existants. --}}
+<section class="et-professions-panel" data-profession-dropzone>
+  <header class="et-professions-title">
+    <div><span class="et-professions-kicker">ETERN’ÂME · {{localize 'ETERN.TAB.PROFESSIONS'}}</span>
+      <h2>{{localize 'ETERN.PROFESSION_UI.TITLE'}}</h2></div>
+    <p>{{localize 'ETERN.PROFESSION_UI.SUBTITLE'}}</p>
+  </header>
+  <div class="et-profession-drop" data-profession-drop-hint>
+    <i class="fas fa-book-open" aria-hidden="true"></i> {{localize 'ETERN.PROFESSION_UI.DROP'}}
+  </div>
+  <div class="et-profession-grid">
+    {{#each professionsTab.slots as |profession|}}
+      <section class="et-profession-card {{#if profession.empty}}is-empty{{/if}}">
+        <header class="et-profession-card-head">
+          <span class="et-profession-number">{{profession.index}}</span>
+          {{#if profession.empty}}
+            <strong>{{localize 'ETERN.PROFESSION_UI.EMPTY_SLOT'}}</strong>
+          {{else}}
+            <img src="{{profession.img}}" alt="" width="48" height="48"/>
+            <div class="et-profession-head-label"><h3>{{profession.name}}</h3>
+              <small>{{profession.profile}}</small></div>
+            <button type="button" data-profession-action="open" data-profession-id="{{profession.id}}" title="{{localize 'ETERN.PROFESSION_UI.OPEN'}}"><i class="fas fa-arrow-up-right-from-square"></i></button>
+            {{#if profession.needsLocalCopy}}<button type="button" data-profession-action="localize" data-profession-id="{{profession.id}}" title="{{localize 'ETERN.PROFESSION_UI.LOCALIZE'}}"><i class="fas fa-copy"></i></button>{{/if}}
+            <button type="button" data-profession-action="unselect" data-profession-slot="{{profession.slot}}" title="{{localize 'ETERN.PROFESSION_UI.REMOVE'}}"><i class="fas fa-times"></i></button>
+          {{/if}}
+        </header>
+        {{#unless profession.empty}}
+          <p class="et-profession-description">{{profession.description}}</p>
+          {{#each profession.sections as |section|}}
+            <details class="et-profession-section">
+              <summary>{{section.label}} <span>{{section.entries.length}}</span></summary>
+              {{#each section.entries as |entry|}}
+                <article class="et-profession-component">
+                  <div class="et-profession-component-top"><strong>{{entry.name}}</strong>
+                    <span>{{entry.xpCost}} XP</span>
+                    {{#if entry.uuid}}<button type="button" data-profession-action="component" data-profession-uuid="{{entry.uuid}}" data-profession-id="{{entry.professionId}}" title="{{localize 'ETERN.LINKED.OPEN'}}"><i class="fas fa-external-link-alt"></i></button>{{/if}}
+                  </div>
+                  <p>{{entry.description}}</p>
+                </article>
+              {{/each}}
+            </details>
+          {{/each}}
+        {{/unless}}
+      </section>
+    {{/each}}
+  </div>
+  {{#if professionsTab.available.length}}
+    <section class="et-profession-owned">
+      <h3>{{localize 'ETERN.PROFESSION_UI.UNASSIGNED'}}</h3>
+      {{#each professionsTab.available as |profession|}}
+        <button type="button" data-profession-action="select" data-profession-id="{{profession.id}}">{{profession.name}} <i class="fas fa-plus"></i></button>
+      {{/each}}
+    </section>
+  {{/if}}
+</section>

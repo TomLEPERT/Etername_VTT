@@ -1,0 +1,88 @@
+{{!-- Présentation des enchantements : aucune modification des noms de champs persistés. --}}
+<div class="et-enchant">
+  <section class="et-enchant-panel et-enchant-overview">
+    <header class="et-enchant-heading">
+      <h2>{{localize 'ETERN.ENCHANTING.OVERVIEW'}}</h2>
+      {{#if editable}}
+        <button type="button" class="et-enchant-button et-enchant-button--accent" data-action="enchantment-open-dialog">
+          <i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
+          {{localize 'ETERN.ENCHANTING.USE_CATALYST'}}
+        </button>
+      {{/if}}
+    </header>
+
+    <div class="et-enchant-summary">
+      <div class="et-enchant-summary-item">
+        <span>{{localize 'ETERN.ENCHANTING.SUMMARY.PREFIXES'}}</span>
+        <strong>{{enchantingSummary.prefixUsed}} / {{enchantingSummary.prefixMax}}</strong>
+      </div>
+      <div class="et-enchant-summary-item">
+        <span>{{localize 'ETERN.ENCHANTING.SUMMARY.SUFFIXES'}}</span>
+        <strong>{{enchantingSummary.suffixUsed}} / {{enchantingSummary.suffixMax}}</strong>
+      </div>
+      <div class="et-enchant-summary-item">
+        <span>{{localize 'ETERN.ENCHANTING.CURSES'}}</span>
+        <strong>{{enchantingSummary.curseCount}}</strong>
+      </div>
+      <div class="et-enchant-summary-item">
+        <span>{{localize 'ETERN.ENCHANTING.SUMMARY.WEIGHT'}}</span>
+        <strong>{{enchantingSummary.totalMagicWeight}}</strong>
+      </div>
+    </div>
+
+    <div class="et-enchant-fields">
+      <label class="et-enchant-field">
+        <span>{{localize 'ETERN.ENCHANTING.BASE_QUALITY.LABEL'}}</span>
+        <select name="system.enchanting.baseQuality">
+          {{#each enchantingBaseQualityChoices}}
+            <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+          {{/each}}
+        </select>
+      </label>
+      {{#if enchantingUsesCustomCapacity}}
+        <label class="et-enchant-field">
+          <span>{{localize 'ETERN.ENCHANTING.CUSTOM_PREFIX_MAX'}}</span>
+          <input type="number" name="system.enchanting.customPrefixMax" value="{{system.enchanting.customPrefixMax}}" min="0" step="1"/>
+        </label>
+        <label class="et-enchant-field">
+          <span>{{localize 'ETERN.ENCHANTING.CUSTOM_SUFFIX_MAX'}}</span>
+          <input type="number" name="system.enchanting.customSuffixMax" value="{{system.enchanting.customSuffixMax}}" min="0" step="1"/>
+        </label>
+      {{/if}}
+      <label class="et-enchant-field et-enchant-field--wide">
+        <span>{{localize 'ETERN.ENCHANTING.NOTES'}}</span>
+        <textarea name="system.enchanting.notes" rows="2">{{system.enchanting.notes}}</textarea>
+      </label>
+    </div>
+
+    {{#if enchantingDerivedSummary.extraPills.length}}
+      <div class="et-enchant-derived">
+        {{#each enchantingDerivedSummary.extraPills as |pill|}}
+          <div class="et-enchant-derived-item"><span>{{pill.label}}</span><strong>{{pill.value}}</strong></div>
+        {{/each}}
+      </div>
+    {{/if}}
+  </section>
+
+  {{#each enchantingSections as |section|}}
+    <section class="et-enchant-panel et-enchant-collection">
+      <header class="et-enchant-heading">
+        <h2>{{section.label}}</h2>
+        {{#if ../editable}}
+          <button type="button" class="et-enchant-button" data-action="enchantment-add-entry" data-entry-family="{{section.family}}" {{#if section.side}}data-entry-side="{{section.side}}"{{/if}}>
+            <i class="fas fa-plus" aria-hidden="true"></i> {{section.addLabel}}
+          </button>
+        {{/if}}
+      </header>
+      {{#if section.entries.length}}
+        <div class="enchantment-entry-list">
+          {{#each section.entries as |entry|}}
+            {{> "systems/etername/templates/item/partials/enchantment-entry-editor.hbs" entry=entry editable=../../editable}}
+          {{/each}}
+        </div>
+      {{else}}
+        <p class="et-enchant-empty">{{section.emptyLabel}}</p>
+      {{/if}}
+    </section>
+  {{/each}}
+</div>

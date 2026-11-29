@@ -1,0 +1,24 @@
+<section class="bonus-pane" data-bonus-panel="combat" hidden>
+  <header class="bonus-pane-heading"><div><h3>{{localize "ETERN.BONUSES.COMBAT_TITLE"}}</h3>
+  </div></header>
+  <div class="bonus-combat-columns">
+    <article class="bonus-subcard"><h4>{{localize "ETERN.BONUS_UI.PRECISION"}}</h4>
+      <div class="bonus-fields-grid">
+        <label><span>PRC</span><input type="number" name="system.bonuses.combat.prc" value="{{system.bonuses.combat.prc}}" step="1"></label>
+        <label><span>PRD</span><input type="number" name="system.bonuses.combat.prd" value="{{system.bonuses.combat.prd}}" step="1"></label>
+        <label><span>PRM</span><input type="number" name="system.bonuses.combat.prm" value="{{system.bonuses.combat.prm}}" step="1"></label>
+        <label class="bonus-technique-power"><span>{{localize "ETERN.CONDITIONAL_STATS.GLOBAL_POWER"}}</span><input type="number" name="system.bonuses.combat.techniquePower" value="{{system.bonuses.combat.techniquePower}}" step="1"><small>{{localize "ETERN.CONDITIONAL_STATS.GLOBAL_POWER_HELP"}}</small></label>
+ 
+      </div>
+    </article>
+    <article class="bonus-subcard bonus-subcard-damage"><h4>{{localize "ETERN.BONUS_UI.DAMAGE_TITLE"}}</h4>
+      <p>{{localize "ETERN.BONUS_UI.DAMAGE_EXPLAIN"}}</p>
+      <div class="bonus-damage-grid">
+        <label class="bonus-damage-all"><span>{{localize "ETERN.BONUS_UI.DAMAGE_ALL"}}</span><div><input type="number" name="system.bonuses.combat.damageDice.all" value="{{system.bonuses.combat.damageDice.all}}" step="1"><strong>d6</strong></div></label>
+        <label><span>{{localize "ETERN.BONUS_UI.DAMAGE_PRC"}}</span><div><input type="number" name="system.bonuses.combat.damageDice.prc" value="{{system.bonuses.combat.damageDice.prc}}" step="1"><strong>d6</strong></div></label>
+        <label><span>{{localize "ETERN.BONUS_UI.DAMAGE_PRD"}}</span><div><input type="number" name="system.bonuses.combat.damageDice.prd" value="{{system.bonuses.combat.damageDice.prd}}" step="1"><strong>d6</strong></div></label>
+        <label><span>{{localize "ETERN.BONUS_UI.DAMAGE_PRM"}}</span><div><input type="number" name="system.bonuses.combat.damageDice.prm" value="{{system.bonuses.combat.damageDice.prm}}" step="1"><strong>d6</strong></div></label>
+      </div>
+    </article>
+  </div>
+</section>

@@ -1,0 +1,35 @@
+<header class="sheet-header item-sheet-header-card">
+  <img class="profile-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" width="72" height="72">
+  <div class="header-fields"><h1><input name="name" type="text" value="{{item.name}}"></h1>
+    <span class="species-item-caption">{{localize "ETERN.SPECIES_UI.ITEM_DESCRIPTION"}}</span></div>
+</header>
+<section class="sheet-body species-item-editor">
+  <section class="sheet-card sheet-card-spacious"><h3>{{localize "ETERN.SPECIES_UI.IDENTITY"}}</h3>
+    <label>{{localize "ETERN.SPECIES_UI.CANONICAL_KEY"}}</label>
+    <select name="system.speciesKey">
+      <option value="">—</option>
+      {{#each speciesKeyChoices as |option|}}<option value="{{option.id}}" {{#if option.selected}}selected{{/if}}>{{option.name}}</option>{{/each}}
+    </select>
+    <label>{{localize "ETERN.ITEM.DESCRIPTION"}}</label><textarea name="system.description" rows="3">{{system.description}}</textarea>
+    <label>{{localize "ETERN.SPECIES_UI.ANCESTRAL"}}</label>
+    <textarea name="system.ancestralDescription" rows="5">{{system.ancestralDescription}}</textarea>
+    <label>{{localize "ETERN.SPECIES_UI.CULTURAL_REFERENCE"}}</label>
+    <textarea name="system.culturalDescription" rows="3">{{system.culturalDescription}}</textarea>
+  </section>
+  <section class="sheet-card sheet-card-spacious"><div class="species-editor-heading">
+    <h3>{{localize "ETERN.SPECIES_UI.BONUSES"}}</h3>
+    <button type="button" data-species-add-bonus>{{localize "ETERN.SPECIES_UI.ADD_BONUS"}}</button>
+  </div>
+  <p class="bonus-muted">{{localize "ETERN.SPECIES_UI.BONUS_EXPLAIN"}}</p>
+  <div class="species-bonus-editor">
+    {{#each speciesBonuses as |bonus|}}
+      <div class="species-bonus-entry">
+        <select data-species-bonus-index="{{bonus.index}}" data-species-bonus-field="targetKey">
+          {{#each bonus.targets as |option|}}<option value="{{option.key}}" {{#if option.selected}}selected{{/if}}>{{option.label}}</option>{{/each}}
+        </select>
+        <input type="number" value="{{bonus.value}}" step="1" data-species-bonus-index="{{bonus.index}}" data-species-bonus-field="value">
+        <button type="button" data-species-delete-bonus="{{bonus.index}}" aria-label="{{localize 'ETERN.SPECIES_UI.REMOVE_BONUS'}}">×</button>
+      </div>
+    {{else}}<p class="bonus-muted">{{localize "ETERN.SPECIES_UI.NO_BONUSES"}}</p>{{/each}}
+  </div></section>
+</section>

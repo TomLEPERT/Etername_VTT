@@ -1,0 +1,85 @@
+/* Technique sheet organization pass */
+.etername-item-sheet.technique-sheet .tab[data-tab="general"] {
+  gap: var(--etern-space-lg);
+}
+
+
+.etername-item-sheet.technique-sheet .builder-summary-grid--power,
+.etername-item-sheet.technique-sheet .builder-summary-grid--xp {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  margin-top: 10px;
+}
+
+.etername-item-sheet.technique-sheet .builder-summary-grid--power .builder-summary-card,
+.etername-item-sheet.technique-sheet .builder-summary-grid--xp .builder-summary-card {
+  min-height: 72px;
+}
+
+.etername-item-sheet.technique-sheet .builder-summary-card span,
+.etername-item-sheet.technique-sheet .builder-step-pill strong {
+  font-size: 1rem;
+}
+
+.etername-item-sheet.technique-sheet .builder-inline-row {
+  padding: var(--etern-space-sm) 10px;
+  border-radius: var(--etern-radius-xl);
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.etername-item-sheet.technique-sheet .builder-inline-row label {
+  font-weight: 700;
+}
+
+.etername-item-sheet.technique-sheet .builder-row--compact .builder-row-actions {
+  align-self: stretch;
+  justify-content: flex-end;
+}
+
+.etername-item-sheet.technique-sheet .builder-grid--stat-entry-expanded {
+  grid-template-columns: minmax(180px, 1.35fr) repeat(4, minmax(96px, 0.75fr));
+}
+
+.etername-item-sheet.technique-sheet .builder-grid--stat-catalog {
+  grid-template-columns: minmax(180px, 1.5fr) minmax(100px, 0.6fr) minmax(100px, 0.6fr);
+}
+
+@media (max-width: 980px) {
+  .etername-item-sheet.technique-sheet .builder-grid--stat-entry-expanded,
+  .etername-item-sheet.technique-sheet .builder-grid--stat-catalog {
+    grid-template-columns: 1fr;
+  }
+
+  .etername-item-sheet.technique-sheet .builder-row--compact .builder-row-actions {
+    justify-content: stretch;
+  }
+
+  .etername-item-sheet.technique-sheet .builder-row--compact .builder-row-actions .sheet-action-button {
+    flex: 1 1 140px;
+  }
+}
+
+/* Modificateurs de DM cumulables des techniques d'attaque. */
+.etername-item-sheet .technique-damage-modifiers__entry {
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--etern-radius-xl);
+  background: rgba(255, 255, 255, 0.035);
+}
+.etername-item-sheet .technique-damage-modifiers__header,
+.etername-item-sheet .technique-damage-modifiers__total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.etername-item-sheet .technique-damage-modifiers__header { margin-bottom: 12px; }
+.etername-item-sheet .technique-damage-modifiers__dice { display: flex; align-items: center; gap: 9px; }
+.etername-item-sheet .technique-damage-modifiers__dice input { min-width: 0; flex: 1; }
+.etername-item-sheet .technique-damage-modifiers__add { margin: 8px 0 12px; }
+.etername-item-sheet .technique-damage-modifiers__total {
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}

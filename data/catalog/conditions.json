@@ -1,0 +1,1536 @@
+[
+  {
+    "_id": "edaae7506192159e",
+    "name": "Duel",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Lorsque vous combattez une créature qui n'a attaqué et n'a été attaqué par personne d'autre que vous, votre technique obtient un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "guerrier:duelliste:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:guerrier:duelliste:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "334f3b0fd4c333c3",
+    "name": "Violence",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si un dé obtient une valeur de 6 sur un test d’attaque alors vous infligez 1 DM supplémentaire.",
+      "xpCost": 2,
+      "sourceReference": "guerrier:brute:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:guerrier:brute:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "9a4545ad8702c8f2",
+    "name": "Critique dévastateur",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous obtenez plus de 6 que des autres dés lors d’une ATC, alors les DM deviennent sans limite.\nSans limite\nLes jets sans limites permettent de lancer des dés additionnels pour chaque dé affichant la valeur maximum. Si le jet additionnel est aussi un jet maximum, alors relancez-le dès une nouvelle fois !",
+      "xpCost": 2,
+      "sourceReference": "guerrier:brute:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:guerrier:brute:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "bbde7d4545852c32",
+    "name": "Sadisme",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "A chaque fois que vous infligez l’état blessure grave à une créature, vous obtenez un bonus de 1d6 DM pour toutes vos ATC jusqu'à la fin du combat.",
+      "xpCost": 2,
+      "sourceReference": "guerrier:brute:condition:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:guerrier:brute:condition:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "0d98622ad03af421",
+    "name": "Palier",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous avez au moins atteint le palier colère, votre technique obtient un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "guerrier:berserker:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:guerrier:berserker:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "92d041b4c99f8f85",
+    "name": "Frappe sauvage",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous infligez une blessure grave, vous atteignez le palier de furie suivante.",
+      "xpCost": 4,
+      "sourceReference": "guerrier:berserker:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:guerrier:berserker:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "67f64caf6add72c4",
+    "name": "Opposition",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous réussissez une opposition, cette technique obtient un emplacement statistique cumulable.",
+      "xpCost": -1,
+      "sourceReference": "guerrier:combattant:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:guerrier:combattant:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "a8e48a8fc2d9a107",
+    "name": "Au bon moment",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si c'est la première fois que vous utilisez cette technique dans le combat, votre technique obtient un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "guerrier:combattant:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:guerrier:combattant:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "b3d28c9c1ab8539b",
+    "name": "Contre-offensive parfaite",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous réussissez une parade risquée, vous pouvez utiliser cette technique en action gratuite pour l’attaque d’opportunité.",
+      "xpCost": 6,
+      "sourceReference": "guerrier:combattant:condition:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:guerrier:combattant:condition:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "2a9bc21c8a72bc8a",
+    "name": "Supériorité",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous êtes sur une monture et que votre cible n’y est pas, alors vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "guerrier:cavalier:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:guerrier:cavalier:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "aae407d9ba8d9a6f",
+    "name": "Prise d’élan",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous avez parcouru au moins 6m en ligne droite avant d’attaquer, vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "guerrier:cavalier:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:guerrier:cavalier:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "495a777f30707bb7",
+    "name": "Cavalcade",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous avez changé de position de plus de 9m ce tour-ci, votre technique obtient un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "guerrier:cavalier:condition:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:guerrier:cavalier:condition:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "b55981fc109d211e",
+    "name": "Coopération",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Quand vous effectuez un test en coopération, vous et la créature obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "appuis:soldat:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:appuis:soldat:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "aa0f4d1c941f2c2e",
+    "name": "Soutien discipliné",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous effectuez un test en coopération et que vous êtes le soutient, alors vous octroyez un bonus d’une relance supplémentaire au leader.",
+      "xpCost": 2,
+      "sourceReference": "appuis:soldat:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:appuis:soldat:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d89f17c1eea53db4",
+    "name": "Garde",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si une créature est sous \"garde\" alors elle obtient un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "appuis:protecteur:condition:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:appuis:protecteur:condition:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "c777422361f92215",
+    "name": "Riposte",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si une créature sous \"garde\" subit une attaque et que vous utilisez votre réaction pour lui octroyer votre sauvegarde de parade, vous pouvez utiliser cette technique en action gratuite.",
+      "xpCost": 6,
+      "sourceReference": "appuis:protecteur:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:appuis:protecteur:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "58ac2b33f4e8f49c",
+    "name": "Absorption",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez absorber la valeur de votre bouclier de mana pour donner un bonus équivalent en D6 lors d’une attaque ou en soin.",
+      "xpCost": 3,
+      "sourceReference": "appuis:academique:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:appuis:academique:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "3a946aebd32a2b09",
+    "name": "Meneur d’hommes",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous effectuez cette technique en coopération et que vous êtes le leader de l’action, alors les soutient ne sont pas désavantagé sur leurs tests.",
+      "xpCost": 3,
+      "sourceReference": "appuis:stratege:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:appuis:stratege:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "107058c595a475ea",
+    "name": "Commandement tactique",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous effectuez cette technique en coopération et que vous êtes le leader de l’action, vous obtenez une relance supplémentaire.",
+      "xpCost": 1,
+      "sourceReference": "appuis:stratege:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:appuis:stratege:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "4ea7f3b0db201ff5",
+    "name": "Barde",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous êtes en train de jouer une Hymne, vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "appuis:barde:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:appuis:barde:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": "Bard"
+      }
+    }
+  },
+  {
+    "_id": "c1585f52b6e6e21e",
+    "name": "Climax",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Au début de votre tour, vous pouvez décider de doubler les effets de votre hymne. Mais celle-ci s'arrête au début de votre tour.",
+      "xpCost": 4,
+      "sourceReference": "appuis:barde:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:appuis:barde:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "93865bc45846d201",
+    "name": "Rythme entrainant",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez dépenser 3 PM au début de votre tour pour améliorer la puissance de l’hymne que vous jouez de 1. Ce cumule s'arrête si vous arrêtez de dépenser des PM pour l'améliorer ou si l’hymne s'arrête.",
+      "xpCost": 6,
+      "sourceReference": "appuis:barde:condition:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:appuis:barde:condition:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "28339fdca9863d96",
+    "name": "Marque druidique",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "En consommant une charge druidique, la technique obtient un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "disciple:druide:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:druide:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "5e0ec666b344ec6a",
+    "name": "Rage de de la nature",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "En consommant toutes vos charges druidiques, la technique obtient un emplacement de statistique par charge consommé.",
+      "xpCost": 10,
+      "sourceReference": "disciple:druide:condition:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:druide:condition:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "cb619e4adfe09c8d",
+    "name": "Symbiose spirituelle",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous êtes dans un lieu où la nature n’est pas majoritaire, vous subissez un désavantage au test de votre technique.",
+      "xpCost": -2,
+      "sourceReference": "disciple:druide:condition:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:druide:condition:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "8f142ed362825b26",
+    "name": "Affliction",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "La technique obtient un emplacement de statistique multiplié par le nombre d’état sur la créature affectée.",
+      "xpCost": 7,
+      "sourceReference": "disciple:necrorubis-lame-de-l-abime:condition:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:necrorubis-lame-de-l-abime:condition:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d7559a8da574edf5",
+    "name": "Immergé",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous êtes au moins à moitié immergé dans l’eau, votre technique obtient un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "disciple:zhalis-titan-des-profondeurs:condition:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:zhalis-titan-des-profondeurs:condition:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "2e1e91abc94ce1e3",
+    "name": "Collectionneur",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la créature/objet/connaissance intéresse Vrarrag alors vous obtenez un emplacement de statistiques.",
+      "xpCost": -2,
+      "sourceReference": "disciple:vrarrag:condition:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:vrarrag:condition:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "f38e60afc40c22b5",
+    "name": "Curiosité insatiable",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "La première fois que vous rencontrez une créature inconnue, vous obtenez un emplacement de statistique jusqu'à la fin de la scène.",
+      "xpCost": -3,
+      "sourceReference": "disciple:vrarrag:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:vrarrag:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "4c20e780e03fce3c",
+    "name": "Brûler",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la créature est dans l'état brûlure alors vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "disciple:raakareldej:condition:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:raakareldej:condition:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "4eaa20f86b3cb988",
+    "name": "Hémorragie",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la créature est dans l'état saignement, vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "disciple:raakareldej:condition:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:raakareldej:condition:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "06c5759657e4ef7c",
+    "name": "Touché de Méléora",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous effectuez une technique qui soigne une créature au contact, vous doublé la valeur du soin.",
+      "xpCost": 2,
+      "sourceReference": "disciple:meleora:condition:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:meleora:condition:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "e79519cf75fbacd3",
+    "name": "Martyr",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez cocher une case de PV pour augmenter la puissance de la technique de la valeur de la case coché.",
+      "xpCost": 4,
+      "sourceReference": "disciple:meleora:condition:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:meleora:condition:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "7fa9c15582011111",
+    "name": "Pénétration",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la technique inflige des DM de Vent, alors la créature ne peut pas utiliser sa sauvegarde d'armure ou de parade.",
+      "xpCost": 4,
+      "sourceReference": "disciple:faestarn:condition:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:faestarn:condition:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "1875922514f4262d",
+    "name": "Pari",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous faire un pari et que vous le gagnez, vous obtenez 2 emplacements de statistiques.\nEn cas d'échec, la technique subit une conséquence négative définie lors de sa création, (elle échoue, son effet est inversé, elle vous cible, son coût est doublé).",
+      "xpCost": -2,
+      "sourceReference": "disciple:exdalis:condition:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:exdalis:condition:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "f4ceea29c8a3bc5d",
+    "name": "All In",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous réussissez un pari, vous pouvez relancer un pari avec un indice empirer de 1, pour obtenir à nouveau le bonus donné par ce pari. et ceci autant de fois que vous le voulez. Si le pari échoue, la technique échoue.",
+      "xpCost": 8,
+      "sourceReference": "disciple:exdalis:condition:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:exdalis:condition:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "92f2f18f5bee7b41",
+    "name": "Pile ou face",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous faire un pari et que vous le gagnez, vous obtenez un emplacement de statistique amélioré un nombre de fois égale au nombre de réussite, et son empiré pour chaque échec.",
+      "xpCost": -2,
+      "sourceReference": "disciple:exdalis:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:exdalis:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "ed9fa8e7f09c92ab",
+    "name": "Criminel",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la cible est Hors la loi, alors vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "disciple:veritania:condition:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:veritania:condition:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "55aaea7476f7a9e8",
+    "name": "Emprisonnement",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si une créature déjà sous l'état Choc reçoit de nouveau cet état, elle est Étourdie pendant un tour à la place.",
+      "xpCost": 2,
+      "sourceReference": "disciple:veritania:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:disciple:veritania:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "e0508ee9e0c5a589",
+    "name": "Pyromanie",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la créature est dans l'état brûlure, alors vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "elementaliste:pyromancien:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:elementaliste:pyromancien:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "32efb1383f976ba7",
+    "name": "Amplification",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous avez absorbé une source de flamme pour lancer votre sort, alors vous obtenez un emplacement de statistique.",
+      "xpCost": 2,
+      "sourceReference": "elementaliste:pyromancien:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:elementaliste:pyromancien:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "b27278ae85a315b5",
+    "name": "Gel",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la créature est dans l'état gelée, alors vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "elementaliste:hydromancien:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:elementaliste:hydromancien:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "e053d73b6d84c18f",
+    "name": "Courant",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la créature est dans l'état choc, alors vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "elementaliste:electromancien:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:elementaliste:electromancien:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d664fe097ef1c327",
+    "name": "Maintient",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous canaliser un sort alors vous obtenez un emplacement de statistique.",
+      "xpCost": 3,
+      "sourceReference": "elementaliste:electromancien:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:elementaliste:electromancien:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "241bc0e101e8842a",
+    "name": "Surcharge",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "La technique consomme le Choc est inflige 2 DM de foudre à toutes les créatures dans la zone de contrôle de la créature.\nSi une créature touchée par l’explosion est dans l’état Choc elle répéter le processus.\nCette technique ne peut pas infliger l’état choc.",
+      "xpCost": 6,
+      "sourceReference": "elementaliste:electromancien:condition:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:elementaliste:electromancien:condition:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "ab52b32530a1b440",
+    "name": "Embourbé",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Une créature ralentie par cette technique perd 3m de vitesse de déplacement supplémentaire pour chaque tour supplémentaire passer ralenti.",
+      "xpCost": 3,
+      "sourceReference": "elementaliste:geomancien:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:elementaliste:geomancien:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "dd528d84a97fc37f",
+    "name": "Pénétration",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la technique inflige des DM de vent, alors la créature ne peut pas utiliser sa sauvegarde d'armure ou sa sauvegarde de parade.",
+      "xpCost": 3,
+      "sourceReference": "elementaliste:aeromancien:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:elementaliste:aeromancien:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "450a045148bd2777",
+    "name": "Source lumineuse",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Lorsque que vous lancez un sort qui fait de la lumière, vous pouvez absorber autant de source de lumière à 12m de vous, pour ajouter 1d6 DM de Feu supplémentaire par source absorbée.",
+      "xpCost": 2,
+      "sourceReference": "magicien:illusionniste:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:magicien:illusionniste:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "e66ae7533f166fc8",
+    "name": "Écho",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la technique cible une créature affectée par « Marque curative », alors réactivez l’effets de toutes les marque active.",
+      "xpCost": 6,
+      "sourceReference": "magicien:arcaniste:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:magicien:arcaniste:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "5f9899661a5f2dd1",
+    "name": "En position",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous êtes en posture de rituel, alors vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "magicien:arcaniste:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:magicien:arcaniste:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d14287bdafe51ffb",
+    "name": "Réseau",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la technique est un sceau non activé, elle s’active si un autre sceau s’active.",
+      "xpCost": 4,
+      "sourceReference": "magicien:arcaniste:condition:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:magicien:arcaniste:condition:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "7e0e97918f56c398",
+    "name": "Contrôle",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la cible est affectée par un état mental, alors la technique obtient un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "magicien:envouteur:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:magicien:envouteur:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "e9ffd3817b62b4cf",
+    "name": "Nécrose",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la cible est dans l'état nécrose, alors vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "magicien:necromancien:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:magicien:necromancien:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": "Necrosis"
+      }
+    }
+  },
+  {
+    "_id": "22efab9db37e9536",
+    "name": "Démantèlement",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez réduire en poussière autant de cadavres animés que vous le souhaitez dans un rayon de 12 m et obtenir un emplacement de statistique amélioré d’autant de cadavres pendant 3 tours.",
+      "xpCost": 3,
+      "sourceReference": "magicien:necromancien:condition:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:magicien:necromancien:condition:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "00768949e988952a",
+    "name": "Proximité",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si votre invocation est dans votre zone de contrôle alors vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "magicien:invocateur:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:magicien:invocateur:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "848d7e1d1131d8b5",
+    "name": "Soutient",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la technique inflige des DM à une créature alors vos invocations obtiennent un emplacement de statistique.",
+      "xpCost": 3,
+      "sourceReference": "magicien:invocateur:condition:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:magicien:invocateur:condition:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "49ab85e5845ac907",
+    "name": "Coordination",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si ciblez la même créature qu’une invocation, vous obtenez un emplacement de statistique.",
+      "xpCost": 3,
+      "sourceReference": "magicien:invocateur:condition:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:magicien:invocateur:condition:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "776370065d8a464c",
+    "name": "Chargé",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous avez utilisé une dose de poudre à canon, vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "ingenieur:ingenieur:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:ingenieur:ingenieur:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "743a97fee3323d14",
+    "name": "En hauteur",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous êtes en hauteur par rapport à la cible vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "rodeur:tireur:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:rodeur:tireur:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "1b6392ff188df425",
+    "name": "Tir préparé",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous ne vous êtes pas déplacer au dernier tour, vous obtenez un emplacement de statistique.",
+      "xpCost": 3,
+      "sourceReference": "rodeur:tireur:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:rodeur:tireur:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "1495d7a985854be1",
+    "name": "Traque",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la cible est isolée/proie la technique obtient un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "rodeur:chasseur:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:rodeur:chasseur:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "ae614918efb91265",
+    "name": "Contournement",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous ignore les malus liés au couvert si la cible est votre proie.",
+      "xpCost": 5,
+      "sourceReference": "rodeur:chasseur:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:rodeur:chasseur:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "90e232558a37b7f6",
+    "name": "Isolation",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la cible de la technique est isolée, alors elle ne peut pas utiliser sa sauvegarde d’esquive et de parade.",
+      "xpCost": 6,
+      "sourceReference": "rodeur:chasseur:condition:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:rodeur:chasseur:condition:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "51fc3eedc33be897",
+    "name": "Engager",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous êtes engagé avec une créature, vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "rodeur:scout:condition:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:rodeur:scout:condition:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "1da71261c9f2b4fb",
+    "name": "Coordonnée",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous effectuez une action au même moment de l'initiative ou en coopération, vous obtenez tous les deux un emplacement de statistique.",
+      "xpCost": 3,
+      "sourceReference": "rodeur:dompteur:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:rodeur:dompteur:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "33c5de3427bef93c",
+    "name": "Position d’attaque",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si votre compagnon est en position d’attaque, vous obtenez un emplacement de statistique.",
+      "xpCost": 1,
+      "sourceReference": "rodeur:dompteur:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:rodeur:dompteur:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "026bea6ef5ba23cb",
+    "name": "Position défensive",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si votre compagnon est en position de défense, vous obtenez un emplacement de statistique.",
+      "xpCost": 1,
+      "sourceReference": "rodeur:dompteur:condition:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:rodeur:dompteur:condition:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "19574fd0f7f380c1",
+    "name": "Position rapide",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si votre compagnon est en position rapide, vous obtenez un emplacement de statistique.",
+      "xpCost": 1,
+      "sourceReference": "rodeur:dompteur:condition:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:rodeur:dompteur:condition:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "5874c87ff64026ad",
+    "name": "Assaut coordonné",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous attaquez une même cible que votre compagnon dans le même tour, vous obtenez un avantage au test d’attaque.",
+      "xpCost": 4,
+      "sourceReference": "rodeur:dompteur:condition:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:rodeur:dompteur:condition:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "8da522bef9822a77",
+    "name": "Opportunité",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous êtes en situation d'avantage (numérique, dans le dos, etc..), vous pouvez effectuer une attaque d'opportunité.",
+      "xpCost": 2,
+      "sourceReference": "roublard:voleur:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:roublard:voleur:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "f752b5481e74fc60",
+    "name": "Marqué",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la cible est marquée, vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "roublard:ombre:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:roublard:ombre:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "19d33b4003cf467c",
+    "name": "Attaque surprise",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous effectuez une attaque surprise, votre technique obtient un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "roublard:assassin:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:roublard:assassin:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "72e2ce7817465331",
+    "name": "Exécution",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si la cible est vulnérable, vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "roublard:assassin:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:roublard:assassin:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "e7e6eef658f472e3",
+    "name": "Précision",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez relancer 2 dés échouez lors d’une attaque, si vous votre cible ne vous voit pas.",
+      "xpCost": 3,
+      "sourceReference": "roublard:assassin:condition:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:roublard:assassin:condition:005",
+        "origin": "guide-professions-v1",
+        "nameEn": "Accuracy"
+      }
+    }
+  },
+  {
+    "_id": "d928a8756bd99cda",
+    "name": "Dans les airs",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous êtes dans les aires alors vous ou votre technique obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "moine:ecole-du-poing-volant:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:moine:ecole-du-poing-volant:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": "Airborne"
+      }
+    }
+  },
+  {
+    "_id": "ba160027242b30c6",
+    "name": "Enchaînement",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utilisez cette technique en action non complexe, mais avec un malus de -6 en précision si est une attaque ou une difficulté augmentée de 1 si c’est un rituel.",
+      "xpCost": 3,
+      "sourceReference": "moine:ecole-du-poing-volant:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:moine:ecole-du-poing-volant:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "92c77f21cf01bb18",
+    "name": "Phase 2",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si le tatouage est en phase 2, vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "moine:ecole-des-elements:condition:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:moine:ecole-des-elements:condition:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "e3a4f2e3847e21ec",
+    "name": "Phase 4",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si le tatouage est en phase 4, vous obtenez un emplacement de statistique.",
+      "xpCost": -3,
+      "sourceReference": "moine:ecole-des-elements:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:moine:ecole-des-elements:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "fc3f6976d8a7911a",
+    "name": "KI",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous avez consommer du KI alors votre technique obtient un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "moine:ecole-du-ki:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:moine:ecole-du-ki:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "f738f54447932124",
+    "name": "Contre-attaque",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez activer la technique en action gratuite si vous annuler au moins la moitié des DM subit d’une attaque avec votre sauvegarde d’esquive ou de parade.",
+      "xpCost": 6,
+      "sourceReference": "moine:ecole-du-ki:condition:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:moine:ecole-du-ki:condition:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "36261c728cf9edd2",
+    "name": "Absorbé",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous avez absorbez un sort, vous obtenez un emplacement de statistique.",
+      "xpCost": -2,
+      "sourceReference": "moine:ecole-du-ki:condition:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:moine:ecole-du-ki:condition:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "6fa6c6e2f2fd7455",
+    "name": "Ébriété lucide",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous êtes en état d'ébriété lucide alors vous obtenez un emplacement de statistique.",
+      "xpCost": -1,
+      "sourceReference": "moine:ecole-de-l-homme-saoule:condition:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:moine:ecole-de-l-homme-saoule:condition:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "8c1a1a0856e64b95",
+    "name": "Ébriété",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous êtes en état d'ébriété alors vous obtenez un emplacement de statistique.",
+      "xpCost": -2,
+      "sourceReference": "moine:ecole-de-l-homme-saoule:condition:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:moine:ecole-de-l-homme-saoule:condition:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "0c17353d5527c310",
+    "name": "Recharge",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Condition universelle de recharge (1 utilisation). Le coût varie de -1 à -4 XP suivant la condition de recharge choisie et validée par le MJ.",
+      "xpCost": 0,
+      "sourceReference": "universal:recharge"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:universal:recharge",
+        "origin": "guide-professions-v1",
+        "nameEn": "Recharge",
+        "universal": true,
+        "descriptionEn": "Universal recharge condition (one use). Its XP discount varies from -1 to -4 depending on the recharge trigger approved by the GM."
+      }
+    }
+  },
+  {
+    "_id": "ed4f2b0a6d13a7ea",
+    "name": "Canalisation",
+    "type": "condition",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Une technique canalisée utilise une piste de progression de difficulté 5, 7 et 9. Vous consacrez toutes vos actions à la technique. À chaque objectif atteint sa puissance augmente de 2. Elle prend fin après 3 tours, en vous déplaçant ou en utilisant une réaction pour un autre but. Subir des DM impose un test de Résistance (ROB) pour la maintenir.",
+      "xpCost": 1,
+      "sourceReference": "universal:canalisation"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:condition:universal:canalisation",
+        "origin": "guide-professions-v1",
+        "nameEn": "Channeling",
+        "universal": true,
+        "descriptionEn": "A channeled technique uses progress thresholds of 5, 7 and 9. It takes all your actions. Each reached threshold increases power by 2. It ends after three turns, movement, or using a reaction for another purpose. Taking damage requires a Robustness resistance test to continue."
+      }
+    }
+  }
+]

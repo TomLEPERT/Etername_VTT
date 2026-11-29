@@ -1,0 +1,19 @@
+@import url("./sheet.css");
+@import url("./layout.css");
+@import url("./equipment.css");
+@import url("./weapon-refonte.css");
+@import url("./builder.css");
+@import url("./enchantments.css");
+@import url("./enchantment-sheet-parchment.css");
+@import url("./enchantment-dialog-parchment.css");
+@import url("./profession-builder.css");
+@import url("./techniques/index.css");
+
+@import url("./profession-linked.css");
+
+@import url("./technique-owned.css");
+
+@import url("./technique-parchment.css");
+
+@import url("./invocation-technique.css");
+@import url("./conditional-statistics.css");

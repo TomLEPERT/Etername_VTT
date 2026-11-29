@@ -1,0 +1,1670 @@
+GUERRIER
+Le guerrier est un combattant spécialisé dans le combat rapproché, maîtrisant une variété d'armes et d'armures. Il est le fer de lance des groupes, protégeant ses alliés et s'engageant vaillamment dans les mêlées.
+Caractéristique principale : FOR, AGI, ROB et AUR
+Duelliste
+Le duelliste veut qu’on se souvienne de ses victoires. Lame vive, gestes impeccables, sourire au bord du gouffre, il transforme chaque affrontement en déclaration. Qu’il combatte d’une main ou de deux, il impose son rythme, provoque son adversaire et l’attire dans un face-à-face dont nul ne sort indemne. Son nom devient une rumeur, puis une menace.
+Passif
+Esquive
+Votre sauvegarde d’esquive est améliorée de 1
+Ambidextre
+Les attaques ambidextres ne sont plus des actions complexes (C).
+Attaques ambidextres (C)
+Attaquer avec une arme dans chaque main est une action complexe (C), chacune des attaques inflige des DM normaux. Vous devez manier une arme légère dans votre main faible. Les attaques se font avec un désavantage et un malus de -3 en précision.
+Signature de maître
+Vous pouvez vous créer un nom reconnu (exemple : La lame de minuit). Un PNJ informé peut réagir différemment : crainte, admiration, défi. Un rival peut même apparaitre au cours de votre aventure. 
+Brandir votre titre vous octroi un dé supplémentaire pour les tests de caractéristique AUR et BAG, liée au social. 
+Condition
+Duel (-1 XP)
+Lorsque vous combattez une créature qui n'a attaqué et n'a été attaqué par personne d'autre que vous, votre technique obtient un emplacement de statistique. 
+Mécanique
+Le style avant tout (2 XP) 
+Vous pouvez créer une technique d’attaque qui utilise votre AUR plutôt que votre FOR ou HAB pour le jet d’attaque et le calcule de PRC ou PRD.
+
+Attaque ambidextre (2 XP)
+Vous pouvez créer des techniques autour de la règle des attaques ambidextres (C) et ou modifier son fonctionnement.
+Provocation en duel (1 XP)
+Vous pouvez créer des techniques qui utilise une piste de progression de difficulté égale à 3+ AUR/2. A chaque tour la cible effectuera un test de caractéristique RAI. Tant qu’elle n’a pas atteint l’objectif elle sera forcée de vous attaquer. 
+État
+Renversé
+Déstabiliser 
+ Brute
+La brute avance comme un mauvais présage. Sa force ne sert à briser l’élan, les os et le courage. Chaque ennemi abattu nourrit sa charge, chaque blessure infligée rend sa violence plus terrible encore. Sa seule présence fait hésiter les faibles et attire les regards des plus téméraires. Quand elle frappe, le combat cesse d’être une danse : il devient un carnage.
+Passif
+Brutalité
+Quand vous effectuez une ATC, la créature coche la case supérieure si elle utilise une sauvegarde.
+Ininterrompu
+À chaque fois que vous réduisez un adversaire à 0 PV avec une ATC, vous bénéficiez d’une action d’attaque gratuite sur un autre adversaire dans votre zone de contrôle.
+Présence
+Ce passif utilise une piste de progression d’une difficulté égale à 3 + AUR/2. Au début du combat, tous les adversaires qui vous ont à portée de vue effectue un test de caractéristique INS. Vous obtenez un emplacement de statistique face aux créatures qui n’ont pas atteint l’objectif de la piste de progression.
+A chaque tour, ils peuvent utiliser leurs actions pour faire progresser cette piste en effectuant un test de caractéristique RAI.
+Dans les scènes narrative votre présence donne un avantage pour intimider à vous et vos allier à proximité. Inversement, tenter de convaincre pacifiquement devient plus difficile : les gens vous craignent et vous infligez un désavantage pour tous les tests liés.
+Amélioration : 
+4 XP : choisissez une des option suivante (non cumulable)
+Chaque créature vous voit comme une menace bien plus grande que les autres, et vont chercher à vous attaquer en priorité tant que cela leur est possible.
+Chaque créature vous voit comme un danger mortel qu’il leur faut absolument éviter, et vont chercher à vous éviter voir à vous fuir.
+Chaque créature qui échoue ce test est tétanisée et incapable d’agir sauf pour faire progresser la piste de progression.
+Condition
+Violence (2 XP)
+Si un dé obtient une valeur de 6 sur un test d’attaque alors vous infligez 1 DM supplémentaire.
+Critique dévastateur (2 XP)
+Si vous obtenez plus de 6 que des autres dés lors d’une ATC, alors les DM deviennent sans limite.
+Sans limite
+Les jets sans limites permettent de lancer des dés additionnels pour chaque dé affichant la valeur maximum. Si le jet additionnel est aussi un jet maximum, alors relancez-le dès une nouvelle fois !
+Sadisme (2 XP)
+A chaque fois que vous infligez l’état blessure grave à une créature, vous obtenez un bonus de 1d6 DM pour toutes vos ATC jusqu'à la fin du combat. 
+Mécanique
+Attaque avec malus (2 XP) 
+Vous pouvez créer des techniques qui vous appliquent un malus de -1 à -3 en PRC, mais qui vous donne un bonus de 1 à 3 D6 DM.
+Prouesse (2 XP)
+Vous pouvez créer des techniques qui permettent d’effectuer des actions physiques hors du commun en améliorant temporairement votre FOR mais vous subissez 1 DM par point de FOR par tour.
+État
+Renversé
+Blessure grave
+
+ Berserker
+Le berserker porte la tempête sous sa peau. Chaque seconde de combat attise sa colère, chaque blessure rapproche l’instant où il cesse de lutter pour ne plus faire que ravager. Il manie l’acier trop lourd pour les autres, traverse la mêlée dans un fracas de pas et de cris, puis abat sa fureur avec une force inhumaine. Mais plus sa rage grandit, plus l’ennemi devient secondaire face au monstre qu’il libère.
+Passif
+Rage 
+Vous êtes de nature colérique, plus le temps passe, plus vous devenez enragé. Cette furie modéliser par une piste de progression de difficulté 1, 3, 5, 7 et 9 qui représente les 5 paliers de rage.
+Vous obtenez des bonus à partir du palier 1.
+Palier
+Palier 0	Progression 0	Calme
+Palier 1	Progression 1	Rogne
+Palier 2	Progression 3	Colère
+Palier 3	Progression 5	Rage
+Palier 4	Progression 7	Fureur
+Palier 5	Progression 9	Folie sanguinaire
+
+À la fin de votre tour de jeu, effectuez un test de caractéristique INS. Votre palier de rage correspond à l’objectif le plus haute atteint.
+Vous obtenez 1 de puissance supplémentaire par palier atteint.
+Si vous atteignez au moins le palier Fureur, vous devenez fou de rage et attaquer la créature la plus proche.
+Résistance naturelle
+Votre sauvegarde insensible à la douleur est améliorée de 1.
+Maniement lourd
+Vous pouvez désormais porter des armes à 2 mains avec une seule main, cependant leur prérequis est doublé. 
+Amélioration : 
+6 XP : Si vous avez au moins le double du prérequis d’une arme à 2 mains et que vous la maniez à 2 mains, alors vous obtenez cette caractéristique divisée par 2, 1d6 DM supplémentaire.
+6 XP : Si vous avez au moins le double du prérequis d’une arme à 1 main, vous obtenez un bonus de cette caractéristique divisé par 2 en PRC.
+Condition
+Palier (-1 XP) 
+Si vous avez au moins atteint le palier colère, votre technique obtient un emplacement de statistique.
+Frappe sauvage (4 XP)
+Si vous infligez une blessure grave, vous atteignez le palier de furie suivante. 
+Mécanique
+Berserk (1 XP)
+Vous pouvez créer des techniques qui vous permet de retirer une coche de la piste de progression de votre rage pour obtenir un emplacement de statistique améliorer un nombre de fois égale au palier de la case décoché.
+Long au démarrage (10 XP)
+Vous pouvez créer des techniques qui obtiennent un emplacement de statistique, qui se cumule par palier de furie atteint.
+Sprint (3 XP)
+Vous pouvez créer des techniques qui font effectuer une action Sprinter.
+Sprinter
+Vous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.
+Cri de rage (2 XP)
+Vous pouvez créer des techniques autour du cri, cette technique obtient un emplacement de statistique et peut vous faire cocher une case déjà cocher de votre piste de progression de rage.
+État 
+Renversé
+Blessure grave 
+
+ Combattant
+Le combattant mise sur la maîtrise. Il observe, encaisse, comprend puis frappe là où l’adversaire se découvre. Chaque échange lui apprend quelque chose, chaque duel tourne peu à peu en sa faveur. Capable de risquer sa vie sur une parade décisive, il transforme la défense en riposte et l’affrontement en rapport de force qu’il sait patiemment renverser.
+Passif
+Garder l’avantage
+Lorsque vous réussissez une technique avec la clé opposition, vous vous soignez de 1 PV.
+Amélioration : 
+3 XP : vous soignez 1 PV supplémentaire.
+Prévisible
+Lorsque vous subissez une action complexe (C) que vous avez déjà subi pendant le combat, vous pouvez décochez une case dans une fourchette de 1 de la sauvegarde choisie.
+Amélioration : 
+3 XP : augmentez de 1 la fourchette.
+2 XP : choisissez la sauvegarde affectée par Prévisible. (Non cumulable).
+Parade risquée
+Après avoir eu connaissance du résultat d’une attaque subie, vous pouvez effectuer un test en opposition (Carac d’attaque vs Carac d’attaque). Si le test est réussi, l'attaque est annulée, et si le porteur de l’attaque se trouve dans votre zone de contrôle, vous pouvez effectuer une attaque d’opportunité sur l'attaquant.
+Si la parade échoue, vous subissez le double des DM que vous auriez dû subir et ce passif n’est plus utilisable jusqu'à la fin du combat.
+Condition
+Opposition (-1 XP) 
+Si vous réussissez une opposition, cette technique obtient un emplacement statistique cumulable. 
+Au bon moment (-1 XP)
+Si c'est la première fois que vous utilisez cette technique dans le combat, votre technique obtient un emplacement de statistique.
+Contre-offensive parfaite (6 XP)
+Si vous réussissez une parade risquée, vous pouvez utiliser cette technique en action gratuite pour l’attaque d’opportunité. 
+Mécanique
+Attaque multiple (8 XP) 
+Permet d’effectuer une seconde attaque d'armes. Le bonus de DM de base compte pour les 2 attaques.
+Parade (2 XP)
+Vous pouvez créer des techniques autour de la règle de sauvegarde de parade et modifier son fonctionnement. 
+Force irrépressible (5 XP)
+Vous pouvez cocher une case de vos sauvegardes pour obtenir un bonus de précision équivalent à son chiffre.
+Zone de contrôle (5 XP)
+Vous pouvez créer des techniques qui créer une zone d’influence autour de vous, si un adversaire est à l’intérieur il subit un malus lié à un emplacement de statistique.
+État
+Renversé
+Déstabiliser
+
+ Cavalier 
+Le cavalier fait de sa monture une arme lancée à pleine vitesse. Il fend les lignes, frappe avant qu’on ne puisse l’arrêter, puis disparaît déjà plus loin dans le fracas des sabots. Là où d’autres voient un champ de bataille, lui voit des trajectoires, des brèches, des ennemis à renverser. À cheval, il domine l’affrontement par l’élan, la hauteur et la violence d’un impact impossible à contenir.
+Passif
+Combat monté
+Vous n’avez plus de malus pour attaquer ou lancer un sort sur une monture. De plus monter ou descendre d'une monture est une action gratuite. 
+Choc de cavalerie
+Si c’est votre première attaque du tour, elle bénéficie d’un bonus de +2 en PRC et +2D6 DM.
+Maîtrise équestre
+Vous pouvez tenter un test de caractéristique HAB difficulté 2 pour le réduire d’un tour la durée des états subit par votre monture.
+Amélioration :
+3 XP : Vous pouvez ignorer les malus de terrain difficile tant que vous êtes sur votre montures.
+Condition
+Supériorité (-1 XP)
+Si vous êtes sur une monture et que votre cible n’y est pas, alors vous obtenez un emplacement de statistique. 
+Prise d’élan (-1 XP)
+Si vous avez parcouru au moins 6m en ligne droite avant d’attaquer, vous obtenez un emplacement de statistique.
+Cavalcade (-1 XP)
+Si vous avez changé de position de plus de 9m ce tour-ci, votre technique obtient un emplacement de statistique.
+Mécanique
+Cavalier (1 XP)
+Vous pouvez créer des techniques autour de l'utilisation des montures. 
+Charge (3 XP)
+Vous pouvez créer des techniques qui font effectuer une action Sprinter à dos de monture.
+Sprinter
+Vous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.
+Attaque de monture (5 XP)
+Votre monture peut effectuer une attaque (piétinement, morsure, coup de sabot, etc.) en action gratuite.
+Drapeau de cavalerie (3 XP)
+Vous pouvez créer des techniques qui créent une zone d'influence où vous et vos alliés bénéficient d’un emplacement de statistique.
+État
+Renversé
+Déstabiliser 
+Étourdi
+
+
+
+ APPUIS
+Les appuis sont les piliers de soutien de l'équipe, apportant des avantages tactiques cruciaux. Leur diversité les rend essentiels dans toutes sortes de situations.
+Caractéristique principale : ROB, MAG, AUR et PER
+Soldat
+Le soldat tient la ligne quand tout vacille. Il combat pour ceux qui marchent à ses côtés, soutient leurs efforts, organise leurs gestes et refuse de tomber tant que la bataille réclame encore son dû. Sa discipline rassure, ses habitudes soudent le groupe, et sa présence transforme une poignée d’aventuriers en unité capable d’affronter l’horreur sans rompre.
+Passif
+Travail d'équipe 
+Quand vous effectuez un test en coopération, vous n’êtes pas désavantagé.
+Sacrifiable 
+Vous vous relevez immédiatement lorsque vous avez cochez la dernière case de vos PV, vous effectuez votre test de caractéristique ROB pour les blessures graves.  Seule une mort définitive peut vous stopper pour de bon.
+Rituel de camp
+Avant de dormir, vous effectuez un petit rituel (nettoyer arme, chanter une phrase). Vos compagnons y voient un signe de sérieux et réconfortant. Vous et vos compagnons récupère décochez une case de PV au choix.
+Condition
+Coopération (-1 XP)
+Quand vous effectuez un test en coopération, vous et la créature obtenez un emplacement de statistique.
+Soutien discipliné (2 XP)
+Si vous effectuez un test en coopération et que vous êtes le soutient, alors vous octroyez un bonus d’une relance supplémentaire au leader.
+Mécaniques
+Formation (1 XP)
+Vous et toutes les créatures volontaires dans un rayon de portée effectuent une action et/ou obtiennent un emplacement de statistique. 
+
+
+Attaque multiple (4 XP) 
+Vous pouvez créer une technique qui permet d'effectuer une seconde attaque d'arme sans bonus. 
+Action groupé (3 XP)
+Vous pouvez créer des techniques qui font participer les alliés s'ils utilisent leurs actions de réaction. Cette technique ne permet pas à l’allier d’attaquer pour infliger des DM.
+États
+Renversé
+
+ Protecteur
+Le protecteur est le rempart qui choisit de tenir. Là où les coups cherchent les plus fragiles, il s’interpose, lève son bouclier et transforme son propre corps en forteresse. L’acier cède plus vite que sa volonté, la douleur glisse sur lui, et chaque attaque portée contre les siens devient une faute qu’il sait punir. Tant qu’il reste debout, nul n’est vraiment sans défense.
+Passif
+Gardien
+À la fin de votre tour, vous pouvez choisir une créature dans votre zone de contrôle pour lui appliquer une garde. Vous pouvez utiliser votre action de réaction pour lui octroyer votre sauvegarde de parade.
+Incassable 
+Vous doublez la DEF de base (sans compter les enchantements) octroyée par votre armure. De plus, vous ignorez l’état douleur.
+Condition
+Garde (-1 XP)
+Si une créature est sous "garde" alors elle obtient un emplacement de statistique.
+Riposte (6 XP)
+Si une créature sous "garde" subit une attaque et que vous utilisez votre réaction pour lui octroyer votre sauvegarde de parade, vous pouvez utiliser cette technique en action gratuite.  
+Mécanique
+Bouclier (1 XP) 
+Vous pouvez créer des techniques qui utilise le bouclier et ajouter un modifier DEF du bouclier ou DEF d6 DM du bouclier.
+Protection lourde (2 XP)
+Vous pouvez créer des techniques autour de la règle de sauvegarde d’armure et modifier son fonctionnement.
+Blocage (3 XP)
+Vous pouvez créer des techniques autour de la règle de sauvegarde de parade et modifier son fonctionnement.
+Sprint (3 XP)
+Vous pouvez créer des techniques qui font effectuer une action sprinter.
+Sprinter
+Vous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.
+État
+Renversé
+Déstabiliser
+Étourdi 
+
+ Académique
+L’académique comprend, mesure et plie la magie par le savoir. Derrière son jargon se cache un esprit capable de protéger les siens, de réparer les corps brisés et d’accomplir l’impossible avec méthode. Chaque sort est une démonstration, chaque rituel une preuve que, face aux ténèbres, la connaissance peut encore faire rempart.
+Passif
+Langage hermétique
+Vous parlez en termes savants, ce qui peut impressionner, rebuter ou attirer des disciples.
+Vous pouvez utiliser votre SAV au lieu de votre BAG pour un test de caractéristique liée au social. 
+Réserve magique
+1 fois par repos long, vous pouvez lancer un sort sans utiliser de source d'énergie (PM ou emplacement de sort). Les améliorations de sort coûtent toujours des PM ou des emplacements de sort.
+Amélioration :
+3 XP : augmenter de 1 la limite de sort gratuit par long repos.
+Bouclier de mana
+Quand vous lancez un sort de rituel, vous obtenez un bouclier de mana qui absorbe les DM d’une valeur égale au nombre de réussite du test. 
+Clé 
+Sort (1 XP)
+Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 aux DM. De base, un sort inflige des DM Magique.
+Condition
+Absorption (3 XP)
+Vous pouvez absorber la valeur de votre bouclier de mana pour donner un bonus équivalent en D6 lors d’une attaque ou en soin.
+Mécanique
+Magie utilitaire (1 XP)
+Vous pouvez créer des sorts avec un concept utilitaire.
+Les sorts utilitaires est un sort qui n’octroi pas un bonus de statistique, excepter une vitesse déplacement. 
+Magie de soin (1 XP)
+Vous pouvez créer des sorts qui soignent une créature.
+
+
+Soin des blessures grave (6 XP)
+Vous pouvez créer des techniques qui soigne les blessures graves.
+Déplacement magique (2 XP)
+Vous pouvez créer des techniques de déplacement magique, pour parcourir une grande distance. Dans ce cas, vous pouvez convertir la portée en mètre, en kilomètre. 
+État
+Sourd
+Aveuglé
+Charmé
+
+
+ Stratège
+Le stratège gagne la bataille avant que le premier sang ne coule. Il lit le terrain, devine les failles, distribue les rôles et transforme le chaos en manœuvre. Tant que sa voix porte, ses alliés agissent avec une précision presque irréelle, comme si chaque geste avait été prévu.
+Passif
+Maître du destin
+Lors d’un combat, vous obtenez un Point de Commandement au début de chaque tour de jeu pour un maximum de 1. Vous pouvez consommer un Point de Commandement pour octroyer un emplacement de statistique à une créature.
+Amélioration : 
+3 XP : augmentez de 1 le nombre maximum de points de commandement.
+Pilier du groupe 
+Tant que vous n’êtes pas tombé inconscient durant ce combat, vos alliés obtiennent 2 emplacements de statistique.
+Vision d’échiquier
+Vous pouvez créer un plan, plus ou moins censé que vous exposez à votre groupe et au MJ. Tant que vous ou vos alliées suivent le plan vous obtenez un avantage sur tous vos tests. Cependant si un imprévu survient alors vous subissez un désavantage sur tous les tests liés à cet imprévu.
+Condition
+Meneur d’hommes (3 XP)
+Si vous effectuez cette technique en coopération et que vous êtes le leader de l’action, alors les soutient ne sont pas désavantagé sur leurs tests.
+Commandement tactique (1 XP)
+Si vous effectuez cette technique en coopération et que vous êtes le leader de l’action, vous obtenez une relance supplémentaire.
+Mécanique
+Commandement (1 XP)
+Vous pouvez créer des techniques qui octroient un emplacement de statistique à une créature à vue.
+Action supplémentaire (8 XP) 
+Vous pouvez créer des techniques qui octroient une action ou une action de réaction supplémentaire seulement 1 tour maximum.
+Analyse (2 XP)
+Vous pouvez créer des techniques d’analyse des créatures ou structures pour trouver des faiblesses.
+État
+Renversé
+Déstabiliser
+
+ Barde
+Le barde arrache l’espoir au vacarme du carnage. Sa voix, ses pas ou ses cordes brise les nerfs ennemis et fait naître des notes prêtes à fendre l’air comme des lames. Il danse au bord du danger, changeant la bataille en crescendo meurtrier. Tant que son hymne résonne, même les condamnés trouvent encore la force d’avancer.
+Passif
+Notes
+Au début de votre tour, si vous jouez une Hymne, vous pouvez dépenser 3 PM pour créer jusqu'à 1D3 notes de musiques qui viennent flotter autour de vous. Vous pouvez effectuer un ATM pour une action de réaction et envoyer ces notes de musique sur une cible à 9m. La créature subit 1d6 DM Magique par note accumulée.
+Danse et chanson
+Tant que vous jouez une Hymne, vos ATC obtiennent un bonus de AUR/2 d6 DM et vous obtenez AUR/2 en DEF.
+Clé
+Sort (1 XP)
+Vous pouvez utiliser la magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 aux DM. De base, un sort inflige des DM Magique.
+Condition
+Barde (-1 XP) 
+Si vous êtes en train de jouer une Hymne, vous obtenez un emplacement de statistique.
+Climax (4 XP) 
+Au début de votre tour, vous pouvez décider de doubler les effets de votre hymne. Mais celle-ci s'arrête au début de votre tour. 
+Rythme entrainant (6 XP) 
+Vous pouvez dépenser 3 PM au début de votre tour pour améliorer la puissance de l’hymne que vous jouez de 1. Ce cumule s'arrête si vous arrêtez de dépenser des PM pour l'améliorer ou si l’hymne s'arrête.
+Mécanique
+Hymne (2 XP)
+Vous pouvez créer des techniques qui consiste à jouer (ou chanter) des hymnes ou à améliorer les hymnes.
+Les hymnes procurent un effet à toutes les créatures alliées qui l’entendent.
+Les hymnes commencent à produire leurs effets instantanément et continuer de les jouer est considéré comme une action, utiliser un objet sans consommer de PM.
+Au-delà de 30m, les effets des hymnes sont divisés par deux.
+Si vous subissez une attaque lors de votre performance, vous devez réussir un test de résistance (ROB) ou arrêter votre performance.
+Danse de combat (2 XP)
+Vous pouvez créer des techniques de combat à main nue en utilisant votre AUR plutôt que votre FOR ou HAB.
+Rythme de guérison (3 XP)
+Vous pouvez créer des hymnes qui soignent les créatures.
+Attaque sonore (1 XP)
+Vous pouvez créer des techniques autour du thème du son. 
+Musicien (2 XP)
+Vous pouvez créer des techniques autour des hymnes.
+État
+Renversé
+Déstabiliser
+Sourd
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DISCIPLE
+Les disciples sont des individus dotés de pouvoirs accordés par des entités supérieures. Ils pratiquent la Magie par serment 
+Caractéristique principale : MAG, INS, SAV et BAG
+Druide
+Le druide appartient à la nature. Son corps porte la marque vivante de ce serment, s’étendant à chaque sort jusqu’à faire de lui l’instrument d’une force ancienne. Il soigne, purifie, invoque et, lorsque la terre réclame vengeance, prend la forme de la bête. Mais ce pouvoir n’est jamais gratuit : trahir le vivant, c’est risquer d’être abandonné par lui.
+Passif
+Druide
+Une fois par jour, vous pouvez effectuer une communion avec la nature de 10 min. Vous récupérez INS d6 PS. Vous ne pouvez effectuer cette communion que dans un lieu où la végétation est majoritaire.
+Effectuer une action qui nuirait à la nature entraînera une perte de PS plus ou moins importante selon la gravité de l’acte. Cela peut aller jusqu'à la perte temporaire, voire permanente, de vos pouvoirs.
+Tatouage druidique
+Vous possédez un tatouage. À chaque fois que vous effectuez un sort qui inflige des DM ou qui soigne une créature, le tatouage s'étend et vous obtenez une charge druidique. À la fin de chaque combat, le tatouage revient à son état d’origine et vous perdez toutes vos charges. Vous obtenez un bonus de +1d6 DM et 1 PV soigné par charge.
+Transformation animale
+Vous pouvez utiliser une action complexe pour vous transformez en une créature de l'archétype bête proposé. Vous perdez toutes vos techniques pendant la durée de la transformation. Vous devez utiliser une action pour reprendre votre forme originelle. 
+Clé 
+Sort (1 XP)
+Vous pouvez utiliser la magie par serment pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 aux DM. De base, un sort inflige des DM Magique.
+Condition 
+Marque druidique (-1 XP) 
+En consommant une charge druidique, la technique obtient un emplacement de statistique. 
+Rage de de la nature (10 XP) 
+En consommant toutes vos charges druidiques, la technique obtient un emplacement de statistique par charge consommé.
+Symbiose spirituelle (-2 XP)
+Si vous êtes dans un lieu où la nature n’est pas majoritaire, vous subissez un désavantage au test de votre technique. 
+Mécanique
+Naturel (1 XP)
+Vous pouvez créer des techniques autour du thème de la nature et qui peuvent infliger des DM d'Acide.
+Soin druidique (3 XP)
+Le soin que vous effectuez améliore de 1 les PV de la créature, les PV supplémentaires sont perdus après un long repos.  
+Médecine druidique (2 XP)
+Vous pouvez créer des techniques qui retirent un état.
+Magie de guérison (1 XP)
+Vous pouvez créer des techniques de soin magique.
+Soin des blessures graves (6 XP)
+Vous pouvez créer des techniques qui soignent les blessures graves.
+Invocation naturelle (6 XP)
+Vous pouvez créer des techniques qui permettent d'invoquer des créatures d'archétype plante. Utiliser une seconde fois cette technique fait disparaitre l’invocation pour une nouvelle.
+États
+Empoisonnée
+Transformations druidiques
+Nom	Ourselike	XP	
+PV 	Vos PV	Archétype	Bête
+								Taille	Grande
+Vitesse	Initiative	DEF	Magie
+15m	AGI + INS 	7	-
+FOR	ROB	HAB	AGI
+8 (4+)	8 (4+)	4 (5+)	6 (4+)
+PER	INS	RAI	SAV
+4 (5+)	Votre INS	Votre RAI	Votre SAV
+AUR	BAG	MAG	CHA
+6 (4+)	Votre BAG	0	Votre CHA
+PRC	PRD	PRM
+8	2	0
+Action	1	Réaction	1
+Sauvegardes
+Armure												
+Insensible												
+Esquive												
+Glace												
+Nom	Précision	Portée	DM
+Griffe	8	CAC	4d6
+Croc	9	CAC	4d6
+Nom	Description
+Puissance	Votre PRC est égal à votre FOR
+Auto-défense	Vous obtenez un bonus de +2 en DEF quand vous combattez avec des griffes. 
+Tranchant	Quand vous effectuez une ATC avec des Griffes ou sur une créature de chair sans armure, vous obtenez un bonus de +1 en précision et +1d6 au DM.
+
+
+Nom	Aigloski	XP	
+PV 	Vos PV	Archétype	Bête
+								Taille	Petit
+Vitesse	Initiative	DEF	Magie
+12m, 18m vol	AGI + INS 	3	-
+FOR	ROB	HAB	AGI
+3 (5+)	3 (5+)	5 (5+)	5 (5+)
+PER	INS	RAI	SAV
+5 (5+)	Votre INS	Votre RAI	Votre SAV
+AUR	BAG	MAG	CHA
+3 (5+)	Votre BAG	0	Votre CHA
+PRC	PRD	PRM
+1	2	0
+Action	1	Réaction	1
+Sauvegardes
+Insensible												
+Esquive												
+Nom	Précision	Portée	DM
+Griffe	1	CAC	2d6
+Nom	Description
+Vision d’aigle	Vous avez une vision périphérique de 340 degrés et pouvez voir correctement jusqu’à 1 km et de voir les détails jusqu'à 18 mètres.
+
+
+
+
+
+
+Nom	Felin	XP	
+PV 	Vos PV	Archétype	Bête
+								Taille	Grande
+Vitesse	Initiative	DEF	Magie
+15m	AGI + INS 	6	-
+FOR	ROB	HAB	AGI
+4 (5+)	4 (5+)	8 (4+)	8 (4+)
+PER	INS	RAI	SAV
+4 (5+)	Votre INS	Votre RAI	Votre SAV
+AUR	BAG	MAG	CHA
+4 (4+)	Votre BAG	0	Votre CHA
+PRC	PRD	PRM
+2	4	0
+Action	1	Réaction	1
+Sauvegardes
+Armure												
+Insensible												
+Esquive												
+Glace												
+Nom	Précision	Portée	DM
+Griffe	4	CAC	4d6
+Croc	3	CAC	4d6
+Nom	Description
+Yeux de félin	Vision nocturne à 18 m
+Attaque naturelle	Quand vous effectuez une ATC avec une autre arme vous pouvez utiliser votre action de réaction, pour effectuer une attaque de morsure.
+Mortel	Quand vous effectuez une ATC avec des Griffes et que vous infligez au moins la moitié de sa ROB en DM, alors la créature subit l’état saignement.
+
+ Occultiste
+L’occultiste a cherché au-delà des savoirs permis et quelque chose lui a répondu. Depuis, une entité veille, exige, récompense. Son pouvoir naît d’un pacte dont chaque clause peut devenir une chaîne, mais lui ouvre des vérités que les autres préfèrent ignorer. Là où les hommes reculent devant l’inconnu, il avance sans peur, portant dans son ombre la volonté d’un maître plus vaste que le monde.
+Passif 
+Occultiste
+Vous récupérez SAV D6 PS après chaque repos long.
+Effectuer une action qui nuirait au pacte fait avec l’entité entraînera une perte de PS plus ou moins importante selon la gravité de l’acte. Cela peut aller jusqu'à la perte temporaire, voire permanente, de vos pouvoirs.
+Connaissance impie
+Vous connaissez les malédictions et pouvez les identifiés afin de trouver d’y mettre fin.
+Entité supérieure
+Vous avez passé un pacte avec une entité supérieure, c'est cette entité qui vous octroie vos pouvoirs et défini vos condition, mécanique et états disponibles.
+Clé 
+Sort (1 XP)
+Vous pouvez utiliser la magie par serment pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 aux DM. De base, un sort inflige des DM magique.
+Nécrorubis, lame de l'abîme
+Lorsque vous prenez l’épée dans vos mains, une silhouette spectrale aux contours indistincts, émettant une lueur rougeoyante apparaît. Ses yeux brillent d'une lueur malsaine, et des lambeaux d'ombre tourbillonnent autour de lui de manière menaçante. Le crâne ornant le pommeau de l'épée est le reflet de son ancienne forme physique.
+L’entité se présente sous le nom de Vérisgorn et  vous propose un pacte. En échange de services spécifiques, il vous octroie un pouvoir considérable.
+Nécrorubis est une Claymore, le manche est satiné et sculpté avec un rubis de sang, un crâne orne le pommeau et la lame dentelée et irrégulière est forgée dans un métal froid. Lorsqu’elle est dégainée, une aura ténébreuse vous entoure, évoquant la présence malfaisante de Vérisgorn. Les attaques de l'épée laissent des traînées d'ombre, et chaque coup réussi résonne des murmures de ses victimes.
+L’arme n'a pas de prérequis.
+Vous pouvez utiliser 1d6 PS pour utiliser votre MAG au lieu de votre FOR pour les ATC avec cette arme.
+Pacte
+Les services demandés par Vérisgorn peuvent varier, mais ils impliquent généralement des actes liés à la mort ou à la propagation de la terreur.
+Accomplir sa demande octroie des PS, mais échouer ou refuser en fait perdre.
+Passif
+Cristal de sang
+Quand vous achevez une créature avec cette arme, le rubis de sang se remplit d’une énergie écarlate. Vous obtenez une charge de mort. Vous pouvez stocker jusqu'à 1 charges maximum.
+Pour une action de réaction, vous pouvez consommer une charge et soignez 1 PV.
+Amélioration : 
+4 XP : augmentez de 1 le maximum de charge disponible. 
+3 XP : Soignez 1 PV supplémentaire
+Cœur d’abîme
+Tant que vous portez Nécrorubis, vous êtes immunisé aux états mentaux (peur, folie, charmer).
+Condition
+Affliction (7 XP)
+La technique obtient un emplacement de statistique multiplié par le nombre d’état sur la créature affectée.
+Mécanique
+Fléau (2 XP)
+Les tests de résistance infligés par cette technique, se font avec un désavantage.
+Lien spectral (3 XP)
+Vous pouvez créer des techniques autour des charges de mort et/ou modifier leurs mécaniques.
+État 
+Peur
+Fuite de mana 
+Nécrose
+Immobilisé
+Zhalis, titan des profondeurs
+Zhalis se manifeste comme une silhouette massive, constituée d'eau profonde et d'ombres marines. Des motifs bioluminescents d'un bleu éclatant dansent à travers son corps fluide. Ses yeux, pareils à des abysses insondables, reflètent la sagesse et la puissance des océans. Des tentacules aquatiques s'étendent de sa forme, évoquant la diversité des créatures marines.
+Passé un pacte avec Zhalis fait de vous le protecteur des océans et des créatures marines. Vous êtes son messager terrestre et en échange de ces pouvoirs, vous devez protéger les créatures aquatiques et les espaces maritimes.
+Pacte
+Tuer délibérément une créature aquatique ou contribuer à la pollution des eaux entraîne une perte progressive de PS pour vous. La dégradation de l'écosystème marin nuit à la connexion avec Zhalis.
+L'aide active à la vie marine, la purification des eaux souillées et la punition des créatures hostiles aux océans vous permettent de regagner des PS. Les actions bienveillantes envers les océans renforcent le lien avec Zhalis.
+Passif
+Modification corporelle 
+Vous pouvez choisir une modification corporelle et obtenir ses bonus.
+Tentacule : un tentacule pousse sur votre dos, il possède son action à part entière. 
+Branchies : vous pouvez respirer sous l’eau.
+Membres palmés : vous obtenez une vitesse de nage de 18m.
+Mutation génétique : vous soignez 2 PV au début de votre tour et l’état saignement s'arrête après une itération.
+Serres perforantes : vous obtenez des serres, la cible coche la case supérieure si elle utilise une sauvegarde lorsque vous attaquez avec.
+Pince broyeuse : une de vos mains est remplacée par une pince colossale qui inflige le double des DM au structure et qui réduit de 1 la DEF octroyé par les armures, cumulable.
+Peau écailleuse : vous obtenez une armure naturelle d’écaille. 
+Amélioration : 
+6 XP : vous pouvez choisir une nouvelle modification corporelle.
+Condition
+Immergé (-1 XP)
+Si vous êtes au moins à moitié immergé dans l’eau, votre technique obtient un emplacement de statistique.
+Mécanique
+Tentaculaire (2 XP)
+Vous pouvez créer des techniques qui font apparaître sur votre corps des appendices monstrueux temporairement.
+Cryomancien (2 XP)
+Vous pouvez créer des techniques autour du thème de la glace qui peuvent infliger des DM de glace.
+Régénération (3 XP)
+Vous pouvez créer des techniques qui affectent votre régénération de PV.
+État
+Gelée
+Renversé
+Peur
+
+ Vrarrag
+Vrarrag est un collectionneur, reclus dans son immense antre où il expose des connaissances, objets et créatures. Il cherche à compléter sa collection. 
+Une fois le pacte passé avec lui, vous devrez partir à la recherche de connaissances, objet de valeur et créature singulière. Vous obtenez la compétence sort “Sceau de Vrarrag”.
+Pacte
+Utiliser le sceau de Vrarrag octroie 1 PS pour un livre ou connaissance, pour un objet magique autant de PS que le poids magique de l’objet. Et pour une créature 6 PS et 3 PS supplémentaire pour chaque taille au-dessus de moyenne de la créature.
+Tuer ou détruire quelque chose que veut Vrarrag fait perdre des PS.
+Passif
+Sceau de Vrarrag
+Vous effectuez un test de caractéristique MAG difficulté 1 sur un objet magique, un livre de connaissance ou une créature que Vrarrag trouve intéressante. L’objet ou la créature se retrouve envoyé dans l’antre de Vrarrag pour être ajouté à son immense collection. Dans le cas d’une créature, elle doit être vaincue et vivante.
+Regard du Collectionneur
+Lorsque vous observez une créature durant un tour complet, vous apprenez automatiquement l'une des informations suivantes :
+•	Un point faible
+•	Un point fort
+•	Un pouvoir particulier 
+•	Sa valeur aux yeux de Vrarrag 
+Le MJ choisit l'information révélée.
+Condition
+Collectionneur (-2 XP) 
+Si la créature/objet/connaissance intéresse Vrarrag alors vous obtenez un emplacement de statistiques.
+Curiosité insatiable (-3 XP)
+La première fois que vous rencontrez une créature inconnue, vous obtenez un emplacement de statistique jusqu'à la fin de la scène.
+
+
+Mécanique 
+Télékinésie (3 XP)
+Vous pouvez créer des techniques liées au déplacement d'objet ou de créature à distance.  
+Collection (8 XP)
+Vous pouvez créer des techniques utilisant les objets, créatures ou connaissances déjà offerts à Vrarrag.
+Ces techniques peuvent notamment :
+•	Invoquer temporairement une créature de votre collection ; 
+•	Reproduire un effet magique contenu dans un objet conservé par Vrarrag ; 
+•	Matérialiser une copie éphémère d'un objet entreposé ; 
+•	Consulter une connaissance enfermée dans sa bibliothèque. 
+L'effet exact dépend toujours des éléments réellement offerts à Vrarrag.
+État
+Peur
+Silence
+Immobilisé 
+Folie
+
+ Raakareldej
+Raakareldej, apparaît comme une entité démoniaque embrasée, évoquant un mix entre une silhouette humanoïde et une silhouette déformée de crânes enflammés. Ses yeux, d'un rouge intense, révèlent une lueur maléfique. Les flammes bleues qui l'entourent dégagent une chaleur intense, laissant derrière elles une traînée de cendres. Son apparence s'accorde avec les feux qu'il manipule, et son pouvoir est clairement lié à la destruction et à la souffrance infligée aux autres.
+Pacte
+Raakareldej exige que seuls les plus forts survivent.
+Arracher le crâne d’une créature octroie 1d6 PS.
+Épargner ou laisser fuir une créature après un combat fait perdre 1d6 PS.
+Passif
+Chasseur de tête 
+Lorsque vous tuez une créature possédant au moins une technique ou un passif remarquable, vous pouvez lui arracher le crâne et l'accrocher à votre ceinture.
+Chaque crâne conserve le souvenir d'un unique pouvoir.
+À tout moment, vous pouvez briser un crâne pour utiliser immédiatement cette technique ou ce passif.
+Les techniques utilisent votre MAG à la place de leur caractéristique habituelle.
+Les passifs nécessitent une action ainsi qu'un test de MAG pour être éveillés et restent actifs pendant 3 tours.
+Après utilisation, le crâne se réduit en cendres.
+Vous pouvez conserver 1 crâne.
+Amélioration :
+6 XP : augmentez de 1 le nombre maximum de crânes conservés.
+Condition 
+Brûler (-1 XP)
+Si la créature est dans l'état brûlure alors vous obtenez un emplacement de statistique. 
+Hémorragie (-1 XP)
+Si la créature est dans l'état saignement, vous obtenez un emplacement de statistique.
+
+
+Mécanique
+Récolte (3 XP) 
+Vous pouvez créer des techniques qui consiste à arracher le crâne d'une créature pour appliquer un effet.
+Pyromancien (2 XP)
+Vous pouvez créer des techniques autour du thème du feu et qui peuvent infliger des DM de feu. 
+
+Bain de sang (4 XP)
+Vous pouvez créer des techniques autour de l’état saignement est changer son fonctionnement. 
+État
+Saignement
+Brûlure 
+
+ Prêtre
+Le prêtre sert un dieu dans un monde où croire peut mener au gibet. Il prie à voix basse, dissimule ses rites et porte ses vœux comme une flamme interdite qu’il refuse de laisser mourir. Sa foi lui accorde la force de secourir, de juger ou d’accomplir des miracles, mais chaque geste sacré l’expose. Car être fidèle, ici, ce n’est pas seulement obéir à une divinité, c’est risquer sa vie pour elle.
+Passif
+Prêtre
+Vous pouvez effectuer une fois par jour, une prière à votre dieu afin de récupérer INS d6 PS.
+Effectuer une action qui nuirait au principe de la divinité entraînera une perte de PS plus ou moins importante selon la gravité de l’acte. Cela peut aller jusqu'à la perte temporaire, voire permanente, de vos pouvoirs. Au contraire, réaliser une action qui va dans le sens de ses principes en fait gagner.
+Vœux 
+Choisissez un Vœu lorsque vous concluez votre foi. (Vœu de Silence, Vœu de Charité, Vœu de Pauvreté, Vœu de Chasteté, Vœu de Vérité, Vœu de Miséricorde, Vœu de Justice) 
+Tant que votre Vœu est respecté, vous êtes Inspiré.
+Lorsque vous lancez un Rituel utilisant la Magie par Serment alors que vous êtes Inspiré vous obtenez 1 dé supplémentaire pour le test.
+Si vous brisez votre Vœu, vous perdez immédiatement cet état et vous obtenez un désavantage sur toutes vos techniques utilisant la Magie par Serment. 
+Seul un acte de repentance adapté à votre religion permet de retrouver la faveur de votre dieu.
+Divinité
+Vous êtes un fervent croyant au service de votre divinité. C'est cette divinité qui définit les mécaniques, conditions et états disponibles.
+Clé
+Sort (1 XP)
+Vous pouvez utiliser la magie par serment pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 aux DM. De base, un sort inflige des DM magique.
+
+Meleora
+Méléora, la Déesse des Soins et de la Compassion, est vénérée pour sa bienveillance envers les êtres vivants et sa volonté de guérir les maux du monde. Elle incarne la douceur, la miséricorde et le sacrifice désintéressé. Les adeptes de Méléora suivent les principes de l'aide aux autres, du soulagement de la souffrance et de l'encouragement à la vie.
+Thèmes : Soins, Compassion et Sacrifice
+Principe : aider son prochain, soigner qui en a besoin, encourager la vie et sacrifier son bien être pour celui des autres.
+Interdit : Tuer, torturer, encourager la violence.
+Passif
+Bénédiction de Méléora
+Les soins que vous appliquez une bénédiction qui soigne 3 PV au début du tour de votre tour pendant 3 tours. De plus, les créatures sous bénédiction sont immunisées à l’état nécrose.
+Condition
+Touché de Méléora (2 XP)
+Si vous effectuez une technique qui soigne une créature au contact, vous doublé la valeur du soin.
+Martyr (4 XP)
+Vous pouvez cocher une case de PV pour augmenter la puissance de la technique de la valeur de la case coché.
+Mécanique
+Purge (1 XP) 
+Vous pouvez créer des techniques qui retirent tout type d'état. 
+Don de soi (2 XP)
+Vous pouvez créer des techniques qui transfèrent vos propres ressources (PV, Sauvegardes) ou de transférer un état (Blessures graves ou états).
+Soin des blessures graves (5 XP)
+Vous pouvez créer des techniques qui soignent les blessures graves.
+Magie de guérison (1 XP) 
+Vous pouvez créer des techniques de soin magique.
+Bénédiction (4 XP)
+Vous pouvez créer des techniques autour de la bénédiction de Méléora et/ou modifier son fonctionnement.
+ Faestarn
+Faestarn, le dieu des Arts et du Vent, est vénéré pour son influence sur la créativité et l'expression artistique. Il encourage la diversité des formes d'art et inspire les âmes à créer des œuvres qui captivent et enchantent. Le principe fondamental de Faestarn est d'encourager la création et le respect de l'art sous toutes ses formes. En retour, il offre son souffle créatif et le pouvoir du vent à ceux qui le vénèrent.
+Thèmes : Arts, Vent
+Principe : Encourager la création et le respect de l’art sous toutes ses formes. 
+Interdit :  Vandaliser une œuvre d’art, dénigrer l’art d’un individu, s’installer définitivement à un endroit.
+Passif
+Nomade
+Vous obtenez un bonus de 1 m de vitesse de déplacement.
+Après deux semaines passées au même endroit sans raison importante, vous cessez d'être considéré comme Nomade jusqu'à reprendre la route.
+Amélioration : 
+6 XP : +1 m de vitesse de déplacement
+Artiste
+Vous obtenez un bonus de 1 dé supplémentaire pour tous les tests de caractéristique liée à l’art.
+Chaque fois que vous créez une œuvre (chant, danse, dessin, sculpture, poème...), vous pouvez utiliser 1d6 PS pour lui infuser un effets mineur (Résiste au temps, flotte dans les aires, produit une faible lumière, attire naturellement l’attention etc.)
+Condition
+Pénétration (4 XP)
+Si la technique inflige des DM de Vent, alors la créature ne peut pas utiliser sa sauvegarde d'armure ou de parade. 
+Mécanique 
+Aéromancien (2 XP) 
+Vous pouvez créer des techniques autour du thème du vent et qui peuvent infliger des DM de Vent.
+Poussé (1 XP)
+Vous pouvez créer des techniques qui permettent de pousser une créature de 1 mètre.
+Art magique (2 XP) 
+Vous pouvez créer des techniques qui utilisent une œuvre (dessin, musique, danse, sculpture, poésie...) afin de modifier temporairement la réalité.
+Ces techniques peuvent notamment :
+•	Masquer un objet ; 
+•	Créer une illusion ; 
+•	Ouvrir un passage éphémère ; 
+•	Faire apparaître des éléments de décor ; 
+•	Modifier l'ambiance d'un lieu.
+Art vivant (8 XP) 
+Vous pouvez créer des techniques qui anime votre art en une créature. 
+Lancer à nouveau cette technique fait disparaître la première créature pour une nouvelle.
+État
+Renversé
+Déstabiliser
+Dans les aires
+
+
+ Exdalis
+Exdalis, le Divin du Jeu et de la Chance, règne sur l'imprévisible, le risque et la fluctuation des destins. Son domaine englobe l'excitation des paris, la ferveur du jeu, et l'art de prendre des risques. Les adorateurs d'Exdalis embrassent l'inconnu, jouant avec les forces du hasard pour atteindre la gloire ou l'adversité. Le principe fondamental d'Exdalis est d'encourager ses disciples à jouer, parier, et à prendre des risques, car c'est dans ces moments d'incertitude que la vraie nature du destin se révèle.
+Thèmes : jeu, chance, pari 
+Principe : Jouer, parier, prendre des risques
+Interdit : Refuser un pari, Privilégier les actions sans risques,
+Passif
+Joueur invétéré
+Vous pouvez faire un pari avant de lancer une technique (Test de caractéristique CHA en opposition à la CHA de la cible).
+Condition 
+Pari (-2 XP)
+Si vous faire un pari et que vous le gagnez, vous obtenez 2 emplacements de statistiques. 
+En cas d'échec, la technique subit une conséquence négative définie lors de sa création, (elle échoue, son effet est inversé, elle vous cible, son coût est doublé).
+All In (8 XP)
+Si vous réussissez un pari, vous pouvez relancer un pari avec un indice empirer de 1, pour obtenir à nouveau le bonus donné par ce pari. et ceci autant de fois que vous le voulez. Si le pari échoue, la technique échoue.
+Pile ou face (- 2 XP) 
+Si vous faire un pari et que vous le gagnez, vous obtenez un emplacement de statistique amélioré un nombre de fois égale au nombre de réussite, et son empiré pour chaque échec.
+
+
+Mécanique
+Tricheur (4 XP)
+Vous pouvez créer des techniques qui permettent modifier de 1 la valeur d’un dé pour un test. Chaque dé modifier coute 3 PS.
+Joueur (2 XP)
+Vous pouvez créer des techniques autour du jeu et des paris.
+État
+Renversé
+Déstabilisé
+Immobilisé
+Aveuglé
+
+ Veritania
+Véritania, la Déesse de la Foudre et de la Justice, incarne l'ordre divin et la puissance électrique qui accompagne la vérité. Son règne s'étend sur la légalité, l'équité, et la rétribution justifiée envers ceux qui défient la loi. Les adorateurs de Véritania se tiennent en tant que défenseurs inflexibles de la justice, prêts à châtier les hors-la-loi et à faire respecter les règles édictées par la divinité éclairée.
+Thèmes :  Foudre, loi, vérité
+Principe :  Respecter et faire respecter la loi
+Interdit : Enfreindre la loi et mentir
+Passif
+Hors la loi
+Une créature est considérée comme Hors-la-loi lorsqu'elle a volontairement enfreint les lois de la société dans laquelle vous vous trouvez ou qu'elle est recherchée pour un crime grave.
+Loi de Véritania 
+Vous connaissez instinctivement les lois, coutumes et interdits de la société dans laquelle vous évoluez.
+Si vous vous apprêtez à enfreindre une règle importante, votre divinité vous en avertit avant que l'acte ne soit commis.
+Condition
+Criminel (-1 XP) 
+Si la cible est Hors la loi, alors vous obtenez un emplacement de statistique.
+Emprisonnement (2 XP) 
+Si une créature déjà sous l'état Choc reçoit de nouveau cet état, elle est Étourdie pendant un tour à la place.
+Mécanique
+Electromancien (2 XP)
+Vous pouvez créer des techniques du thème de l’électricité et qui peuvent infliger des DM de Foudre.
+Vérité (1 XP)
+Vous pouvez créer des techniques autour de la vérité et de la loi (révélation de la vérité, détection des mensonges, les contrats, les jugements, les lois).
+Sentence (6 XP)
+Vous pouvez créer des techniques qui imposent un interdit à une créature hors la loi vaincu (Ne plus mentir, ne plus attaquer, ne plus fuir, ne plus utiliser de magie, ne plus franchir une porte, ne plus prononcer un nom). 
+Si la créature désobéit, l'effet défini par la technique se déclenche immédiatement.
+État
+Choc
+Renversé
+
+ ÉLEMENTALISTE
+Les élémentalistes sont des magiciens spécialisés dans la manipulation des forces élémentaires, qui peuvent aussi être liés aux esprits naturels.
+Caractéristique principale : SAV, INS, MAG et CHA
+Pyromancien
+Le pyromancien façonne le feu comme une matière vivante. Ses flammes rampent, dansent et contournent ceux qu’il choisit d’épargner, avant de s’accrocher au sol, aux chairs et à l’air lui-même. Chaque brasier laissé derrière lui devient une réserve de puissance, chaque brûlure une promesse d’incendie plus vaste. Entre ses mains, le champ de bataille apprend à prendre feu avec méthode.
+Passif
+Flammes dansantes 
+Vous pouvez réduire la puissance d’un sort qui inflige des DM de feu de 3 pour épargner une cible de ce sort.
+Amélioration :
+4 XP : la réduction de puissance est désormais de 2, puis 1, puis 0 si vous reprenez cette amélioration. 
+Flammes persistantes
+Chaque fois qu'une de vos techniques inflige des dégâts de Feu, une source de flamme apparaît au centre de la zone affectée.
+Une source de flamme dure 1 tour.
+Lorsque vous lancez un nouveau sort de Feu, vous pouvez absorber une source de flamme (ou retirer l'état Brûlure d'une créature) à 6 m pour obtenir +1 PRM jusqu'à la fin du tour.
+Amélioration : 
+2 XP : augmentez de 1 la durée des sources de flamme.
+3 XP : augmentez de 6m la portée à laquelle vous pouvez absorber une source de flamme.
+4 XP : augmentez de 1 le nombre de sources de flamme que vous pouvez absorber.
+Clé
+Sort (1 XP)
+Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 D6 aux DM. De base, un sort inflige des DM Magique.
+
+
+Condition
+Pyromanie (-1 XP)
+Si la créature est dans l'état brûlure, alors vous obtenez un emplacement de statistique.
+Amplification (2 XP) 
+Si vous avez absorbé une source de flamme pour lancer votre sort, alors vous obtenez un emplacement de statistique.
+Mécanique
+Pyromancien (1 XP)
+Vous pouvez créer des techniques autour du thème du feu et qui peuvent infliger des DM de Feu. 
+Source de flamme (3 XP)
+Vous pouvez créer des techniques qui affectent vos sources de flamme et changent leurs fonctionnements.
+Brasier attisé (4 XP)
+Vous pouvez créer des techniques dont les flammes restent particulièrement sensibles aux courants d’air.
+Si la zone de cette technique est affectée par une technique qui inflige des DM de vent, les flammes sont violemment entraînées dans la direction du souffle. Déplacez immédiatement la zone de la technique de feu jusqu’à 6 m. Chaque créature traversée par cette zone subit 4 DM de feu et l’état Brûlure.
+Brûlure (2 XP)
+Vous pouvez créer des techniques qui améliore ou modifie le fonctionnement de l’état brûlure. 
+Elémentaire de feu (8 XP)
+Vous pouvez créer des techniques qui invoque une créature élémentaire de feu. 
+En réussissant un test de caractéristique MAG, vous faites appel à une créature. Lancer à nouveau cette technique fait disparaître la première créature pour une nouvelle. L’élémentaire est immunisé au DM de feu et l’état Brulure et Saignement et possède un point faible sont les DM de glace.
+États
+Brûlure
+
+ Hydromancien
+L’hydromancien avance avec le froid dans le sang. La glace cède sous ses pas, se dresse à son appel, enferme les ennemis et se referme autour de lui en cuirasse translucide. Il façonne remparts, pointes et prisons gelées, tout en entretenant la vie par une magie lente et persistante. À mesure que le givre gagne le champ de bataille, sa défense se renforce et ses adversaires sentent l’hiver les réclamer.
+Passif
+Enfant des glaces
+Vous doublez votre vitesse de déplacement sur les surfaces gelées et vous n’êtes plus affecté par les basses températures.
+Armure de glace
+Vous êtes immunisé à l’état gelée.
+Chaque fois que vous appliquez Gelée, vous obtenez 1 couche d'Armure de glace. 
+Chaque couche absorbe 1 DM.
+Les couches restent jusqu'à la fin du combat ou jusqu'à leurs destructions.
+Amélioration :
+6 XP : Chaque couche absorbe désormais 1 DM supplémentaire.
+Clé
+Sort (1XP)
+Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 D6 aux DM. De base, un sort inflige des DM Magique.
+Condition
+Gel (-1 XP)
+Si la créature est dans l'état gelée, alors vous obtenez un emplacement de statistique. 
+Mécanique 
+Hydromancien (1 XP)
+Vous pouvez créer des techniques autour du thème de l’eau et de la glace qui peuvent infliger des DM de Glace. 
+Structure (5 XP)
+Vous pouvez créer des structures de glace. Leur statistique dépend de leurs tailles. (Voir structure)
+
+
+Verglas fracturé (4 XP)
+Vous pouvez créer des techniques qui rendent le sol instable et glissant. Si la zone de cette technique est affectée par une technique qui inflige des DM de terre, le sol se soulève, se fissure et se couvre de roche tranchante. Toutes les créatures dans la zone d’effet effectuent un test de résistance (ROB) ou subissent l’état saignement.
+Régénération (2 XP) 
+Vous pouvez créer des techniques de soin qui soignent au moment du lancer du sort et à chaque début de tour pendant durée tour.
+Cryogénisation (3 XP)
+Vous pouvez créer des techniques qui améliore ou modifie le fonctionnement de l’état gelée. 
+Elémentaire de glace (8 XP)
+Vous pouvez créer des techniques qui invoque une créature élémentaire de glace.
+En réussissant un test de caractéristique MAG, vous faites appel à une créature. Lancer à nouveau cette technique fait disparaître la première créature pour une nouvelle. L’élémentaire est immunisé au DM de glace et l’état Gelée et Saignement et possède un point faible sont les DM de foudre.
+Concon de glace (3 XP)
+Vous pouvez utiliser les Couches de votre armure pour améliorer la puissance de la technique de 1.
+État
+Gelée
+Renversé
+
+ Électromancien
+L’électromancien accumule la tempête avant de la libérer. Sa magie se nourrit de concentration, gagne en intensité à chaque instant suspendu, puis éclate en arcs de foudre capables de bondir d’un corps à l’autre. Sous son influence, le métal s’affole, les ennemis chutent et se gênent mutuellement. Il fait du champ de bataille un réseau d’énergie instable où chaque mouvement peut devenir une erreur fatale.
+Passif
+Concentration
+Vous pouvez utiliser votre SAV ou AUR au lieu de votre ROB pour les tests de caractéristique pour maintenir votre canalisation si vous subissez des DM. De plus, vous pouvez désormais vous déplacer lors d’une canalisation et vos techniques obtiennent un bonus de +1 en PRM par tour de canalisation.
+Aimantation
+Une créature sous Choc portant une armure métallique ou un objet métallique devient Chargée.
+Si deux créatures Chargées se trouvent à 3 m ou moins l'une de l'autre, elles sont violemment attirées.
+Elles tombent Renversée et tous les tests physiques, y compris les attaques sont empirées de 1. 
+L'effet prend fin lorsque Choc disparaît.
+Clé
+Sort (1 XP)
+Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 D6 aux DM. De base, un sort inflige des DM Magique.
+Condition
+Courant (-1 XP)
+Si la créature est dans l'état choc, alors vous obtenez un emplacement de statistique. 
+Maintient (3 XP)
+Si vous canaliser un sort alors vous obtenez un emplacement de statistique.
+Surcharge (6 XP)
+La technique consomme le Choc est inflige 2 DM de foudre à toutes les créatures dans la zone de contrôle de la créature.
+Si une créature touchée par l’explosion est dans l’état Choc elle répéter le processus. 
+Cette technique ne peut pas infliger l’état choc.
+Mécanique
+Electromancien (1 XP)
+Vous pouvez créer des techniques autour du thème de l’électricité et qui peuvent infliger des DM de foudre. 
+Chaîne (6 XP) 
+Vous pouvez créer des techniques qui affectent 3 créature supplémentaire à 3 m maximum de la première. 
+Concentration (4 XP)
+Vous pouvez améliorer ou modifier le fonctionnement de la clé canalisation.
+Statique (4 XP)
+Vous pouvez créer des techniques capables de laisser une zone d’électricité statique. Si une technique infligeant des DM de glace ou créer une source d’eau, cette technique inflige 4 DM de foudre supplémentaire et subissent l’état choc.
+Elémentaire de foudre (8 XP)
+Vous pouvez créer des techniques qui invoque une créature élémentaire de foudre. 
+En réussissant un test de caractéristique MAG, vous faites appel à une créature. Lancer à nouveau cette technique fait disparaître la première créature pour une nouvelle. L’élémentaire est immunisé au DM de foudre et l’état Choc et Saignement et possède un point faible sont les DM de terre.
+État
+Choc
+
+ Géomancien
+Le géomancien écoute la terre et la force à répondre. Une peau de roche durcit son corps, les vibrations trahissent les pas invisibles, et le sol devient sous ses ordres muraille, fosse ou prison. Il brise les charges, enferme les fuyards et prépare des pièges de boue noire. Face à lui, le champ de bataille perd toute stabilité.
+Passif
+Robe de pierre
+Vous vous entourez d’une fine couche de pierre et obtenez une sauvegarde d’armure de 1.
+Amélioration : 
+5 XP : améliorez de 1 la sauvegarde d’armure.
+Sensation terrestre
+Vous êtes connecté à la terre et ressentez chaque vibration dans un rayon de 3m autour de vous. Vous êtes capable de percevoir la position de toute créature en contact avec le sol et vous ne pouvez pas être surpris par une créature dans ce périmètre.
+Amélioration : 
+4 XP : augmentez le rayon d’action de 3m.
+Clé
+Sort (1 XP)
+Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 au DM D6. De base, un sort inflige des DM magique.
+Architect (-2 XP)
+Vous pouvez utiliser une terre façonnée pour obtenir un emplacement de statistique. 
+Condition
+Embourbé (3 XP)
+Une créature ralentie par cette technique perd 3m de vitesse de déplacement supplémentaire pour chaque tour supplémentaire passer ralenti.
+Mécanique 
+Géomancien (1 XP)
+Vous pouvez créer des techniques autour du thème de la terre et qui peuvent infliger des DM de terre.
+Modification du terrain (3 XP) 
+Vous pouvez créer des techniques qui crée modifie le terrain, pouvant créer des terrains difficiles, ou des obstacles qui demande un test de caractéristique HAB difficulté facile, ou arrêter le mouvement en cours. 
+Un terrain modifié de cette manière devient une terre façonnée.
+Armure (4 XP)
+Vous pouvez créer des techniques qui octroi ou améliore une sauvegarde d’armure.
+Structure (5 XP)
+Vous pouvez créer des structures de terre de taille moyenne ou moins.
+Vous pouvez augmenter cette en consomment une terre façonnée. 
+Leur statistique dépend de leurs tailles (Voir structure). 
+La structure est une terre façonnée. 
+Goudron (4 XP)
+Vous pouvez créer des techniques qui si affecter par une autre technique qui inflige des DM de feu s’enflamme et inflige 4 DM de feu supplémentaire et l’état brûlure tant que la cible est dans la zone de la technique.
+Élémentaire de terre (8 XP)
+Vous pouvez créer des techniques qui invoque une créature élémentaire de terre. 
+En réussissant un test de caractéristique MAG, vous faites appel à une créature. Lancer à nouveau cette technique fait disparaître la première créature pour une nouvelle. L’élémentaire est immunisé au DM de terre et l’état Ralenti et Saignement et possède un point faible sont les DM de vent.
+Armure modulable (6 XP)
+Vous pouvez créer des techniques qui consomme des terres façonner pour donner des effets supplémentaires à la robe de pierre et ou décocher des cases de votre sauvegarde d’armure.
+État
+Renversé 
+Déstabiliser
+Immobilisé
+Ralenti 
+ Aéromancien
+L’aéromancien fait du vent une force de rupture. Ses rafales percent les défenses, arrachent les corps à leur position et les rejettent exactement là où il le souhaite. Chaque bourrasque peut devenir un coup fatal, chaque courant une trajectoire meurtrière. Sous son emprise, le champ de bataille cesse d’être un sol stable : il devient une tourmente.
+Passif
+Tempête déchaînée
+Quand vous effectuez une attaque qui n’est pas réduite par une sauvegarde, les DM de cette attaque deviennent sans limite.
+Sans limite
+Les jets sans limites permettent de lancer des dés additionnels pour chaque dé affichant la valeur maximum. Si le jet additionnel est aussi un jet maximum, alors relancez-le dès une nouvelle fois !
+Contrôle parfait
+Vous contrôlez parfaitement le vent que vous dégagez, ainsi quand vous utilisez un sort qui pousse une créature, vous pouvez décider dans quelle direction elle est déplacée et du nombre de mètres parcouru dans la limite maximum du jet effectué. (si vous pouvez pousser de 4m, vous pourrez choisir que la créature est poussée de 1, 2, 3 ou 4 m).
+Clé
+Sort (1 XP)
+Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 D6 aux DM. De base, un sort inflige des DM Magique.
+Condition
+Pénétration (3 XP)
+Si la technique inflige des DM de vent, alors la créature ne peut pas utiliser sa sauvegarde d'armure ou sa sauvegarde de parade. 
+Mécanique
+Aéromancien (1 XP)
+Vous pouvez créer des techniques autour du thème du vent et qui peuvent infliger des DM de vent.
+Poussé (2 XP)
+Vous pouvez créer des techniques qui permettent de pousser une créature de 1d6 mètre.
+
+
+Air ionisé (4 XP)
+Vous pouvez créer des techniques dont les courants deviennent instables lorsqu’ils sont chargés d’électricité. Si la zone de cette technique est affectée par une technique infligeant des DM de foudre, l’air est parcouru d’arcs électriques. Les créatures subissent 4 DM de foudre supplémentaire et subissent l’état choc.
+Élémentaire de vent (8 XP)
+Vous pouvez créer des techniques qui invoque une créature élémentaire de vent. 
+En réussissant un test de caractéristique MAG, vous faites appel à une créature. Lancer à nouveau cette technique fait disparaître la première créature pour une nouvelle. L’élémentaire est immunisé au DM de vent ainsi qu'aux état Renversé et Déstabilisé et Saignement et possède un point faible sont les DM de feu.
+État
+Renversé
+Déstabiliser 
+Dans les aires
+
+
+
+ MAGICIEN
+Les magiciens sont des érudits capables de lancer de nombreux sorts différents, illusion, rayon arcanique, télékinésie ou même invoquer des créatures. 
+Caractéristique principale : MAG, RAI, SAV et AUR
+Illusionniste
+L’illusionniste fait vaciller le réel jusqu’à ce que l’ennemi doute de ses propres sens. Il créer des leurres, de silhouettes trompeuses et de mirages capables de mordre ceux qui les défient. Sa lumière colore l’air, renforçant les siens ou consumant ce qui l’entoure. Entre éclat, mensonge et violence mentale, il transforme chaque regard en prise de risque.
+Passif
+Mauvaise pioche 
+À chaque fois qu’une créature entre en contact avec une de vos Illusions, vous pouvez effectuer une ATM qui déclenche une décharge d’énergie qui inflige 1d6 DM magique à la créature.
+Amélioration : 
+2 XP : augmentez de 1d6 les DM.
+Couleurs d’ambiance
+Quand vous créez de la lumière, vous donnez une teinte particulière à votre lumière, donnant des effets bénéfiques supplémentaires en fonction de la couleur pour toute créature entièrement baignée dans celle-ci.
+-	Bleu : +1 dé supplémentaire pour les tests de caractéristique.
+-	Rouge : +1d6 DM supplémentaire 
+-	Violet : +2 en PRC, PRD et PRM.
+-	Orange : +1 dé supplémentaire pour les tests de résistances.
+-	Vert : +3 m pour les actions sprinter.
+Clé 
+Sort (1 XP)
+Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 D6 aux DM. De base, un sort inflige des DM Magique.
+Condition
+Source lumineuse (2 XP)
+Lorsque que vous lancez un sort qui fait de la lumière, vous pouvez absorber autant de source de lumière à 12m de vous, pour ajouter 1d6 DM de Feu supplémentaire par source absorbée. 
+Mécanique
+Lumière (1 XP)
+Vous pouvez créer des techniques autour du thème de la lumière, si elles doivent infliger des DM alors ce seront des DM de Feu. 
+Illusionniste (1 XP)
+Vous pouvez créer des techniques qui créent des illusions visuelles, auditives ou olfactives.
+Invisibilité (3 XP)
+Vous pouvez créer des techniques qui rendent invisible.
+Silencieux (2 XP)
+Vous pouvez créer des techniques qui rendent silencieux.
+Mentale (2 XP)
+Vous pouvez créer des techniques qui inflige des DM mentaux.
+État
+Aveuglé
+Brûlure
+Peur 
+
+
+ Arcaniste
+L’arcaniste tisse ses sortilèges avec la précision d’un maître des rites. Immobile au cœur du danger, il enchaîne les formules, pose des sceaux, détourne les magies adverses et protège ses alliés. Entre ses mains, l’arcane devient une architecture de contrôle, de soin et de pièges savamment préparés.
+Passif
+Ritualiste
+Vous pouvez vous mettre en posture de rituel si vous ne vous êtes pas déplacés à ce tour. Dans cette position, après avoir effectué une action lancer un sort, vous pouvez lancer un sort complexe supplémentaire en action gratuite avec un malus de -3 en PRM.
+Cette posture prend fin si vous utilisez une réaction, vous vous déplacez, êtes déplacé ou subissez un état qui vous êtes incapacité. 
+Marque curative
+Lorsque vous ciblé une créature avec un sort qui possède la clé « rituel », vous pouvez le marquer pour la durée de la technique, pour un maximum de 1 marque maximum. Lorsque vous infligez des DM avec un sort, toutes les créatures marquées sont soigné de 1 PV.
+Amélioration : 
+5 XP : augmentez de 1 le maximum de marque.
+3 XP : augmentez de 1 le nombre de PV récupéré. 
+Clé
+Sort (1 XP)
+Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 D6 aux DM. De base, un sort inflige des DM Magique.
+Condition
+Écho (6 XP)
+Si la technique cible une créature affectée par « Marque curative », alors réactivez l’effets de toutes les marque active. 
+
+En position (-1 XP)
+Si vous êtes en posture de rituel, alors vous obtenez un emplacement de statistique.
+Réseau (4 XP)
+Si la technique est un sceau non activé, elle s’active si un autre sceau s’active.
+Mécanique
+Magie utilitaire (2 XP)
+Vous pouvez créer des sorts avec un concept utilitaire. 
+Les sorts utilitaires est un sort qui n’octroi pas un bonus de statistique, excepter une vitesse déplacement. 
+Sceau (2 XP)
+Vous pouvez créer des techniques qui ne s’activent pas immédiatement, mais prennent la forme d’un sceau magique placé sur une surface, un objet ou une zone à portée.
+Lors de la création, choisissez un déclencheur simple (une créature entre ou sort de la zone, une créature touche l’objet, une créature prononce une phrase). 
+Lorsque le déclencheur se produit, la technique s’active depuis l’emplacement du sceau. La technique obtient 2 emplacements de statistique. 
+Magie de défense (3 XP)
+Vous pouvez créer des techniques qui octroient un bouclier qui absorbe 3 DM.
+Purge (6 XP)
+Vous pouvez créer des techniques qui peuvent retirer tous les états.
+Contresort (8 XP)
+Vous pouvez créer des techniques capables d’entraver une magie. Effectuez un test de caractéristique en opposition (MAG vs MAG). En cas de réussite, choisissez l’un des effets suivants :
+-	Réduire la Puissance du sort d’une valeur égale la puissance de cette technique. 
+-	Réduire sa Portée ou sa Zone d’effet de moitié.
+-	Empêcher l’application d’un état ou d’un effet secondaire produit par ce sort.
+Déplacement magique (4 XP)
+Vous pouvez créer des techniques de déplacement magique ou pour parcourir une grande distance. Dans ce cas, vous pouvez convertir la portée en mètre, en kilomètre. 
+Force miroir (3 XP)
+Vous pouvez créer des techniques qui créer des structures qui permettre de faire ricocher un sort qui le percute. 
+
+ Envoûteur
+L’envoûteur noue des fils invisibles entre son esprit et celui de ses proies, puis les fait vibrer à distance. Pensées troublées, volontés brisées, sommeil forcé, ses ennemis cessent peu à peu de s’appartenir. Autour de lui, les objets se soulèvent, les armes changent de maître et les corps sont repoussés comme de simples pantins. Sa magie impose une domination froide, intime, terriblement difficile à fuir.
+Passif
+Lien
+Pour une action, vous effectuez un test de caractéristique MAG de difficulté égale à la perception passive d’une cible à 18m. En cas de réussite, vous tissez un lien invisible avec elle. Le lien persiste tant que vous restez conscient, et possède une portée de 1 kilomètre. Ce lien permet d’affecter individuellement ou en groupe toutes les créatures liées avec vos sorts affectant l’esprit. Ce lien à une barre de progression difficulté 3 + MAG/2.
+La créature peut tenter de s’y opposer chaque tour avec un test de caractéristique INS, uniquement si elle n’est pas déjà sous un autre effet de manipulation mentale. Le lien est rompu une fois l’objectif de la piste de progression atteint.
+Télékinésie
+Vous pouvez exercer votre volonté sur 1 groupe de créatures ou d’objets dans un rayon de 30 m.
+Un groupe correspond à des cibles espacées d’au moins 30 cm, dans un rayon de 9 m, pour un poids total maximal de 25 kg.
+En réussissant un test de caractéristique MAG vous permet d’ajouter un groupe supplémentaire à votre contrôle.
+Pour une action vous pouvez : 
+Déplacer un groupe d'objet ou de créature de 6m. Une créature peut réaliser un test en opposition (FOR VS MAG) à chaque tour pour résister à l’effet ou vous empêcher de lui arracher un objet. 
+Vous pouvez manipuler et attaquer avec une arme jusqu'à 6m (ATM) ou lancer un objet à 18m (ATM et 1d6 DM par tranche de 50KG). Vous utilisez votre modificateur de MAG pour les prérequis et le modificateur d'attaque et de DM de l'arme.
+Amélioration : 
+8 XP : augmentez de 1 le nombre de groupes d'objets que vous pouvez manipuler simultanément. (Maximum 3)
+4 XP : augmentez de 6m la portée de manipulation et d’attaque des objets. (Maximum 24m)
+2 XP : augmentez de 25 KG le total maximum de poids que vous pouvez porter.
+Clé
+Sort (1 XP)
+Vous pouvez utiliser la magie par canalisation ou par Magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 aux DM. De base, un sort inflige des DM Magique.
+Condition
+Contrôle (-1 XP)
+Si la cible est affectée par un état mental, alors la technique obtient un emplacement de statistique.
+Mécanique
+Télékinésie (1 XP) 
+Vous pouvez créer des techniques liées au déplacement d'objet ou de créature à distance. 
+Mentale (1 XP)
+Vous pouvez créer des techniques qui inflige des DM mentaux.
+Contrôle mental (4 XP)
+Vous pouvez créer des techniques autour du contrôle mental et de la lecture des pensées.
+Leurs barres de progression pour y résister à un objectif de 3 + MAG/2.
+Sommeil (1 XP)
+Vous pouvez créer des techniques qui affectent le sommeil.
+État
+Peur
+Folie
+Charmer
+Sommeil
+Sourd
+Renversé
+Déstabilisé
+
+ Nécromancien
+Le nécromancien traite la mort comme une matière docile. Les cadavres se relèvent à son appel, marchent, combattent, puis se disloquent pour nourrir une magie plus terrible encore. Son propre corps a déjà franchi une part du seuil : il endure l’agonie, ignore les besoins des vivants et arrache la vitalité d’autrui pour prolonger son œuvre. Là où il passe, les morts cessent de reposer.
+Passif
+Nécromancien
+Vous pouvez manipuler jusqu'à 1 cadavre en même temps. Une créature animée prend un emplacement de cadavre par rapport à sa taille. 
+-	Très petit, Petit, Moyenne : 1 cadavre
+-	Grand : 2 cadavres
+-	Très grand : 4 cadavres
+-	Colossale : 6 cadavres
+Amélioration : 
+4 XP : augmente de 1 le nombre maximum de cadavres manipulables en même temps.
+Résistance à la mort
+Lorsque vous êtes sensé sombrer dans l’inconscience, vous pouvez continuer à agir. Une nouvelle attaque réussie infligeant au moins 1 DM finira par vous achever. 
+Sans vie
+Vous êtes considéré comme étant sans vie. Vous n’avez plus besoin de vous sustenter ou de respirer. Votre sauvegarde insensible à la douleur améliorée de 2.
+Les soins vous infligent des DM à la place (la valeur maximale possible), Vous ne récupérez pas de PV naturellement en vous reposant, les morts-vivants vous considère comme l’un des leurs et ne vous attaque pas naturellement.
+Clé
+Sort (1 XP)
+Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 aux DM. De base, un sort inflige des DM Magique.
+Condition
+Nécrose (-1 XP)
+Si la cible est dans l'état nécrose, alors vous obtenez un emplacement de statistique.
+
+Démantèlement (3 XP)
+Vous pouvez réduire en poussière autant de cadavres animés que vous le souhaitez dans un rayon de 12 m et obtenir un emplacement de statistique amélioré d’autant de cadavres pendant 3 tours.
+Mécanique
+Drain de vie (3 XP)
+Vous pouvez créer des techniques qui vous soigne de la moitié de votre MAG en PV.
+Maître de la mort (2 XP) 
+Vous pouvez créer des techniques autour de l’utilisation et la création de corps et de la mort.
+Contamination (3 XP)
+Vous pouvez créer des techniques qui transmettent les états d’une créature à une autre. 
+Animation de mort-vivant (6 XP)
+Vous pouvez créer des techniques qui anime des cadavres. En réussissant un test de caractéristique MAG, vous faites appel à une créature.
+Les morts vivants sont immunisées aux DM Mentaux, et l’état, Saignement, Nécrose, Peur, Charmer, Affaibli
+État
+Nécrose 
+Peur
+Saignement
+
+ Invocateur
+L’invocateur combat rarement seul. À son appel surgissent des alliés façonnés pour une tâche précise : gardiens, prédateurs, éclaireurs ou monstres de guerre. Il nourrit leur puissance, adapte leurs talents et coordonne leur action comme les pièces vivantes d’un plan mouvant. Chaque créature appelée est un choix, chaque perte une absence lourde à porter. Entre maîtrise et sens du commandement, il bâtit sa force à travers celles qu’il convoque.
+Passif
+Invocateur expert
+Toutes vos invocations obtiennent un bonus de +1 puissance. (Ce bonus augmente seulement la puissance de leurs techniques).
+Amélioration :
+6 XP : augmentez le bonus de puissance de 1.
+Versatile
+Vous pouvez utiliser les clés, mécaniques, conditions et états des autres métier pour créer les techniques de vos invocations cependant, si vous ne la connaissez pas elle coute 2 fois plus d’XP.
+Invocateur
+Vous pouvez invoquer 1 seule invocation à la fois, quand une invocation meurt, elle ne peut être rappelée avant 24 heures. Si une invocation s’éloigne à plus de 100m, elle est automatiquement congédiée. Toutes invocations ne peuvent être invoquées que dans votre zone de contrôle. Congédiée une invocation est une action de réaction.
+Amélioration : 
+18 XP : augmentez de 1 le nombre d’invocation maximum.
+Clé
+Sort (1 XP) 
+Vous pouvez utiliser la magie par canalisation ou par Magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 aux DM. De base, un sort inflige des DM Magique.
+Condition
+Proximité (-1 XP)
+Si votre invocation est dans votre zone de contrôle alors vous obtenez un emplacement de statistique. 
+Soutient (3 XP) 
+Si la technique inflige des DM à une créature alors vos invocations obtiennent un emplacement de statistique.
+Coordination (3 XP)
+Si ciblez la même créature qu’une invocation, vous obtenez un emplacement de statistique.
+Mécanique
+Invocateur (2 XP) 
+Vous pouvez créer des techniques qui améliorent ou soutiennent vos invocations.
+Relais (4 XP)
+Vous pouvez utiliser une invocation comme point de départ de cette technique.
+Communion (6 XP)
+Vous pouvez créer des techniques qui vous permettent d’utiliser vos ressource (PV, sauvegardes), à la place de vos invocations.
+Bannissement (6 XP)
+Vous pouvez créer des techniques qui renvoient les créatures invoquées. Vous devrez réussir un test de caractéristique MAG difficulté complexe.  
+Invocation (5 XP)
+Vous pouvez créer des techniques qui invoquent une créature. Vous pouvez lui créer gratuitement une technique pour un équivalent de 6 d'XP maximum.
+ INGENIEUR
+L’ingénieur est un spécialiste en chimie et en bricolage. 
+Caractéristique principale : ROB, HAB, RAI et SAV
+Ingénieur
+L’ingénieur arrache l’avenir au fer, à l’huile et à la poudre. Dans ses ateliers naissent automates, armes mécanisées, véhicules grondants et prothèses capables de défier la chair. Sur le terrain, il répare, improvise, arme des gadgets et fait parler les explosifs lorsque la finesse ne suffit plus. Chaque invention est une victoire contre les limites du monde.
+Passif
+Invention
+Vous pouvez créer des inventions. Ce processus est détaillé dans le chapitre 4 équipements, l’ingénierie.
+A la création de votre personnage vous pouvez créer votre première invention sans avoir à dépenser 1 matériaux d'ingénierie complexe.
+Raffinage
+Vous savez fabriquer votre propre poudre à canon et raffinée de l’huile. Ce passif utilise une piste de progression de difficulté 4.
+Vous pouvez effectuer un test de caractéristique SAV pour faire progresser la piste. Chaque test correspond à 1 heure de travail. A chaque fois que vous atteignez l’objectif vous fabriquer 1 dose de poudre à canon ou 1 litre d’huile.
+Vous devez ranger votre poudre dans une sacoche spéciale appelée réserve de poudre sinon la poudre est inutilisable après 24h.
+Vous pouvez utiliser une unité de poudre à canon quand vous effectuez une ATD avec une arme à poudre pour obtenir un bonus de 1d6 DM.
+Amélioration : 
+2 XP : augmentez de 1 la quantité de poudre et d’huile créer chaque jour. 
+Gadget
+Ce passif utilise une piste de progression de difficulté égale à 4 + 2 par gadget déjà créer. Vous devez effectuer un test de caractéristique RAI pour fabriquer un gadget. Chaque test correspond à 4 heures de travail.
+Il faut dépenser 2 XP et 2 matériaux d'ingénierie intermédiaire pour débuter la fabrication du gadget.
+Un gadget possède une fonction et consomme 1 litre d'huile par jour pour être utilisé.
+Explosif
+En réussissant un test de caractéristique RAI difficulté 1, vous créez un explosif. Un explosif inflige 2d6 DM de feu par dose de poudre utilisée pour sa fabrication. Vous pouvez y ajouter un seul effet supplémentaire en dépensant 6 matériaux d'ingénierie de base.
+Lancer un explosif est une ATD avec une portée de 2 * HAB en mètre.
+Condition
+Chargé (-1 XP)
+Si vous avez utilisé une dose de poudre à canon, vous obtenez un emplacement de statistique.
+Mécanique
+Arme à poudre (3 XP)  
+Vous pouvez créer des techniques qui utilisent la règle des armes à poudre, des armes mécaniques et des explosifs.
+Brulant (2 XP)
+Vous pouvez créer des techniques qui font des DM de feu.
+Electrique (2 XP)
+Vous pouvez créer des techniques qui font des DM de foudre.
+Explosif lourd (4 XP)
+Vous pouvez créer des techniques qui consiste à fabriquer un explosif qui ne pas être lancé et qui inflige 2d6 DM de feu par dose de poudre utiliser. Les dégâts sont doublés contre une structure.
+Fabriquer cet explosif utilise une piste de progression de difficulté égale à 2 + dose de poudre utiliser. Chaque test de caractéristique RAI correspond à une action ou 1 minute.
+État
+Renversé
+Brûlure
+Choc
+Aveuglé
+Saignement
+
+
+ RODEUR
+Un rôdeur est un survivaliste, il connaît la nature comme sa poche et sait très bien manier les armes à distance.
+Caractéristique principale : ROB, AGI, PER et INS
+Tireur
+Le tireur choisit son angle, retient son souffle et verrouille sa cible. Depuis une position sûre, il couvre le terrain, frappe au moment exact et resserre peu à peu son tir jusqu’à ne laisser aucune issue. Ses projectiles trouvent des trajectoires improbables, ricochent sur le décor ou clouent l’ennemi là où il se croyait protégé. Chaque déplacement compte, chaque seconde immobile devient une menace.
+Passif 
+Esquive
+Votre sauvegarde d’esquive est améliorée de 1.
+Sentinelle
+Si vous ne vous êtes pas encore déplacé ce tour, vous pouvez vous mettre en position de sentinelle. Vous gardez cette position tant que vous ne vous déplacez pas. Pendant cette période, vous agissez en dehors de l’initiative. Vos actions deviennent des actions de réaction et vous pouvez les utiliser pour effectuer des ATD. 
+Acquisition de cible
+Si vous avez déjà attaqué une créature, vous pouvez garder le même jet d’attaque avec un bonus de +1 en PRD cumulable, si vous l’attaquer à nouveau. Ce bonus disparaît si vous attaquez une autre créature ou que vous vous déplacez.
+Condition
+En hauteur (-1 XP)
+Si vous êtes en hauteur par rapport à la cible vous obtenez un emplacement de statistique.
+Tir préparé (3 XP)
+Si vous ne vous êtes pas déplacer au dernier tour, vous obtenez un emplacement de statistique.
+Mécanique
+Attaques à distance (3 XP)
+Vous pouvez créer des techniques autour des règles d’attaque à distance et les modifier.
+Ricochet (2 XP) 
+Vous pouvez créer des techniques d’attaque ATD qui permettent au projectile de rebondir une fois sur le décore avant d’atteindre une cible. 
+Tir multiple (8 XP)
+Vous pouvez créer des techniques qui permettent une attaque supplémentaire. Le bonus de DM de base compte pour les 2 attaques.
+Tir d’interception (4 XP)
+Vous pouvez créer des techniques qui s’utilsie en réaction à un type d’action (déplacement, attaque, lancer un sort, chercher, se cacher, etc.), la créature doit effectuer un test de résistance (ROB) ou voir son action annuler. 
+Si la technique est une attaque, ses DM son divisé par 2.  
+Sprint (2 XP)
+Vous pouvez créer des techniques qui font effectuer une action Sprinter.
+Sprinter
+Vous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.
+État
+Saignement
+Immobilisé
+
+ Chasseur
+Le chasseur désigne sa proie, puis le monde autour d’elle se referme. Il attend l’isolement, l’angle mort, le souffle de trop, et frappe là où la chair cède le mieux. Pisteur patient ou prédateur lancé à pleine course, il excelle à poursuivre, surprendre et achever les créatures qui pensaient encore pouvoir fuir. Face à lui, chaque faiblesse devient une condamnation.
+Passif
+Proie
+Au début du combat, vous choisissez une cible. Jusqu'à ce que la cible soit vaincue, vous obtenez un bonus de +1 en précision.
+Quand la cible est vaincue, vous pouvez choisir une nouvelle cible.
+Amélioration : 
+4 XP : augmentez de 1 le bonus de précision.
+Isolée
+Vous obtenez un bonus de +2d6 DM contre les créatures isolées. Quand aucune créature se trouve à 3m autour d’une créature, elle est considérée isolée.
+Point faible
+Vous obtenez un bonus de DM dans les conditions suivantes :
++1d6 DM pour attaque surprise
++1d6 DM pour une cible isolée
++1d6 DM pour une cible est la proie
++1d6 DM pour une cible avec moins d’initiative
++1d6 DM pour une cible de dos
+Le bonus maximum est de 1d6 DM.
+Amélioration : 
+2 XP : augmentez de 1d6 le bonus maximum de DM (maximum 5d6).
+Condition
+Traque (-1 XP)
+Si la cible est isolée/proie la technique obtient un emplacement de statistique.
+Contournement (5 XP)
+Vous ignore les malus liés au couvert si la cible est votre proie.
+
+
+Isolation (6 XP)
+Si la cible de la technique est isolée, alors elle ne peut pas utiliser sa sauvegarde d’esquive et de parade.
+Mécanique
+Sprint (2 XP)
+Vous pouvez créer des techniques qui font effectuer une action Sprinter.
+Sprinter
+Vous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.
+Anatomie (2 XP)
+Vous pouvez créer des techniques qui consistent à trouver les points fort ou faibles des créatures.
+Silencieux (2 XP)
+Vous pouvez créer des techniques qui rendent silencieux.
+Chasseur (3 XP)
+Vous pouvez créer des techniques autour de la règle de silence ou de poursuite.
+Poursuite (4 XP)
+Vous pouvez créer des techniques qui vous permet de poursuivre une créature indéfiniment tant qu’elle est proie et ce même si le combat se termine. 
+Cependant dans ce cas la créature reste votre proie et vous ne pourrais pas en choisir une nouvelle sauf si vous abandonner ce qui met fin à la technique.
+État
+Saignement
+Immobilisé
+Blessure grave
+
+ Scout
+Le scout ouvre la route là où les chemins s’effacent. Il endure les marches trop longues, les nuits sans repos et les terres qui brisent les moins tenaces. Toujours debout quand les autres s’écroulent, il revient même après avoir frôlé la mort. Éclaireur, guide et guérisseur de fortune, il mène les siens à travers les régions hostiles avec l’obstination de ceux qui savent que s’arrêter revient souvent à disparaître.
+Passif
+Voyageur
+Vous obtenez 6 Points de fatigue maximum supplémentaires et vous êtes avantagé pour les tests de voyage.
+Amélioration : 
+4 XP : augmentez de 6 les points de fatigue obtenue. 
+Éclaireur
+Au début d'un combat, vous pouvez immédiatement effectuer une action sprinter en action gratuite.
+Condition
+Engager (-1 XP)
+Si vous êtes engagé avec une créature, vous obtenez un emplacement de statistique.
+Mécanique
+Sprint (2 XP) 
+Vous pouvez créer des techniques qui font effectuer une action Sprinter.
+Sprinter
+Vous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.
+Baroudeur (2 XP)
+Vous pouvez créer des techniques autour de la règle de voyage et la modifier.
+Guide (1 XP)
+Vous pouvez créer des techniques qui aident vos alliés lors d'un voyage.
+Herbe médicinal (3 XP)
+Vous pouvez créer des techniques qui vous permettent de créer un mélange d’herbe qui soigne les créatures qui le consomme. Cette technique demande toujours 1 heure de recherche de composant en milieu naturel.
+Soin des blessures graves (10 XP)
+Vous pouvez créer des techniques qui soignent les blessures graves.
+Retraite (3 XP)
+Vous pouvez créer des techniques qui vous permet de vous désengager automatiquement sans test. 
+État
+Immobilisé
+Renversé
+
+ Dompteur 
+Le dompteur partage la route avec une bête qui a choisi de le suivre ou qu’il a patiemment façonnée pour survivre à ses côtés. Ensemble, ils chassent, chargent, protègent et se comprennent d’un regard. Chaque combat devient un duo brutalement précis, où l’instinct animal répond à l’ordre murmuré. Il élève son compagnon comme une arme vivante, mais aussi comme un allié dont la perte laisserait une absence impossible à remplacer.
+Passif
+Entraînement
+Vous pouvez entraîner votre compagnon animal. Vous pouvez utiliser votre XP pour créer des techniques pour vos compagnons.
+Vous pouvez dépenser de XP pour augmenter la valeur des caractéristiques de vos compagnons. La valeur XP augmente plus le compagnon à une haute valeur dans cette caractéristique. 
+1-2 : 3 XP
+3-5 : 5 XP
+6-10 : 7 XP
+11-15 : 9 XP
+16-18 : 11 XP
+Dompteur
+Vous pouvez posséder 1 compagnon animal.
+Amélioration : 
+8 XP : augmente de 1 le maximum de compagnons disponibles. 
+Position de combat
+Au début de votre tour, vous pouvez donner une position de combat à votre compagnon qui lui octroie un bonus : 
+-	Attaque : +2 en précision
+-	Défense :  +2 en DEF
+-	Rapide : +3 initiatives
+Condition
+Coordonnée (3 XP)
+Si vous effectuez une action au même moment de l'initiative ou en coopération, vous obtenez tous les deux un emplacement de statistique. 
+Position d’attaque (1 XP)
+Si votre compagnon est en position d’attaque, vous obtenez un emplacement de statistique.
+
+Position défensive (1 XP)
+Si votre compagnon est en position de défense, vous obtenez un emplacement de statistique.
+Position rapide (1 XP)
+Si votre compagnon est en position rapide, vous obtenez un emplacement de statistique.
+Assaut coordonné (4 XP)
+Si vous attaquez une même cible que votre compagnon dans le même tour, vous obtenez un avantage au test d’attaque.
+Mécanique
+Dompteur (1 XP)
+Vous pouvez créer des techniques autour des compagnons animaux. 
+Commande instinctive (6 XP)
+Vous pouvez ordonner une action de réaction à votre compagnon (attaque, mouvement) en dépensant une réaction.
+Changement de position (4 XP)
+Vous pouvez créer une technique qui permet à votre compagnon de changer de position.
+Vétérinaire (3 XP)
+Vous pouvez créer des techniques de soin non magique pour les animaux.
+
+
+ ROUBLARD
+Les roublards sont les spécialistes de la discrétion, ce qui leur permet de dérober, assassiner ou récolter des informations très facilement.
+Caractéristique principale : AGI, HAB, PER et BAG
+Voleur
+Le voleur survit par l’audace, la discrétion et l’art de frapper quand personne ne l’attend. Serrures, pièges, poches et secrets cèdent sous sa précision. Dans l’ombre, il observe, détourne l’attention, improvise avec ce que le monde lui laisse sous la main, puis exploite la moindre faille. Il connaît les signes des bas-fonds et parle une langue que les honnêtes gens n’entendent jamais.
+Passif
+Doigt de fée
+Vous pouvez utiliser votre HAB plutôt que votre MAG pour désamorcer un piège magique.
+Habile
+Vous obtenez 2 dés supplémentaires au test de caractéristique HAB ou AGI pour effectuer un larcin ou être discret. 
+Opportuniste
+Effectuer une attaque d’opportunité est une action gratuite.
+Code des roublards
+Vous connaissez le langage codé, utilisé par tous les roublards. Vous pourrez ainsi transmettre des informations via un mélange de dialectes et gestuelles que seuls les initiés pourront comprendre. 
+Condition
+Opportunité (2 XP)
+Si vous êtes en situation d'avantage (numérique, dans le dos, etc..), vous pouvez effectuer une attaque d'opportunité. 
+Mécanique
+Frappe non létale (1 XP)
+Vous pouvez créer des techniques autour de la frappe non létale.
+Créer l’avantage (3 XP)
+Vous pouvez créer des techniques qui vous mettent en situation d'avantage pour votre prochaine action.
+Improvisation (2 XP)
+Vous pouvez créer des techniques autour de l'improvisation (créer une arme improvisée, se défendre avec un objet improbable, etc..).
+Larcin (1 XP)
+Vous pouvez créer des techniques autour des larcins. 
+Espion (1 XP) 
+Vous pouvez créer des techniques autour de la récolte d'informations. 
+État
+Aveuglé
+Renversé
+
+ Ombre
+L’ombre choisit une victime, puis s’attache à elle comme une malédiction. Même dans la fuite, même derrière les murs, la cible reste traquée, vulnérable à ses frappes venues de l’obscurité. Sa silhouette s’étire au-delà du naturel, surgit là où nul ne l’attend et se dérobe avant la riposte. Difficile à achever, capable de se nourrir de la vie qu’elle arrache, l’ombre transforme la traque en condamnation.
+Passif
+Marque de l’ombre
+Vos attaques marquent l’ombre d’une cible pendant 3 tours. Tant que la cible est marquée, vous savez où elle se trouve et vous infligez 1d6 DM supplémentaire sur vos ATC et ATD. La marque ne s'efface qu'à la fin de la durée ou quand vous vous êtes éloignée de 72m. Il ne peut y avoir qu’une seule créature marquée par “Marque de l’Ombre” à la fois.
+Amélioration : 
+3 XP : augmente de 1d6 les DM infligés.
+Ombre étendu
+Votre zone de contrôle est augmentée de 1.5m.
+Instinct de survie
+Les attaques qui sont sensé vous achever, inflige la moitié des DM qu’elles devraient infliger.
+Clé
+Sort (1 XP)
+Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 au DM. De base, un sort inflige des DM magique.
+Condition
+Marqué (-1 XP)
+Si la cible est marquée, vous obtenez un emplacement de statistique.
+Mécanique
+Ombre (1 XP)
+Vous pouvez créer des techniques autour du thème de de l'ombre.
+Drain de vie (3 XP)
+Vous pouvez créer des techniques qui vous soigne de la moitié de votre MAG en PV.
+
+
+Se cacher (3 XP)
+Vous pouvez créer des techniques autour de la règle se cacher.
+Sprint de l’ombre (3 XP)
+Vous pouvez créer des techniques qui font effectuer une action Sprinter améliorée ou vous lancez 2d6 au lieu d’un.
+Sprinter
+Vous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.
+Invisibilité (3 XP)
+Vous pouvez créer des techniques qui rendent invisible.
+Esquive (3 XP)
+Vous pouvez créer des techniques autour de la règle de sauvegarde d’esquive.
+État
+Aveuglé
+Peur
+Saignement
+Silence
+
+ Assassin
+L’assassin frappe dans l’instant où la vigilance se relâche. Mobile, précis, toujours prêt à exploiter une ouverture, il enchaîne les gestes rapides, les projectiles discrets et les attaques préparées dans l’ombre. Une cible surprise ne reçoit jamais un coup anodin : chaque lame cherche un organe, une artère, une fin nette. Sa meilleure victoire est celle dont personne ne comprend immédiatement qu’elle a commencé.
+Passif
+Esquive
+Votre sauvegarde d’esquive est améliorée de 1.
+Vulnérable
+Quand une créature devient :
+•	Renversé,
+•	Aveuglé,
+•	Surprise,
+•	Immobilisé,
+•	Qu’elle ne vous voit pas
+Elle est considérée vulnérable pendant cette durée.
+Tueur né
+Lorsque vous effectuez une attaque surprise, vous infligez toujours au moins HAB/2 DM.
+Condition
+Attaque surprise (-1 XP)
+Si vous effectuez une attaque surprise, votre technique obtient un emplacement de statistique.
+Exécution (-1 XP)
+Si la cible est vulnérable, vous obtenez un emplacement de statistique.
+Précision (3 XP)
+Vous pouvez relancer 2 dés échouez lors d’une attaque, si vous votre cible ne vous voit pas.
+Mécanique
+Sournois (4 XP)
+Vous pouvez créer des techniques autour de la règle d’attaque surprise.
+Exécution (10 XP)
+Vous pouvez créer des techniques qui s’utilise en action gratuite immédiatement après qu’une créature devienne vulnérable.
+Vous ne pouvez utiliser qu’une seule technique de ce type à chaque itération.
+
+Sprint (1 XP)
+Vous pouvez créer des techniques qui font effectuer une action Sprinter.
+Sprinter
+Vous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.
+Se cacher (3 XP)
+Vous pouvez créer des techniques autour de la règle se cacher et la modifier.
+État
+Saignement
+ MOINE
+Le moine est un artiste martial qui a forgé son corps et son esprit au cours d’un entraînement intense.  
+Caractéristique principale : FOR, AGI, ROB et INS
+École du poing volant
+Les moines du Poing Volant suivent la doctrine du “mouvement perpétuel” : ne jamais rester immobile, toujours bondir, tournoyer, danser.
+Leur entraînement consiste à sauter entre des piliers de bois, courir sur des cordes, esquiver des sacs de sable suspendus… jusqu’à apprendre à voler quelques secondes grâce à la maîtrise de l’élan et du souffle.
+Passif
+Danse périlleuse 
+Ce passif utilise une piste de progression sans objectif.
+Quand vous effectuez une ATC et pouvez effectuer un test de caractéristique AGI qui progresser la piste. Vous vous propulsez dans les aires d’une hauteur en mètre égal a la valeur la plus élever de la case cocher sur votre piste.
+Au début du tour suivant, en atterrissant, vous pouvez vous déplacer dans les airs d’une distance égale à la hauteur à laquelle vous êtes. Vous pouvez effectuer une ATC en atterrissant pour vous repropulser dans les airs. Dans ce cas, vous êtes considéré comme étant resté dans les airs et ne subissez aucun DM de chute. La piste se réinitialise quand vous touchez le sol.
+Limitation : vous ne pouvez pas vous propulser en l’air si vous portez une armure intermédiaire ou une armure lourde.
+Propulser dans les airs : quand vous êtes dans les airs, au début de votre tour, vous chutez et subissez les DM de chute correspondant à la distance de chute, sauf si vous réussissez un test de caractéristique AGI de difficulté égale 1 * tranche de 3m de chute.
+Propulsion et engagement : quand vous vous propulsez en l’air, si vous êtes dans la zone de contrôle d’une créature, elle peut utiliser une Action de réaction et effectuer un test en opposition (FOR VS AGI) pour vous maintenir au sol.
+Artiste acrobatique
+Vous sautez deux fois plus loin. Dans les airs, votre sauvegarde d’esquive est améliorée de 1. 
+Amélioration : 
+6 XP : améliorez de 1 la sauvegarde d’esquive.
+
+Artiste martial
+Vous pouvez effectuer 2 actions complexes par tour (Cela ne vous octroie pas une action supplémentaire).
+Amélioration : 
+8 XP : vous obtenez une action supplémentaire (non cumulable).
+Condition
+Dans les airs (-1 XP) 
+Si vous êtes dans les aires alors vous ou votre technique obtenez un emplacement de statistique. 
+Enchaînement (3 XP)
+Vous pouvez utilisez cette technique en action non complexe, mais avec un malus de -6 en précision si est une attaque ou une difficulté augmentée de 1 si c’est un rituel.
+Mécanique
+Sprint (2 XP)
+Vous pouvez créer des techniques qui font effectuer une action Sprinter.
+Sprinter
+Vous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.
+Attaque supplémentaire (4 XP)
+Vous pouvez créer des techniques qui peuvent octroyer une attaque supplémentaire en réussissant un test de caractéristique AGI difficulté 2. Le bonus de DM de base compte pour les 2 attaques.
+Combat aérien (4 XP)
+Vous pouvez créer des techniques liées au combat dans les airs qui peuvent octroyer un emplacement de statistique tous les 3m dans les airs.
+État
+Renversé
+Douleur
+Dans les airs
+
+ École des éléments
+Les moines de cette école gravent leur peau de tatouages, hérités d’anciens maîtres.
+Chaque tatouage est un lien vivant avec l’élément : chaleur du feu, calme glacial, vibration électrique, lourdeur de la terre, légèreté de l’air.
+Ces moines méditent pour harmoniser leur souffle avec leur élément.
+Passif
+Tatouage élémentaire
+Vous possédez un tatouage en lien avec les éléments.
+Au début du combat et à chaque début de tour vous choisissez un élément.
+Feu : Vos ATC infligent INS/2 DM supplémentaires et applique l’état brulure.
+Glace : Vous obtenez un bonus de +3 en DEF et vous infligez l’état gelée quand vous utilisez votre sauvegarde de parade à une créature qui effectue une ATC contre vous.
+Terre : Votre sauvegarde d’armure est améliorée de 1 et vous êtes immunisé à état renversé et déstabilisé.
+Vent : Vous obtenez un bonus de +3m à votre vitesse de marche et votre esquive est amélioré de 1.
+Foudre : Vous obtenez un bonus de +3 en initiative. Vos ATC obtiennent un bonus de +3 en PRC et infligent l’état choc.
+Tatouage évolutif 
+Votre tatouage change de style selon votre concentration. Pour une action vous pouvez le faire passer d’une phase supérieure ou inférieure. 
+Phase 1 : Votre tatouage brille et applique ces effets indiqués par « Tatouage élémentaire »
+Phase 2 : Il quitte légèrement votre peau et vous octroi une arme naturelle au choix. Vous devrais repasser en phase 1 pour perdre l’arme naturelle et en choisir une nouvelle.
+Phase 3 : Le tatouage tourne autour de votre corps et peux effectuer une ATC en action gratuite une fois par tour.
+Phase 4 :  Votre tatouage se détache de votre corps est devient une créature à part entière. Mais vous perdez tous les bonus liés à celui-ci.
+Au début du combat vous commencé phase 1. 
+
+
+Nom	Tatouage	XP	
+PV 		Archétype	Anomalie
+								Taille	Moyenne
+Vitesse	Initiative	DEF	Magie
+12m	AGI + INS 	1+ AGI /2	-
+FOR	ROB	HAB	AGI
+Votre FOR/2	Votre ROB/2	Votre HAB/2	Votre AGI/2
+PER	INS	RAI	SAV
+Votre PER/2	Votre INS/2	Votre RAI/2	Votre SAV/2
+AUR	BAG	MAG	CHA
+Votre AUR/2	_	Votre MAG/2	Votre CHA/2
+PRC	PRD	PRM
+FOR/2	HAB/2	MAG/2
+Action	1	Réaction	1
+Sauvegardes
+Insensible												
+Parade												
+Couvert												
+Esquive												
+Magique												
+Nom	Précision	Portée	DM
+Griffe	PRC	CAC	HAB/2 d6
+Frappe	PRC	CAC	FOR/2 d6
+Nom	Description
+Tatouage vivant	Au début de chaque tour vous choisissez un élément et obtenez le bonus lié a « Tatouage élémentaire »
+Condition
+Phase 2 (-1 XP)
+Si le tatouage est en phase 2, vous obtenez un emplacement de statistique.
+Phase 4 (-3 XP)
+Si le tatouage est en phase 4, vous obtenez un emplacement de statistique.
+Mécanique
+Manifestation (3 XP)
+Vous pouvez créer des techniques qui prolongent votre tatouage hors de votre corps, ce qui vous permet d’effectuer une ATC avec la statistique de portée.
+Phasage (6 XP)
+Vous pouvez créer des techniques qui vous font changer de phase.
+État
+Renversé
+Immobilisé
+ École du ki
+Les disciples de cette école cherchent à écouter leur flux intérieur qui traverse tout être vivant. Ce sont des experts en méditation pour contrôler la douleur et vider l’esprit.
+Passif
+KI
+Chaque souffle et chaque attaque encaissée nourrit votre Ki, que vous libérez ensuite pour accomplir des exploits dépassant les limites du corps humain.
+Vous gagnez 1 KI quand :
+•	Vous perdez des PV
+•	Vous esquiver complément une attaque avec uniquement votre sauvegarde d’esquive.
+•	Vous parez complément une attaque avec uniquement votre sauvegarde de parade.
+•	Vous Absorbez complément un sort avec uniquement votre sauvegarde magique. 
+Ce KI vous permet de supprimer les limites de votre corps, pour une action de réaction vous pouvez consommer votre KI pour obtenir un des bonus suivants pendant 1 tours.
+1 KI : Vous ignorez les DM de chutes.
+2 KI : Vous ignorez les attaques d’opportunité.
+3 KI : Vous êtes immunisé aux états physiques.
+4 KI : Vous vous soignez d’une blessure grave.
+5 KI : Vous continuez à combattre malgré l’inconscience.
+Absorption
+Vous obtenez une sauvegarde magique de 2.
+Amélioration :
+8 XP : Améliorez votre sauvegarde magique de 1.
+Quand vous annulez tout les DM d’un « sort » avec uniquement votre sauvegarde magique ont dit que vous l’avez « absorbé ». 
+Corps parfait
+Votre corps est une arme.
+Vos attaques à mains nues infligent des DM magique si vous avez consommée du KI à ce tour.
+Condition
+KI (-1 XP)
+Si vous avez consommer du KI alors votre technique obtient un emplacement de statistique.
+
+Contre-attaque (6 XP)
+Vous pouvez activer la technique en action gratuite si vous annuler au moins la moitié des DM subit d’une attaque avec votre sauvegarde d’esquive ou de parade.
+Absorbé (-2 XP)
+Si vous avez absorbez un sort, vous obtenez un emplacement de statistique.
+Mécanique
+Renforcement (1 XP)
+Vous pouvez créer des techniques qui consomment 1 point de KI pour renforcer votre corps. 
+Une attaque obtient INS/2 D6 DM supplémentaire. 
+Elle permet aussi de sauter plus haut, courir plus vite, augmenter votre force ou robustesse.
+Si elle dure plusieurs tours alors elle consomme 1 point de KI par tour.
+Déplacement spirituel (3 XP)
+Vous pouvez créer des techniques qui consomment 1 point de KI pour effectuer des actions au-delà de la limite du corps. 
+•	Marcher sur l’eau.
+•	Marcher sur les murs.
+•	Voler.
+Si elle dure plusieurs tours alors elle consomme 1 point de KI par tour.
+Projection du Ki (4 XP)
+Vous pouvez créer des techniques qui vous permet de faire des projections de KI. Elles consomment 1 de KI et infligent INS/2 D6 DM supplémentaire et vous permet d’effectuer une ATC avec la statistique de portée.
+Esquive (3 XP)
+Vous pouvez créer des techniques qui consomment 4 points de KI pour éviter une attaque.
+Soigneur (3 XP)
+Vous pouvez créer des techniques qui vous permette de soigner une créature contre 1 de KI.
+État
+Renversé
+
+ École de l'homme saoule
+L’adepte de l’homme saoul combat dans un équilibre trompeur, entre relâchement apparent et maîtrise parfaite. Sa démarche chancelle, ses gestes semblent partir trop tard ou trop loin, puis la riposte surgit avec une précision brutale. L’alcool délie son corps, trouble la lecture de ses intentions et pousse ses ennemis à le sous-estimer. Derrière l’allure d’un ivrogne se cache un combattant insaisissable, capable de transformer chaque faux pas en ouverture mortelle.
+Passif 
+Technique de l’homme saoul
+Le maître de l'homme saoul ne distingue plus le vrai du faux. Tantôt réellement ivre, tantôt simplement imprévisible, vous alternez entre ces deux états pour désorienter vos adversaires.
+Vous pouvez être dans 3 états.
+Sobre : Aucun bonus
+Ébriété lucide : Pour une action, vous adoptez volontairement une démarche titubante. Vous paraissez ivre sans l'être et vous ne subissez aucun malus.
+Dans cette état les gens vous prennent moins au sérieux se qui peut vous octroyer un avantage en BAG ou au contraire un désavantage selon la situation.
+Vous êtes considéré comme étant en Ébriété lucide.
+Ébriété : Lorsque vous buvez une dose d'alcool alors que vous êtes en Ébriété lucide, vous devenez réellement ivre pendant une heure.
+Vous obtenez une action supplémentaire mais vous subissez les malus liés à ébriété.
+Lorsque cette durée prend fin, vous retournez automatiquement en Ébriété lucide.
+Ébriété
+Vous subissez un malus de -3 en précision et DEF, et vous subissez un désavantage en AGI et PER.
+Combat sans armure
+En état d’ébriété lucide votre sauvegarde de parade et d’esquive est amélioré de 1.
+En état d’ébriété vos ATC infligent 2D6 DM supplémentaires.
+Condition
+Ébriété lucide (-1 XP)
+Si vous êtes en état d'ébriété lucide alors vous obtenez un emplacement de statistique.
+
+Ébriété (-2 XP)
+Si vous êtes en état d'ébriété alors vous obtenez un emplacement de statistique.
+Mécanique
+Dégrisement (3 XP)
+Vous pouvez créer des techniques qui vous permet de passer de l’état d’ébriété à l’état ébriété lucide.
+Feinte (2 XP)
+Vous pouvez créer des techniques qui vous permet d’effectuer une action sprinter sans pouvoir n’être engager ni subi d’attaque d’opportunité. Elles ne peuvent être utiliser que dans l’état d’ébriété lucide.
+Sprinter
+Vous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.
+Contre-attaque (4 XP) 
+Vous pouvez créer des techniques qui s’utilise en action gratuite après avoir annulé complémentent les DM d’une attaque avec vos sauvegardes. Elles ne peuvent être utiliser que dans l’état d’ébriété lucide.
+Provocation (2 XP)
+Vous pouvez créer des techniques qui utilise une piste de progression de difficulté égale à 3+ AUR/2. A chaque tour la cible effectuera un test de caractéristique RAI. Tant qu’elle n’a pas atteint l’objectif elle sera forcée de vous attaquer. Elles ne peuvent être utiliser que dans l’état d’ébriété lucide.
+Parade (3 XP)
+Vous pouvez créer des techniques autour de la sauvegarde de parade et modifier son comportement.
+Balayages (2 XP)
+Vous pouvez créer des techniques qui vous font effectuer 2 attaques au lieu d’une. L’attaque supplémentaire n’obtient aucun bonus. Elles ne peuvent être utiliser que dans l’état d’ébriété.
+Sans retenue (6 XP)
+Vous pouvez créer des techniques qui infligent FOR/2 D6 DM supplémentaire, lancer un objet 2 fois plus loin ou un avantage pour une action physique.
+État
+Renversé
+Douleur
+Déstabilisé

@@ -1,0 +1,134 @@
+[
+  {
+    "name": "Petit bouclier",
+    "type": "shield",
+    "img": "icons/equipment/shield/buckler-wooden-boss-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Si vous équipez le petit bouclier avec des sangles, vous pourrez manier une arme à deux mains et profiter de ses bonus.\n\nIf you equip the buckler with straps, you can wield a two-handed weapon and still benefit from its bonuses.",
+      "equipped": false,
+      "weight": 2,
+      "base": "buckler",
+      "category": "light",
+      "defBonus": 1,
+      "defense": 1,
+      "saves": {
+        "dodge": 0,
+        "parry": 1,
+        "pain": 0,
+        "cover": 0,
+        "armor": 0,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "Maîtrise des armures légères",
+        "description": "Lorsque vous êtes équipé d’une armure légère et que vous utilisez une sauvegarde d’esquive, vous pouvez effectuer une action de dégagement suivit d’un sprint en utilisant votre réaction.\nDe plus, vous n’êtes pas affecté par le malus d’armure quand vous effectuez une action, lancer un sort."
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "shield.buckler",
+        "catalogRevision": 1,
+        "translatedNameEn": "Buckler",
+        "translatedSkillNameEn": "Light Armor Mastery",
+        "translatedSkillDescriptionEn": "While wearing light armor and using a dodge save, you may take a disengage action followed by a sprint using your reaction.\nIn addition, you are not affected by armor penalties when taking an action or casting a spell."
+      }
+    }
+  },
+  {
+    "name": "Grand bouclier",
+    "type": "shield",
+    "img": "icons/equipment/shield/buckler-wooden-boss-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous pouvez accrochez votre grand bouclier dans votre dos, dans ce cas vous bénéficier de son bonus de DEF uniquement si vous êtes attaqué dans le dos.\n\nYou can strap your large shield to your back; in that case, you benefit from its DEF bonus only when attacked from behind.",
+      "equipped": false,
+      "weight": 2,
+      "base": "large_shield",
+      "category": "medium",
+      "defBonus": 2,
+      "defense": 2,
+      "saves": {
+        "dodge": 0,
+        "parry": 2,
+        "pain": 0,
+        "cover": 0,
+        "armor": 0,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "Maîtrise des armures intermédiaires",
+        "description": "Lorsque vous êtes équipé d’une armure intermédiaire, vous n’êtes pas affecté par le malus d’armure quand vous effectuez une action, lancer un sort et votre Vitesse de déplacement n'est plus réduite."
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "shield.large_shield",
+        "catalogRevision": 1,
+        "translatedNameEn": "Large Shield",
+        "translatedSkillNameEn": "Medium Armor Mastery",
+        "translatedSkillDescriptionEn": "While wearing medium armor, you are not affected by armor penalties when taking an action or casting a spell, and your movement speed is no longer reduced."
+      }
+    }
+  },
+  {
+    "name": "Pavois",
+    "type": "shield",
+    "img": "icons/equipment/shield/buckler-wooden-boss-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Si vous êtes équipé d’un pavois et que vous êtes en position défensive, vous obtenez un couvert moyen pour toutes les attaques qui vous font face.\n\nIf you are equipped with a pavise and are in a defensive stance, you gain medium cover against all attacks coming from the front.",
+      "equipped": false,
+      "weight": 2,
+      "base": "pavise",
+      "category": "heavy",
+      "defBonus": 3,
+      "defense": 3,
+      "saves": {
+        "dodge": 0,
+        "parry": 3,
+        "pain": 0,
+        "cover": 0,
+        "armor": 0,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "Maîtrise des armures lourdes",
+        "description": "Lorsque vous êtes équipé d’une armure lourde, vous ne subissez plus les malus pour une action Lancer un sort."
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "shield.pavise",
+        "catalogRevision": 1,
+        "translatedNameEn": "Pavise",
+        "translatedSkillNameEn": "Heavy Armor Mastery",
+        "translatedSkillDescriptionEn": "While wearing heavy armor, you no longer suffer penalties when taking a Cast a Spell action."
+      }
+    }
+  }
+]

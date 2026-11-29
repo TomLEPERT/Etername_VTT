@@ -1,0 +1,75 @@
+<header class="sheet-header item-sheet-header-card et-linked-header">
+  <img class="profile-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" height="72" width="72"/>
+  <div class="header-fields item-header-fields">
+    <span class="et-linked-eyebrow">{{linkedProfessionTypeLabel}}</span>
+    <h1 class="charname"><input name="name" value="{{item.name}}" placeholder="{{localize 'ETERN.PROFESSION.NAME'}}"/></h1>
+    <span class="et-linked-subtitle">{{linkedProfessionProfile}}{{#if linkedProfessionParent}} · {{localize 'ETERN.LINKED.PARENT'}} : {{linkedProfessionParent}}{{/if}}</span>
+  </div>
+</header>
+<nav class="sheet-tabs tabs item-sheet-tabs" data-group="primary">
+  <a class="item" data-tab="general">{{localize 'ETERN.PROFESSION.TABS.GENERAL'}}</a>
+  {{#if hasLegacyProfessionEntries}}<a class="item" data-tab="legacy">{{localize 'ETERN.LINKED.LEGACY_TAB'}}</a>{{/if}}
+  <a class="item" data-tab="description">{{localize 'ETERN.PROFESSION.TABS.DESCRIPTION'}}</a>
+</nav>
+<section class="sheet-body et-linked-parchment">
+  <section class="tab" data-group="primary" data-tab="general" data-profession-dropzone>
+    <div class="et-linked-drop"><strong>{{localize 'ETERN.LINKED.DROP_TITLE'}}</strong>
+      <span>{{localize 'ETERN.LINKED.DROP_HINT'}}</span></div>
+    {{#if linkedVariants.length}}
+      <section class="et-linked-section">
+        <h3>{{localize 'ETERN.LINKED.SPECIALIZATIONS'}} <small>{{linkedVariants.length}}</small></h3>
+        {{#each linkedVariants as |variant|}}
+          <article class="et-linked-entry et-linked-entry-head"><strong>{{variant.name}}</strong>
+            <button type="button" data-linked-action="open" data-linked-uuid="{{variant.encodedUuid}}" title="{{localize 'ETERN.LINKED.OPEN'}}"><i class="fas fa-external-link-alt"></i></button>
+          </article>
+        {{/each}}
+      </section>
+    {{/if}}
+    {{#each linkedProfessionSections as |section|}}
+      <section class="et-linked-section">
+        <h3>{{section.title}} <small>{{section.entries.length}}</small>
+          {{#if ../editable}}<button type="button" class="et-linked-create" data-linked-action="create" data-linked-type="{{section.type}}" title="{{localize 'ETERN.LINKED.CREATE'}}"><i class="fas fa-plus"></i></button>{{/if}}
+        </h3>
+        {{#each section.entries as |entry|}}
+          <article class="et-linked-entry">
+            <div class="et-linked-entry-head">
+              <strong>{{entry.name}}</strong>
+              <span>{{entry.xpCost}} XP</span>
+              <button type="button" data-linked-action="open" data-linked-uuid="{{entry.encodedUuid}}" title="{{localize 'ETERN.LINKED.OPEN'}}"><i class="fas fa-external-link-alt"></i></button>
+              {{#if ../../editable}}
+                <button type="button" data-linked-action="refresh" data-linked-uuid="{{entry.encodedUuid}}" title="{{localize 'ETERN.LINKED.REFRESH'}}"><i class="fas fa-sync-alt"></i></button>
+                <button type="button" data-linked-action="remove" data-linked-uuid="{{entry.encodedUuid}}" title="{{localize 'ETERN.LINKED.REMOVE'}}"><i class="fas fa-times"></i></button>
+              {{/if}}
+            </div>
+            <p>{{entry.description}}</p>
+            {{#if entry.missing}}<em class="et-linked-missing">{{localize 'ETERN.LINKED.MISSING'}}</em>{{/if}}
+          </article>
+        {{else}}
+          <p class="et-linked-empty">{{localize 'ETERN.LINKED.EMPTY_SECTION'}}</p>
+        {{/each}}
+      </section>
+    {{/each}}
+  </section>
+  {{#if hasLegacyProfessionEntries}}
+    <section class="tab" data-group="primary" data-tab="legacy">
+      <p class="et-linked-note">{{localize 'ETERN.LINKED.LEGACY_NOTE'}}</p>
+      {{#each legacyProfessionSections as |section|}}
+        <section class="sheet-card">
+          <div class="sheet-card-head"><h3>{{section.title}}</h3></div>
+          {{#each section.entries as |entry|}}
+            {{> "systems/etername/templates/item/partials/profession-module-entry.hbs" section=section entry=entry item=../../item owner=../../owner}}
+          {{/each}}
+        </section>
+      {{/each}}
+    </section>
+  {{/if}}
+  <section class="tab" data-group="primary" data-tab="description">
+    <div class="et-linked-row">
+      <label>{{localize 'ETERN.LINKED.PROFILE'}}<input name="system.profile" value="{{system.profile}}"/></label>
+      <label>{{localize 'ETERN.LINKED.PARENT'}}<input name="system.parentName" value="{{system.parentName}}"/></label>
+    </div>
+    <label class="et-linked-wide">{{localize 'ETERN.PROFESSION.DESCRIPTION'}}
+      <textarea name="system.description" rows="10">{{system.description}}</textarea>
+    </label>
+  </section>
+</section>

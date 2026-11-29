@@ -1,0 +1,222 @@
+{
+  "id": "etername",
+  "title": "Etern’Âme",
+  "description": "Système Etern’Âme indépendant pour Foundry VTT v14.",
+  "version": "0.3.12",
+  "url": "https://github.com/TomLEPERT/Etername_VTT",
+  "manifest": "https://github.com/TomLEPERT/Etername_VTT/releases/latest/download/system.json",
+  "download": "https://github.com/TomLEPERT/Etername_VTT/releases/download/v0.3.12/etername.zip",
+  "readme": "README.md",
+  "bugs": "https://github.com/TomLEPERT/Etername_VTT/issues",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Tom LEPERT"
+    }
+  ],
+  "esmodules": [
+    "module/etername.js"
+  ],
+  "styles": [
+    "styles/etername.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json"
+    }
+  ],
+  "packs": [
+    {
+      "name": "creatures",
+      "label": "Créatures",
+      "type": "Actor",
+      "path": "packs/creatures",
+      "system": "etername"
+    },
+    {
+      "name": "species",
+      "label": "Espèces",
+      "type": "Item",
+      "path": "packs/species",
+      "system": "etername"
+    },
+    {
+      "name": "heritages",
+      "label": "Héritages",
+      "type": "Item",
+      "path": "packs/heritages",
+      "system": "etername"
+    },
+    {
+      "name": "weapons-natural",
+      "label": "Armes naturelles",
+      "type": "Item",
+      "path": "packs/weapons-natural",
+      "system": "etername"
+    },
+    {
+      "name": "weapons-sidearm",
+      "label": "Armes à poignet",
+      "type": "Item",
+      "path": "packs/weapons-sidearm",
+      "system": "etername"
+    },
+    {
+      "name": "weapons-wooden",
+      "label": "Armes en bois",
+      "type": "Item",
+      "path": "packs/weapons-wooden",
+      "system": "etername"
+    },
+    {
+      "name": "weapons-mechanical",
+      "label": "Armes mécaniques",
+      "type": "Item",
+      "path": "packs/weapons-mechanical",
+      "system": "etername"
+    },
+    {
+      "name": "armors",
+      "label": "Armures",
+      "type": "Item",
+      "path": "packs/armors",
+      "system": "etername"
+    },
+    {
+      "name": "shields",
+      "label": "Boucliers",
+      "type": "Item",
+      "path": "packs/shields",
+      "system": "etername"
+    },
+    {
+      "name": "professions",
+      "label": "Métiers",
+      "type": "Item",
+      "path": "packs/professions",
+      "system": "etername"
+    },
+    {
+      "name": "specializations",
+      "label": "Spécialisations",
+      "type": "Item",
+      "path": "packs/specializations",
+      "system": "etername"
+    },
+    {
+      "name": "passives",
+      "label": "Passifs",
+      "type": "Item",
+      "path": "packs/passives",
+      "system": "etername"
+    },
+    {
+      "name": "keys",
+      "label": "Clés",
+      "type": "Item",
+      "path": "packs/keys",
+      "system": "etername"
+    },
+    {
+      "name": "conditions",
+      "label": "Conditions",
+      "type": "Item",
+      "path": "packs/conditions",
+      "system": "etername"
+    },
+    {
+      "name": "mechanics",
+      "label": "Mécaniques",
+      "type": "Item",
+      "path": "packs/mechanics",
+      "system": "etername"
+    },
+    {
+      "name": "states",
+      "label": "États",
+      "type": "Item",
+      "path": "packs/states",
+      "system": "etername"
+    },
+    {
+      "name": "consumables",
+      "label": "Consommables",
+      "type": "Item",
+      "path": "packs/consumables",
+      "system": "etername"
+    },
+    {
+      "name": "tools",
+      "label": "Outils",
+      "type": "Item",
+      "path": "packs/tools",
+      "system": "etername"
+    },
+    {
+      "name": "objects",
+      "label": "Objets",
+      "type": "Item",
+      "path": "packs/objects",
+      "system": "etername"
+    },
+    {
+      "name": "engineering-materials",
+      "label": "Matériaux d’ingénierie",
+      "type": "Item",
+      "path": "packs/engineering-materials",
+      "system": "etername"
+    },
+    {
+      "name": "wild-magic",
+      "label": "Magie sauvage",
+      "type": "RollTable",
+      "path": "packs/wild-magic",
+      "system": "etername"
+    },
+    {
+      "name": "wild-magic-en",
+      "label": "Wild Magic",
+      "type": "RollTable",
+      "path": "packs/wild-magic-en",
+      "system": "etername"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "character": {},
+      "merchant": {},
+      "invocation": {}
+    },
+    "Item": {
+      "armor": {},
+      "gear": {},
+      "object": {},
+      "shield": {},
+      "tool": {},
+      "weapon": {},
+      "material": {},
+      "consumable": {},
+      "bag": {},
+      "profession": {},
+      "technique": {},
+      "invocation": {},
+      "heritage": {},
+      "species": {},
+      "passive": {},
+      "key": {},
+      "condition": {},
+      "mechanic": {},
+      "state": {}
+    }
+  }
+}

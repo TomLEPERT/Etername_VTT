@@ -1,0 +1,3152 @@
+[
+  {
+    "_id": "52c6a262796cbe45",
+    "name": "Le style avant tout",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer une technique d’attaque qui utilise votre AUR plutôt que votre FOR ou HAB pour le jet d’attaque et le calcule de PRC ou PRD.",
+      "xpCost": 2,
+      "sourceReference": "guerrier:duelliste:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:duelliste:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "de5b619d48204ba7",
+    "name": "Attaque ambidextre",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la règle des attaques ambidextres (C) et ou modifier son fonctionnement.",
+      "xpCost": 2,
+      "sourceReference": "guerrier:duelliste:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:duelliste:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "e2a090afafc141e9",
+    "name": "Provocation en duel",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui utilise une piste de progression de difficulté égale à 3+ AUR/2. A chaque tour la cible effectuera un test de caractéristique RAI. Tant qu’elle n’a pas atteint l’objectif elle sera forcée de vous attaquer.",
+      "xpCost": 1,
+      "sourceReference": "guerrier:duelliste:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:duelliste:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "32d25d14c94f2296",
+    "name": "Attaque avec malus",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous appliquent un malus de -1 à -3 en PRC, mais qui vous donne un bonus de 1 à 3 D6 DM.",
+      "xpCost": 2,
+      "sourceReference": "guerrier:brute:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:brute:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "ac3abc0dc50a0b45",
+    "name": "Prouesse",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui permettent d’effectuer des actions physiques hors du commun en améliorant temporairement votre FOR mais vous subissez 1 DM par point de FOR par tour.",
+      "xpCost": 2,
+      "sourceReference": "guerrier:brute:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:brute:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "17cd4e9d6a1412b2",
+    "name": "Berserk",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous permet de retirer une coche de la piste de progression de votre rage pour obtenir un emplacement de statistique améliorer un nombre de fois égale au palier de la case décoché.",
+      "xpCost": 1,
+      "sourceReference": "guerrier:berserker:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:berserker:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "c4e2ce9726cdc45a",
+    "name": "Long au démarrage",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui obtiennent un emplacement de statistique, qui se cumule par palier de furie atteint.",
+      "xpCost": 10,
+      "sourceReference": "guerrier:berserker:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:berserker:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "575a44e31308f796",
+    "name": "Sprint",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui font effectuer une action Sprinter.\nSprinter\nVous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.",
+      "xpCost": 3,
+      "sourceReference": "guerrier:berserker:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:berserker:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": "Sprint"
+      }
+    }
+  },
+  {
+    "_id": "0db37b466d132b3a",
+    "name": "Cri de rage",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du cri, cette technique obtient un emplacement de statistique et peut vous faire cocher une case déjà cocher de votre piste de progression de rage.",
+      "xpCost": 2,
+      "sourceReference": "guerrier:berserker:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:berserker:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d9a2c2ec62fd7e82",
+    "name": "Attaque multiple",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Permet d’effectuer une seconde attaque d'armes. Le bonus de DM de base compte pour les 2 attaques.",
+      "xpCost": 8,
+      "sourceReference": "guerrier:combattant:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:combattant:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": "Multiple attack"
+      }
+    }
+  },
+  {
+    "_id": "573a7466f2ea585d",
+    "name": "Parade",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la règle de sauvegarde de parade et modifier son fonctionnement.",
+      "xpCost": 2,
+      "sourceReference": "guerrier:combattant:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:combattant:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": "Parry"
+      }
+    }
+  },
+  {
+    "_id": "9d720f1625ac8c37",
+    "name": "Force irrépressible",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez cocher une case de vos sauvegardes pour obtenir un bonus de précision équivalent à son chiffre.",
+      "xpCost": 5,
+      "sourceReference": "guerrier:combattant:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:combattant:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "4e98abab338081ed",
+    "name": "Zone de contrôle",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui créer une zone d’influence autour de vous, si un adversaire est à l’intérieur il subit un malus lié à un emplacement de statistique.",
+      "xpCost": 5,
+      "sourceReference": "guerrier:combattant:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:combattant:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "8afbba7a8a02d7c5",
+    "name": "Cavalier",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de l'utilisation des montures.",
+      "xpCost": 1,
+      "sourceReference": "guerrier:cavalier:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:cavalier:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": "Cavalier"
+      }
+    }
+  },
+  {
+    "_id": "09d5b16931d60b3e",
+    "name": "Charge",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui font effectuer une action Sprinter à dos de monture.\nSprinter\nVous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.",
+      "xpCost": 3,
+      "sourceReference": "guerrier:cavalier:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:cavalier:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "0a9eafecfed77feb",
+    "name": "Attaque de monture",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Votre monture peut effectuer une attaque (piétinement, morsure, coup de sabot, etc.) en action gratuite.",
+      "xpCost": 5,
+      "sourceReference": "guerrier:cavalier:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:cavalier:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "611be22375bb134b",
+    "name": "Drapeau de cavalerie",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui créent une zone d'influence où vous et vos alliés bénéficient d’un emplacement de statistique.",
+      "xpCost": 3,
+      "sourceReference": "guerrier:cavalier:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:guerrier:cavalier:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "25dbbc60f8f4a39c",
+    "name": "Formation",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous et toutes les créatures volontaires dans un rayon de portée effectuent une action et/ou obtiennent un emplacement de statistique.",
+      "xpCost": 1,
+      "sourceReference": "appuis:soldat:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:soldat:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d911e3feed11cc6f",
+    "name": "Attaque multiple",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer une technique qui permet d'effectuer une seconde attaque d'arme sans bonus.",
+      "xpCost": 4,
+      "sourceReference": "appuis:soldat:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:soldat:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": "Multiple attack"
+      }
+    }
+  },
+  {
+    "_id": "429a7ec271f6ea68",
+    "name": "Action groupé",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui font participer les alliés s'ils utilisent leurs actions de réaction. Cette technique ne permet pas à l’allier d’attaquer pour infliger des DM.",
+      "xpCost": 3,
+      "sourceReference": "appuis:soldat:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:soldat:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "bd7c4a4271ffedae",
+    "name": "Bouclier",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui utilise le bouclier et ajouter un modifier DEF du bouclier ou DEF d6 DM du bouclier.",
+      "xpCost": 1,
+      "sourceReference": "appuis:protecteur:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:protecteur:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "69007159917b4869",
+    "name": "Protection lourde",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la règle de sauvegarde d’armure et modifier son fonctionnement.",
+      "xpCost": 2,
+      "sourceReference": "appuis:protecteur:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:protecteur:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "3311639df9eb4150",
+    "name": "Blocage",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la règle de sauvegarde de parade et modifier son fonctionnement.",
+      "xpCost": 3,
+      "sourceReference": "appuis:protecteur:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:protecteur:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "40a7aff6524423f9",
+    "name": "Sprint",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui font effectuer une action sprinter.\nSprinter\nVous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.",
+      "xpCost": 3,
+      "sourceReference": "appuis:protecteur:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:protecteur:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": "Sprint"
+      }
+    }
+  },
+  {
+    "_id": "0e7d96912f17c6a7",
+    "name": "Magie utilitaire",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des sorts avec un concept utilitaire.\nLes sorts utilitaires est un sort qui n’octroi pas un bonus de statistique, excepter une vitesse déplacement.",
+      "xpCost": 1,
+      "sourceReference": "appuis:academique:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:academique:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": "Utility magic"
+      }
+    }
+  },
+  {
+    "_id": "0905d6ac41fd0a4d",
+    "name": "Magie de soin",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des sorts qui soignent une créature.",
+      "xpCost": 1,
+      "sourceReference": "appuis:academique:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:academique:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": "Healing magic"
+      }
+    }
+  },
+  {
+    "_id": "c474856d29e967f1",
+    "name": "Soin des blessures grave",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui soigne les blessures graves.",
+      "xpCost": 6,
+      "sourceReference": "appuis:academique:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:academique:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "4ac2caf7cb0091e6",
+    "name": "Déplacement magique",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques de déplacement magique, pour parcourir une grande distance. Dans ce cas, vous pouvez convertir la portée en mètre, en kilomètre.",
+      "xpCost": 2,
+      "sourceReference": "appuis:academique:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:academique:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "25c5fdc5b4e89a8f",
+    "name": "Commandement",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui octroient un emplacement de statistique à une créature à vue.",
+      "xpCost": 1,
+      "sourceReference": "appuis:stratege:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:stratege:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "5f3cbb9f09a4e047",
+    "name": "Action supplémentaire",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui octroient une action ou une action de réaction supplémentaire seulement 1 tour maximum.",
+      "xpCost": 8,
+      "sourceReference": "appuis:stratege:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:stratege:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "c90cabcebf813a4f",
+    "name": "Analyse",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques d’analyse des créatures ou structures pour trouver des faiblesses.",
+      "xpCost": 2,
+      "sourceReference": "appuis:stratege:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:stratege:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "32933a131425dd45",
+    "name": "Hymne",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui consiste à jouer (ou chanter) des hymnes ou à améliorer les hymnes.\nLes hymnes procurent un effet à toutes les créatures alliées qui l’entendent.\nLes hymnes commencent à produire leurs effets instantanément et continuer de les jouer est considéré comme une action, utiliser un objet sans consommer de PM.\nAu-delà de 30m, les effets des hymnes sont divisés par deux.\nSi vous subissez une attaque lors de votre performance, vous devez réussir un test de résistance (ROB) ou arrêter votre performance.",
+      "xpCost": 2,
+      "sourceReference": "appuis:barde:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:barde:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "0eeaaf98a9b2dbb3",
+    "name": "Danse de combat",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques de combat à main nue en utilisant votre AUR plutôt que votre FOR ou HAB.",
+      "xpCost": 2,
+      "sourceReference": "appuis:barde:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:barde:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "60db192b960dc5e3",
+    "name": "Rythme de guérison",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des hymnes qui soignent les créatures.",
+      "xpCost": 3,
+      "sourceReference": "appuis:barde:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:barde:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "260c7d5c1b5de611",
+    "name": "Attaque sonore",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du thème du son.",
+      "xpCost": 1,
+      "sourceReference": "appuis:barde:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:barde:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d12c980f5d926629",
+    "name": "Musicien",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour des hymnes.",
+      "xpCost": 2,
+      "sourceReference": "appuis:barde:mechanic:010"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:appuis:barde:mechanic:010",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "c6e5fe6fee7d02b2",
+    "name": "Naturel",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du thème de la nature et qui peuvent infliger des DM d'Acide.",
+      "xpCost": 1,
+      "sourceReference": "disciple:druide:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:druide:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "5665a5990f6a975b",
+    "name": "Soin druidique",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Le soin que vous effectuez améliore de 1 les PV de la créature, les PV supplémentaires sont perdus après un long repos.",
+      "xpCost": 3,
+      "sourceReference": "disciple:druide:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:druide:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "52f3b0cf88c81a70",
+    "name": "Médecine druidique",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui retirent un état.",
+      "xpCost": 2,
+      "sourceReference": "disciple:druide:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:druide:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "98b5b1667cf7e38a",
+    "name": "Magie de guérison",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques de soin magique.",
+      "xpCost": 1,
+      "sourceReference": "disciple:druide:mechanic:010"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:druide:mechanic:010",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "225ac4fe80c9a5ae",
+    "name": "Soin des blessures graves",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui soignent les blessures graves.",
+      "xpCost": 6,
+      "sourceReference": "disciple:druide:mechanic:011"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:druide:mechanic:011",
+        "origin": "guide-professions-v1",
+        "nameEn": "Severe wound healing"
+      }
+    }
+  },
+  {
+    "_id": "0e1620313d11a91f",
+    "name": "Invocation naturelle",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui permettent d'invoquer des créatures d'archétype plante. Utiliser une seconde fois cette technique fait disparaitre l’invocation pour une nouvelle.",
+      "xpCost": 6,
+      "sourceReference": "disciple:druide:mechanic:012"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:druide:mechanic:012",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "76ab6f9ff5d19eaa",
+    "name": "Fléau",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Les tests de résistance infligés par cette technique, se font avec un désavantage.",
+      "xpCost": 2,
+      "sourceReference": "disciple:necrorubis-lame-de-l-abime:mechanic:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:necrorubis-lame-de-l-abime:mechanic:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "9843443cef083efb",
+    "name": "Lien spectral",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour des charges de mort et/ou modifier leurs mécaniques.",
+      "xpCost": 3,
+      "sourceReference": "disciple:necrorubis-lame-de-l-abime:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:necrorubis-lame-de-l-abime:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "ebb24f708a07b236",
+    "name": "Tentaculaire",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui font apparaître sur votre corps des appendices monstrueux temporairement.",
+      "xpCost": 2,
+      "sourceReference": "disciple:zhalis-titan-des-profondeurs:mechanic:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:zhalis-titan-des-profondeurs:mechanic:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d26d4452e12360c2",
+    "name": "Cryomancien",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du thème de la glace qui peuvent infliger des DM de glace.",
+      "xpCost": 2,
+      "sourceReference": "disciple:zhalis-titan-des-profondeurs:mechanic:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:zhalis-titan-des-profondeurs:mechanic:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "fcdd3564fefbd33e",
+    "name": "Régénération",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui affectent votre régénération de PV.",
+      "xpCost": 3,
+      "sourceReference": "disciple:zhalis-titan-des-profondeurs:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:zhalis-titan-des-profondeurs:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "bb44f913c5d100cc",
+    "name": "Télékinésie",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques liées au déplacement d'objet ou de créature à distance.",
+      "xpCost": 3,
+      "sourceReference": "disciple:vrarrag:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:vrarrag:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": "Telekinesis"
+      }
+    }
+  },
+  {
+    "_id": "6e9e72b1140dbeb6",
+    "name": "Collection",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques utilisant les objets, créatures ou connaissances déjà offerts à Vrarrag.\nCes techniques peuvent notamment :\n•\tInvoquer temporairement une créature de votre collection ;\n•\tReproduire un effet magique contenu dans un objet conservé par Vrarrag ;\n•\tMatérialiser une copie éphémère d'un objet entreposé ;\n•\tConsulter une connaissance enfermée dans sa bibliothèque.\nL'effet exact dépend toujours des éléments réellement offerts à Vrarrag.",
+      "xpCost": 8,
+      "sourceReference": "disciple:vrarrag:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:vrarrag:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "a0d2f4a545fb6877",
+    "name": "Récolte",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui consiste à arracher le crâne d'une créature pour appliquer un effet.",
+      "xpCost": 3,
+      "sourceReference": "disciple:raakareldej:mechanic:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:raakareldej:mechanic:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "3a8178bc41e19839",
+    "name": "Pyromancien",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du thème du feu et qui peuvent infliger des DM de feu.",
+      "xpCost": 2,
+      "sourceReference": "disciple:raakareldej:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:raakareldej:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": "Pyromancer"
+      }
+    }
+  },
+  {
+    "_id": "fefa745d9c878b4f",
+    "name": "Bain de sang",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de l’état saignement est changer son fonctionnement.",
+      "xpCost": 4,
+      "sourceReference": "disciple:raakareldej:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:raakareldej:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "37696628a9ba2afd",
+    "name": "Purge",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui retirent tout type d'état.",
+      "xpCost": 1,
+      "sourceReference": "disciple:meleora:mechanic:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:meleora:mechanic:003",
+        "origin": "guide-professions-v1",
+        "nameEn": "Cleanse"
+      }
+    }
+  },
+  {
+    "_id": "fd2c466e212444f5",
+    "name": "Don de soi",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui transfèrent vos propres ressources (PV, Sauvegardes) ou de transférer un état (Blessures graves ou états).",
+      "xpCost": 2,
+      "sourceReference": "disciple:meleora:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:meleora:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "1ec812bf62f2d277",
+    "name": "Soin des blessures graves",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui soignent les blessures graves.",
+      "xpCost": 5,
+      "sourceReference": "disciple:meleora:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:meleora:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": "Severe wound healing"
+      }
+    }
+  },
+  {
+    "_id": "41f91e7989b685d3",
+    "name": "Magie de guérison",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques de soin magique.",
+      "xpCost": 1,
+      "sourceReference": "disciple:meleora:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:meleora:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "0fa9bfe2799d0ed9",
+    "name": "Bénédiction",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la bénédiction de Méléora et/ou modifier son fonctionnement.",
+      "xpCost": 4,
+      "sourceReference": "disciple:meleora:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:meleora:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "6fae511d180530ca",
+    "name": "Aéromancien",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du thème du vent et qui peuvent infliger des DM de Vent.",
+      "xpCost": 2,
+      "sourceReference": "disciple:faestarn:mechanic:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:faestarn:mechanic:003",
+        "origin": "guide-professions-v1",
+        "nameEn": "Aeromancer"
+      }
+    }
+  },
+  {
+    "_id": "a0857ca9dd66adec",
+    "name": "Poussé",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui permettent de pousser une créature de 1 mètre.",
+      "xpCost": 1,
+      "sourceReference": "disciple:faestarn:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:faestarn:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "56ff76180a8b10e4",
+    "name": "Art magique",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui utilisent une œuvre (dessin, musique, danse, sculpture, poésie...) afin de modifier temporairement la réalité.\nCes techniques peuvent notamment :\n•\tMasquer un objet ;\n•\tCréer une illusion ;\n•\tOuvrir un passage éphémère ;\n•\tFaire apparaître des éléments de décor ;\n•\tModifier l'ambiance d'un lieu.",
+      "xpCost": 2,
+      "sourceReference": "disciple:faestarn:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:faestarn:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "98bf0a30ac0d3fcd",
+    "name": "Art vivant",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui anime votre art en une créature.\nLancer à nouveau cette technique fait disparaître la première créature pour une nouvelle.",
+      "xpCost": 8,
+      "sourceReference": "disciple:faestarn:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:faestarn:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "55b646d6b59bbff4",
+    "name": "Tricheur",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui permettent modifier de 1 la valeur d’un dé pour un test. Chaque dé modifier coute 3 PS.",
+      "xpCost": 4,
+      "sourceReference": "disciple:exdalis:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:exdalis:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "663afccfb752b6d9",
+    "name": "Joueur",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du jeu et des paris.",
+      "xpCost": 2,
+      "sourceReference": "disciple:exdalis:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:exdalis:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "5b7098fa650392e1",
+    "name": "Electromancien",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques du thème de l’électricité et qui peuvent infliger des DM de Foudre.",
+      "xpCost": 2,
+      "sourceReference": "disciple:veritania:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:veritania:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "159ff66f98325feb",
+    "name": "Vérité",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la vérité et de la loi (révélation de la vérité, détection des mensonges, les contrats, les jugements, les lois).",
+      "xpCost": 1,
+      "sourceReference": "disciple:veritania:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:veritania:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "68b57b70aa9a190f",
+    "name": "Sentence",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui imposent un interdit à une créature hors la loi vaincu (Ne plus mentir, ne plus attaquer, ne plus fuir, ne plus utiliser de magie, ne plus franchir une porte, ne plus prononcer un nom).\nSi la créature désobéit, l'effet défini par la technique se déclenche immédiatement.",
+      "xpCost": 6,
+      "sourceReference": "disciple:veritania:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:disciple:veritania:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "6435a87f3ab8436f",
+    "name": "Pyromancien",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du thème du feu et qui peuvent infliger des DM de Feu.",
+      "xpCost": 1,
+      "sourceReference": "elementaliste:pyromancien:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:pyromancien:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": "Pyromancer"
+      }
+    }
+  },
+  {
+    "_id": "9082678c3b209b28",
+    "name": "Source de flamme",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui affectent vos sources de flamme et changent leurs fonctionnements.",
+      "xpCost": 3,
+      "sourceReference": "elementaliste:pyromancien:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:pyromancien:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "e870c4c56fb6b2bb",
+    "name": "Brasier attisé",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques dont les flammes restent particulièrement sensibles aux courants d’air.\nSi la zone de cette technique est affectée par une technique qui inflige des DM de vent, les flammes sont violemment entraînées dans la direction du souffle. Déplacez immédiatement la zone de la technique de feu jusqu’à 6 m. Chaque créature traversée par cette zone subit 4 DM de feu et l’état Brûlure.",
+      "xpCost": 4,
+      "sourceReference": "elementaliste:pyromancien:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:pyromancien:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "334af4c513ef2b6a",
+    "name": "Brûlure",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui améliore ou modifie le fonctionnement de l’état brûlure.",
+      "xpCost": 2,
+      "sourceReference": "elementaliste:pyromancien:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:pyromancien:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": "Burning"
+      }
+    }
+  },
+  {
+    "_id": "32c8ff142083f672",
+    "name": "Elémentaire de feu",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui invoque une créature élémentaire de feu.\nEn réussissant un test de caractéristique MAG, vous faites appel à une créature. Lancer à nouveau cette technique fait disparaître la première créature pour une nouvelle. L’élémentaire est immunisé au DM de feu et l’état Brulure et Saignement et possède un point faible sont les DM de glace.",
+      "xpCost": 8,
+      "sourceReference": "elementaliste:pyromancien:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:pyromancien:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "9c5df2a972cc865d",
+    "name": "Hydromancien",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du thème de l’eau et de la glace qui peuvent infliger des DM de Glace.",
+      "xpCost": 1,
+      "sourceReference": "elementaliste:hydromancien:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:hydromancien:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": "Hydromancer"
+      }
+    }
+  },
+  {
+    "_id": "8438e08271e14e58",
+    "name": "Structure",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des structures de glace. Leur statistique dépend de leurs tailles. (Voir structure)",
+      "xpCost": 5,
+      "sourceReference": "elementaliste:hydromancien:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:hydromancien:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "2042ebfff620da6d",
+    "name": "Verglas fracturé",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui rendent le sol instable et glissant. Si la zone de cette technique est affectée par une technique qui inflige des DM de terre, le sol se soulève, se fissure et se couvre de roche tranchante. Toutes les créatures dans la zone d’effet effectuent un test de résistance (ROB) ou subissent l’état saignement.",
+      "xpCost": 4,
+      "sourceReference": "elementaliste:hydromancien:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:hydromancien:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "4af440f049ce80d2",
+    "name": "Régénération",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques de soin qui soignent au moment du lancer du sort et à chaque début de tour pendant durée tour.",
+      "xpCost": 2,
+      "sourceReference": "elementaliste:hydromancien:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:hydromancien:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "92d7a42d75696945",
+    "name": "Cryogénisation",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui améliore ou modifie le fonctionnement de l’état gelée.",
+      "xpCost": 3,
+      "sourceReference": "elementaliste:hydromancien:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:hydromancien:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "0a9a4bcfd1768882",
+    "name": "Elémentaire de glace",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui invoque une créature élémentaire de glace.\nEn réussissant un test de caractéristique MAG, vous faites appel à une créature. Lancer à nouveau cette technique fait disparaître la première créature pour une nouvelle. L’élémentaire est immunisé au DM de glace et l’état Gelée et Saignement et possède un point faible sont les DM de foudre.",
+      "xpCost": 8,
+      "sourceReference": "elementaliste:hydromancien:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:hydromancien:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "b88f82290b45314a",
+    "name": "Concon de glace",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser les Couches de votre armure pour améliorer la puissance de la technique de 1.",
+      "xpCost": 3,
+      "sourceReference": "elementaliste:hydromancien:mechanic:010"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:hydromancien:mechanic:010",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "0e74853bc8806366",
+    "name": "Electromancien",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du thème de l’électricité et qui peuvent infliger des DM de foudre.",
+      "xpCost": 1,
+      "sourceReference": "elementaliste:electromancien:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:electromancien:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "037d0a3890d14b00",
+    "name": "Chaîne",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui affectent 3 créature supplémentaire à 3 m maximum de la première.",
+      "xpCost": 6,
+      "sourceReference": "elementaliste:electromancien:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:electromancien:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "7a022c7044b19937",
+    "name": "Concentration",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez améliorer ou modifier le fonctionnement de la clé canalisation.",
+      "xpCost": 4,
+      "sourceReference": "elementaliste:electromancien:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:electromancien:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "bdde6060fa4ae7bf",
+    "name": "Statique",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques capables de laisser une zone d’électricité statique. Si une technique infligeant des DM de glace ou créer une source d’eau, cette technique inflige 4 DM de foudre supplémentaire et subissent l’état choc.",
+      "xpCost": 4,
+      "sourceReference": "elementaliste:electromancien:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:electromancien:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "a6909a196193abe1",
+    "name": "Elémentaire de foudre",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui invoque une créature élémentaire de foudre.\nEn réussissant un test de caractéristique MAG, vous faites appel à une créature. Lancer à nouveau cette technique fait disparaître la première créature pour une nouvelle. L’élémentaire est immunisé au DM de foudre et l’état Choc et Saignement et possède un point faible sont les DM de terre.",
+      "xpCost": 8,
+      "sourceReference": "elementaliste:electromancien:mechanic:010"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:electromancien:mechanic:010",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "64729bb99ab60efa",
+    "name": "Géomancien",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du thème de la terre et qui peuvent infliger des DM de terre.",
+      "xpCost": 1,
+      "sourceReference": "elementaliste:geomancien:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:geomancien:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": "Geomancer"
+      }
+    }
+  },
+  {
+    "_id": "b8d5aecb88f50037",
+    "name": "Modification du terrain",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui crée modifie le terrain, pouvant créer des terrains difficiles, ou des obstacles qui demande un test de caractéristique HAB difficulté facile, ou arrêter le mouvement en cours.\nUn terrain modifié de cette manière devient une terre façonnée.",
+      "xpCost": 3,
+      "sourceReference": "elementaliste:geomancien:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:geomancien:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "168d2ee87f483ff5",
+    "name": "Armure",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui octroi ou améliore une sauvegarde d’armure.",
+      "xpCost": 4,
+      "sourceReference": "elementaliste:geomancien:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:geomancien:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "6ce3ac141be51859",
+    "name": "Structure",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des structures de terre de taille moyenne ou moins.\nVous pouvez augmenter cette en consomment une terre façonnée.\nLeur statistique dépend de leurs tailles (Voir structure).\nLa structure est une terre façonnée.",
+      "xpCost": 5,
+      "sourceReference": "elementaliste:geomancien:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:geomancien:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "f247bc18d01453e4",
+    "name": "Goudron",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui si affecter par une autre technique qui inflige des DM de feu s’enflamme et inflige 4 DM de feu supplémentaire et l’état brûlure tant que la cible est dans la zone de la technique.",
+      "xpCost": 4,
+      "sourceReference": "elementaliste:geomancien:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:geomancien:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "c88450634dba9263",
+    "name": "Élémentaire de terre",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui invoque une créature élémentaire de terre.\nEn réussissant un test de caractéristique MAG, vous faites appel à une créature. Lancer à nouveau cette technique fait disparaître la première créature pour une nouvelle. L’élémentaire est immunisé au DM de terre et l’état Ralenti et Saignement et possède un point faible sont les DM de vent.",
+      "xpCost": 8,
+      "sourceReference": "elementaliste:geomancien:mechanic:010"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:geomancien:mechanic:010",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "ff6b480022b69f3e",
+    "name": "Armure modulable",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui consomme des terres façonner pour donner des effets supplémentaires à la robe de pierre et ou décocher des cases de votre sauvegarde d’armure.",
+      "xpCost": 6,
+      "sourceReference": "elementaliste:geomancien:mechanic:011"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:geomancien:mechanic:011",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "9ef4caee012d8f45",
+    "name": "Aéromancien",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du thème du vent et qui peuvent infliger des DM de vent.",
+      "xpCost": 1,
+      "sourceReference": "elementaliste:aeromancien:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:aeromancien:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": "Aeromancer"
+      }
+    }
+  },
+  {
+    "_id": "b16a34ec6771d849",
+    "name": "Poussé",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui permettent de pousser une créature de 1d6 mètre.",
+      "xpCost": 2,
+      "sourceReference": "elementaliste:aeromancien:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:aeromancien:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "54a961cffd2ce475",
+    "name": "Air ionisé",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques dont les courants deviennent instables lorsqu’ils sont chargés d’électricité. Si la zone de cette technique est affectée par une technique infligeant des DM de foudre, l’air est parcouru d’arcs électriques. Les créatures subissent 4 DM de foudre supplémentaire et subissent l’état choc.",
+      "xpCost": 4,
+      "sourceReference": "elementaliste:aeromancien:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:aeromancien:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "3dcfe1ed5e00d590",
+    "name": "Élémentaire de vent",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui invoque une créature élémentaire de vent.\nEn réussissant un test de caractéristique MAG, vous faites appel à une créature. Lancer à nouveau cette technique fait disparaître la première créature pour une nouvelle. L’élémentaire est immunisé au DM de vent ainsi qu'aux état Renversé et Déstabilisé et Saignement et possède un point faible sont les DM de feu.",
+      "xpCost": 8,
+      "sourceReference": "elementaliste:aeromancien:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:elementaliste:aeromancien:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "3fa23740bdddd3ed",
+    "name": "Lumière",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du thème de la lumière, si elles doivent infliger des DM alors ce seront des DM de Feu.",
+      "xpCost": 1,
+      "sourceReference": "magicien:illusionniste:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:illusionniste:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "e3c0fd5d7ff36134",
+    "name": "Illusionniste",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui créent des illusions visuelles, auditives ou olfactives.",
+      "xpCost": 1,
+      "sourceReference": "magicien:illusionniste:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:illusionniste:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": "Illusionist"
+      }
+    }
+  },
+  {
+    "_id": "4c687190cf121c84",
+    "name": "Invisibilité",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui rendent invisible.",
+      "xpCost": 3,
+      "sourceReference": "magicien:illusionniste:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:illusionniste:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": "Invisibility"
+      }
+    }
+  },
+  {
+    "_id": "cba13b45e440ea8d",
+    "name": "Silencieux",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui rendent silencieux.",
+      "xpCost": 2,
+      "sourceReference": "magicien:illusionniste:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:illusionniste:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "56daeb99241553a1",
+    "name": "Mentale",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui inflige des DM mentaux.",
+      "xpCost": 2,
+      "sourceReference": "magicien:illusionniste:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:illusionniste:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "9103472586f2dfa1",
+    "name": "Magie utilitaire",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des sorts avec un concept utilitaire.\nLes sorts utilitaires est un sort qui n’octroi pas un bonus de statistique, excepter une vitesse déplacement.",
+      "xpCost": 2,
+      "sourceReference": "magicien:arcaniste:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:arcaniste:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": "Utility magic"
+      }
+    }
+  },
+  {
+    "_id": "70a2c1b1368b8bb7",
+    "name": "Sceau",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui ne s’activent pas immédiatement, mais prennent la forme d’un sceau magique placé sur une surface, un objet ou une zone à portée.\nLors de la création, choisissez un déclencheur simple (une créature entre ou sort de la zone, une créature touche l’objet, une créature prononce une phrase).\nLorsque le déclencheur se produit, la technique s’active depuis l’emplacement du sceau. La technique obtient 2 emplacements de statistique.",
+      "xpCost": 2,
+      "sourceReference": "magicien:arcaniste:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:arcaniste:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d9b20740cf4463a1",
+    "name": "Magie de défense",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui octroient un bouclier qui absorbe 3 DM.",
+      "xpCost": 3,
+      "sourceReference": "magicien:arcaniste:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:arcaniste:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "89f41a447ac6f6e3",
+    "name": "Purge",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui peuvent retirer tous les états.",
+      "xpCost": 6,
+      "sourceReference": "magicien:arcaniste:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:arcaniste:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": "Cleanse"
+      }
+    }
+  },
+  {
+    "_id": "5d02042606e48f42",
+    "name": "Contresort",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques capables d’entraver une magie. Effectuez un test de caractéristique en opposition (MAG vs MAG). En cas de réussite, choisissez l’un des effets suivants :\n-\tRéduire la Puissance du sort d’une valeur égale la puissance de cette technique.\n-\tRéduire sa Portée ou sa Zone d’effet de moitié.\n-\tEmpêcher l’application d’un état ou d’un effet secondaire produit par ce sort.",
+      "xpCost": 8,
+      "sourceReference": "magicien:arcaniste:mechanic:010"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:arcaniste:mechanic:010",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "1bbfe481c888338b",
+    "name": "Déplacement magique",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques de déplacement magique ou pour parcourir une grande distance. Dans ce cas, vous pouvez convertir la portée en mètre, en kilomètre.",
+      "xpCost": 4,
+      "sourceReference": "magicien:arcaniste:mechanic:011"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:arcaniste:mechanic:011",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "7ef0a0849cfbadcb",
+    "name": "Force miroir",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui créer des structures qui permettre de faire ricocher un sort qui le percute.",
+      "xpCost": 3,
+      "sourceReference": "magicien:arcaniste:mechanic:012"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:arcaniste:mechanic:012",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "baecddf9e5e2c46b",
+    "name": "Télékinésie",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques liées au déplacement d'objet ou de créature à distance.",
+      "xpCost": 1,
+      "sourceReference": "magicien:envouteur:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:envouteur:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": "Telekinesis"
+      }
+    }
+  },
+  {
+    "_id": "3a8bddf5cf24811c",
+    "name": "Mentale",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui inflige des DM mentaux.",
+      "xpCost": 1,
+      "sourceReference": "magicien:envouteur:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:envouteur:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "9369261494649aa3",
+    "name": "Contrôle mental",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du contrôle mental et de la lecture des pensées.\nLeurs barres de progression pour y résister à un objectif de 3 + MAG/2.",
+      "xpCost": 4,
+      "sourceReference": "magicien:envouteur:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:envouteur:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "0e51c526e0ac6078",
+    "name": "Sommeil",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui affectent le sommeil.",
+      "xpCost": 1,
+      "sourceReference": "magicien:envouteur:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:envouteur:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": "Sleep"
+      }
+    }
+  },
+  {
+    "_id": "e40eb18168716b2d",
+    "name": "Drain de vie",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous soigne de la moitié de votre MAG en PV.",
+      "xpCost": 3,
+      "sourceReference": "magicien:necromancien:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:necromancien:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "7fa473e373e130fe",
+    "name": "Maître de la mort",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de l’utilisation et la création de corps et de la mort.",
+      "xpCost": 2,
+      "sourceReference": "magicien:necromancien:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:necromancien:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "957fea12e3cced53",
+    "name": "Contamination",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui transmettent les états d’une créature à une autre.",
+      "xpCost": 3,
+      "sourceReference": "magicien:necromancien:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:necromancien:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "b30836c06c7997aa",
+    "name": "Animation de mort-vivant",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui anime des cadavres. En réussissant un test de caractéristique MAG, vous faites appel à une créature.\nLes morts vivants sont immunisées aux DM Mentaux, et l’état, Saignement, Nécrose, Peur, Charmer, Affaibli",
+      "xpCost": 6,
+      "sourceReference": "magicien:necromancien:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:necromancien:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "dce1866200e01841",
+    "name": "Invocateur",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui améliorent ou soutiennent vos invocations.",
+      "xpCost": 2,
+      "sourceReference": "magicien:invocateur:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:invocateur:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": "Summoner"
+      }
+    }
+  },
+  {
+    "_id": "6084cd01fd3f5dc9",
+    "name": "Relais",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser une invocation comme point de départ de cette technique.",
+      "xpCost": 4,
+      "sourceReference": "magicien:invocateur:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:invocateur:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "2d5b23ea408fc628",
+    "name": "Communion",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous permettent d’utiliser vos ressource (PV, sauvegardes), à la place de vos invocations.",
+      "xpCost": 6,
+      "sourceReference": "magicien:invocateur:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:invocateur:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "5b6b9b60e9d3d504",
+    "name": "Bannissement",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui renvoient les créatures invoquées. Vous devrez réussir un test de caractéristique MAG difficulté complexe.",
+      "xpCost": 6,
+      "sourceReference": "magicien:invocateur:mechanic:010"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:invocateur:mechanic:010",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "93a9e8a5bfb8c87e",
+    "name": "Invocation",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui invoquent une créature. Vous pouvez lui créer gratuitement une technique pour un équivalent de 6 d'XP maximum.\nINGENIEUR\nL’ingénieur est un spécialiste en chimie et en bricolage.\nCaractéristique principale : ROB, HAB, RAI et SAV",
+      "xpCost": 5,
+      "sourceReference": "magicien:invocateur:mechanic:011"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:magicien:invocateur:mechanic:011",
+        "origin": "guide-professions-v1",
+        "nameEn": "Summoning"
+      }
+    }
+  },
+  {
+    "_id": "29c7b6161f65aa37",
+    "name": "Arme à poudre",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui utilisent la règle des armes à poudre, des armes mécaniques et des explosifs.",
+      "xpCost": 3,
+      "sourceReference": "ingenieur:ingenieur:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:ingenieur:ingenieur:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "cf059bdfe3aca63f",
+    "name": "Brulant",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui font des DM de feu.",
+      "xpCost": 2,
+      "sourceReference": "ingenieur:ingenieur:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:ingenieur:ingenieur:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "a232132a356b04e4",
+    "name": "Electrique",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui font des DM de foudre.",
+      "xpCost": 2,
+      "sourceReference": "ingenieur:ingenieur:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:ingenieur:ingenieur:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "56eec4c9659b8f2b",
+    "name": "Explosif lourd",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui consiste à fabriquer un explosif qui ne pas être lancé et qui inflige 2d6 DM de feu par dose de poudre utiliser. Les dégâts sont doublés contre une structure.\nFabriquer cet explosif utilise une piste de progression de difficulté égale à 2 + dose de poudre utiliser. Chaque test de caractéristique RAI correspond à une action ou 1 minute.",
+      "xpCost": 4,
+      "sourceReference": "ingenieur:ingenieur:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:ingenieur:ingenieur:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "c78c2e47fb195575",
+    "name": "Attaques à distance",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour des règles d’attaque à distance et les modifier.",
+      "xpCost": 3,
+      "sourceReference": "rodeur:tireur:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:tireur:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "755c90c6fac01cc1",
+    "name": "Ricochet",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques d’attaque ATD qui permettent au projectile de rebondir une fois sur le décore avant d’atteindre une cible.",
+      "xpCost": 2,
+      "sourceReference": "rodeur:tireur:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:tireur:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "532d575e40a3d397",
+    "name": "Tir multiple",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui permettent une attaque supplémentaire. Le bonus de DM de base compte pour les 2 attaques.",
+      "xpCost": 8,
+      "sourceReference": "rodeur:tireur:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:tireur:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "4d6be76e712702a8",
+    "name": "Tir d’interception",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui s’utilsie en réaction à un type d’action (déplacement, attaque, lancer un sort, chercher, se cacher, etc.), la créature doit effectuer un test de résistance (ROB) ou voir son action annuler.\nSi la technique est une attaque, ses DM son divisé par 2.",
+      "xpCost": 4,
+      "sourceReference": "rodeur:tireur:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:tireur:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d0923db47666c6ea",
+    "name": "Sprint",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui font effectuer une action Sprinter.\nSprinter\nVous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.",
+      "xpCost": 2,
+      "sourceReference": "rodeur:tireur:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:tireur:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": "Sprint"
+      }
+    }
+  },
+  {
+    "_id": "ff6105b5b5ea4b41",
+    "name": "Sprint",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui font effectuer une action Sprinter.\nSprinter\nVous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.",
+      "xpCost": 2,
+      "sourceReference": "rodeur:chasseur:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:chasseur:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": "Sprint"
+      }
+    }
+  },
+  {
+    "_id": "d603ce894fde4eac",
+    "name": "Anatomie",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui consistent à trouver les points fort ou faibles des créatures.",
+      "xpCost": 2,
+      "sourceReference": "rodeur:chasseur:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:chasseur:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "8c6e4ec660b0576e",
+    "name": "Silencieux",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui rendent silencieux.",
+      "xpCost": 2,
+      "sourceReference": "rodeur:chasseur:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:chasseur:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "4cd59bc297cb57bc",
+    "name": "Chasseur",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la règle de silence ou de poursuite.",
+      "xpCost": 3,
+      "sourceReference": "rodeur:chasseur:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:chasseur:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": "Hunter"
+      }
+    }
+  },
+  {
+    "_id": "b0082b3b7430f9b5",
+    "name": "Poursuite",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous permet de poursuivre une créature indéfiniment tant qu’elle est proie et ce même si le combat se termine.\nCependant dans ce cas la créature reste votre proie et vous ne pourrais pas en choisir une nouvelle sauf si vous abandonner ce qui met fin à la technique.",
+      "xpCost": 4,
+      "sourceReference": "rodeur:chasseur:mechanic:010"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:chasseur:mechanic:010",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "a6538301b4ac8a80",
+    "name": "Sprint",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui font effectuer une action Sprinter.\nSprinter\nVous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.",
+      "xpCost": 2,
+      "sourceReference": "rodeur:scout:mechanic:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:scout:mechanic:003",
+        "origin": "guide-professions-v1",
+        "nameEn": "Sprint"
+      }
+    }
+  },
+  {
+    "_id": "dcdd2e1ec0e2b60b",
+    "name": "Baroudeur",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la règle de voyage et la modifier.",
+      "xpCost": 2,
+      "sourceReference": "rodeur:scout:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:scout:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "0a2551ca500c8584",
+    "name": "Guide",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui aident vos alliés lors d'un voyage.",
+      "xpCost": 1,
+      "sourceReference": "rodeur:scout:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:scout:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "05ca81456b2f35f4",
+    "name": "Herbe médicinal",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous permettent de créer un mélange d’herbe qui soigne les créatures qui le consomme. Cette technique demande toujours 1 heure de recherche de composant en milieu naturel.",
+      "xpCost": 3,
+      "sourceReference": "rodeur:scout:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:scout:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "92097f3dcc12f3dc",
+    "name": "Soin des blessures graves",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui soignent les blessures graves.",
+      "xpCost": 10,
+      "sourceReference": "rodeur:scout:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:scout:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": "Severe wound healing"
+      }
+    }
+  },
+  {
+    "_id": "353998e8571a848c",
+    "name": "Retraite",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous permet de vous désengager automatiquement sans test.",
+      "xpCost": 3,
+      "sourceReference": "rodeur:scout:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:scout:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "45793627d824f5d7",
+    "name": "Dompteur",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour des compagnons animaux.",
+      "xpCost": 1,
+      "sourceReference": "rodeur:dompteur:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:dompteur:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": "Beastmaster"
+      }
+    }
+  },
+  {
+    "_id": "329319c3417db46c",
+    "name": "Commande instinctive",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez ordonner une action de réaction à votre compagnon (attaque, mouvement) en dépensant une réaction.",
+      "xpCost": 6,
+      "sourceReference": "rodeur:dompteur:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:dompteur:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "ee6017b5729f992f",
+    "name": "Changement de position",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer une technique qui permet à votre compagnon de changer de position.",
+      "xpCost": 4,
+      "sourceReference": "rodeur:dompteur:mechanic:010"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:dompteur:mechanic:010",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "8f6d2b8a39536692",
+    "name": "Vétérinaire",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques de soin non magique pour les animaux.\n\n\nROUBLARD\nLes roublards sont les spécialistes de la discrétion, ce qui leur permet de dérober, assassiner ou récolter des informations très facilement.\nCaractéristique principale : AGI, HAB, PER et BAG",
+      "xpCost": 3,
+      "sourceReference": "rodeur:dompteur:mechanic:011"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:rodeur:dompteur:mechanic:011",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "9b18babc6ea40f87",
+    "name": "Frappe non létale",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la frappe non létale.",
+      "xpCost": 1,
+      "sourceReference": "roublard:voleur:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:voleur:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "bdfac00428495246",
+    "name": "Créer l’avantage",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous mettent en situation d'avantage pour votre prochaine action.",
+      "xpCost": 3,
+      "sourceReference": "roublard:voleur:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:voleur:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "b3875f3546b463a7",
+    "name": "Improvisation",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de l'improvisation (créer une arme improvisée, se défendre avec un objet improbable, etc..).",
+      "xpCost": 2,
+      "sourceReference": "roublard:voleur:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:voleur:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "ab620017c28a7d7b",
+    "name": "Larcin",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour des larcins.",
+      "xpCost": 1,
+      "sourceReference": "roublard:voleur:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:voleur:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "35a344e9e22e4e32",
+    "name": "Espion",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la récolte d'informations.",
+      "xpCost": 1,
+      "sourceReference": "roublard:voleur:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:voleur:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "48a7dfd061556772",
+    "name": "Ombre",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour du thème de de l'ombre.",
+      "xpCost": 1,
+      "sourceReference": "roublard:ombre:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:ombre:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": "Shadow"
+      }
+    }
+  },
+  {
+    "_id": "bd6f1ac197a52369",
+    "name": "Drain de vie",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous soigne de la moitié de votre MAG en PV.",
+      "xpCost": 3,
+      "sourceReference": "roublard:ombre:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:ombre:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "266fb5002a900afa",
+    "name": "Se cacher",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la règle se cacher.",
+      "xpCost": 3,
+      "sourceReference": "roublard:ombre:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:ombre:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "5fec10483f5723ec",
+    "name": "Sprint de l’ombre",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui font effectuer une action Sprinter améliorée ou vous lancez 2d6 au lieu d’un.\nSprinter\nVous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.",
+      "xpCost": 3,
+      "sourceReference": "roublard:ombre:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:ombre:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "3bc8ec37cefcd1bb",
+    "name": "Invisibilité",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui rendent invisible.",
+      "xpCost": 3,
+      "sourceReference": "roublard:ombre:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:ombre:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": "Invisibility"
+      }
+    }
+  },
+  {
+    "_id": "9ba9f699a8b28303",
+    "name": "Esquive",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la règle de sauvegarde d’esquive.",
+      "xpCost": 3,
+      "sourceReference": "roublard:ombre:mechanic:010"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:ombre:mechanic:010",
+        "origin": "guide-professions-v1",
+        "nameEn": "Dodge"
+      }
+    }
+  },
+  {
+    "_id": "8075093bbbfd81d0",
+    "name": "Sournois",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la règle d’attaque surprise.",
+      "xpCost": 4,
+      "sourceReference": "roublard:assassin:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:assassin:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "f560c7634384d3ec",
+    "name": "Exécution",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui s’utilise en action gratuite immédiatement après qu’une créature devienne vulnérable.\nVous ne pouvez utiliser qu’une seule technique de ce type à chaque itération.",
+      "xpCost": 10,
+      "sourceReference": "roublard:assassin:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:assassin:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "b2ad1a086de3d237",
+    "name": "Sprint",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui font effectuer une action Sprinter.\nSprinter\nVous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.",
+      "xpCost": 1,
+      "sourceReference": "roublard:assassin:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:assassin:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": "Sprint"
+      }
+    }
+  },
+  {
+    "_id": "5b23f7025aa85aa7",
+    "name": "Se cacher",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la règle se cacher et la modifier.",
+      "xpCost": 3,
+      "sourceReference": "roublard:assassin:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:roublard:assassin:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "cc4b7e6efdf80810",
+    "name": "Sprint",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui font effectuer une action Sprinter.\nSprinter\nVous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.",
+      "xpCost": 2,
+      "sourceReference": "moine:ecole-du-poing-volant:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-du-poing-volant:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": "Sprint"
+      }
+    }
+  },
+  {
+    "_id": "63318cd13506a567",
+    "name": "Attaque supplémentaire",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui peuvent octroyer une attaque supplémentaire en réussissant un test de caractéristique AGI difficulté 2. Le bonus de DM de base compte pour les 2 attaques.",
+      "xpCost": 4,
+      "sourceReference": "moine:ecole-du-poing-volant:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-du-poing-volant:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "b035a01c1bf7036c",
+    "name": "Combat aérien",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques liées au combat dans les airs qui peuvent octroyer un emplacement de statistique tous les 3m dans les airs.",
+      "xpCost": 4,
+      "sourceReference": "moine:ecole-du-poing-volant:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-du-poing-volant:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "5aae4abe1bf6dcda",
+    "name": "Manifestation",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui prolongent votre tatouage hors de votre corps, ce qui vous permet d’effectuer une ATC avec la statistique de portée.",
+      "xpCost": 3,
+      "sourceReference": "moine:ecole-des-elements:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-des-elements:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "6e926044969e27d4",
+    "name": "Phasage",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous font changer de phase.",
+      "xpCost": 6,
+      "sourceReference": "moine:ecole-des-elements:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-des-elements:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "649a812f09ce7077",
+    "name": "Renforcement",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui consomment 1 point de KI pour renforcer votre corps.\nUne attaque obtient INS/2 D6 DM supplémentaire.\nElle permet aussi de sauter plus haut, courir plus vite, augmenter votre force ou robustesse.\nSi elle dure plusieurs tours alors elle consomme 1 point de KI par tour.",
+      "xpCost": 1,
+      "sourceReference": "moine:ecole-du-ki:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-du-ki:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "710d17eb71ad02ce",
+    "name": "Déplacement spirituel",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui consomment 1 point de KI pour effectuer des actions au-delà de la limite du corps.\n•\tMarcher sur l’eau.\n•\tMarcher sur les murs.\n•\tVoler.\nSi elle dure plusieurs tours alors elle consomme 1 point de KI par tour.",
+      "xpCost": 3,
+      "sourceReference": "moine:ecole-du-ki:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-du-ki:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "a7419ec66f3127e4",
+    "name": "Projection du Ki",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous permet de faire des projections de KI. Elles consomment 1 de KI et infligent INS/2 D6 DM supplémentaire et vous permet d’effectuer une ATC avec la statistique de portée.",
+      "xpCost": 4,
+      "sourceReference": "moine:ecole-du-ki:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-du-ki:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "495d6b8eab64025d",
+    "name": "Esquive",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui consomment 4 points de KI pour éviter une attaque.",
+      "xpCost": 3,
+      "sourceReference": "moine:ecole-du-ki:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-du-ki:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": "Dodge"
+      }
+    }
+  },
+  {
+    "_id": "9a06ded818495721",
+    "name": "Soigneur",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous permette de soigner une créature contre 1 de KI.",
+      "xpCost": 3,
+      "sourceReference": "moine:ecole-du-ki:mechanic:010"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-du-ki:mechanic:010",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "7f2413bca085a619",
+    "name": "Dégrisement",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous permet de passer de l’état d’ébriété à l’état ébriété lucide.",
+      "xpCost": 3,
+      "sourceReference": "moine:ecole-de-l-homme-saoule:mechanic:004"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-de-l-homme-saoule:mechanic:004",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "624a4867bffe9331",
+    "name": "Feinte",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous permet d’effectuer une action sprinter sans pouvoir n’être engager ni subi d’attaque d’opportunité. Elles ne peuvent être utiliser que dans l’état d’ébriété lucide.\nSprinter\nVous effectuez une course de 1d6 + 1 m par tranche de 2 d’AGI mètre.",
+      "xpCost": 2,
+      "sourceReference": "moine:ecole-de-l-homme-saoule:mechanic:005"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-de-l-homme-saoule:mechanic:005",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "26f0544498133b58",
+    "name": "Contre-attaque",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui s’utilise en action gratuite après avoir annulé complémentent les DM d’une attaque avec vos sauvegardes. Elles ne peuvent être utiliser que dans l’état d’ébriété lucide.",
+      "xpCost": 4,
+      "sourceReference": "moine:ecole-de-l-homme-saoule:mechanic:006"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-de-l-homme-saoule:mechanic:006",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "2c908ff62f864110",
+    "name": "Provocation",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui utilise une piste de progression de difficulté égale à 3+ AUR/2. A chaque tour la cible effectuera un test de caractéristique RAI. Tant qu’elle n’a pas atteint l’objectif elle sera forcée de vous attaquer. Elles ne peuvent être utiliser que dans l’état d’ébriété lucide.",
+      "xpCost": 2,
+      "sourceReference": "moine:ecole-de-l-homme-saoule:mechanic:007"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-de-l-homme-saoule:mechanic:007",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "ed8e63a5148e8c81",
+    "name": "Parade",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques autour de la sauvegarde de parade et modifier son comportement.",
+      "xpCost": 3,
+      "sourceReference": "moine:ecole-de-l-homme-saoule:mechanic:008"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-de-l-homme-saoule:mechanic:008",
+        "origin": "guide-professions-v1",
+        "nameEn": "Parry"
+      }
+    }
+  },
+  {
+    "_id": "336b698e25162516",
+    "name": "Balayages",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui vous font effectuer 2 attaques au lieu d’une. L’attaque supplémentaire n’obtient aucun bonus. Elles ne peuvent être utiliser que dans l’état d’ébriété.",
+      "xpCost": 2,
+      "sourceReference": "moine:ecole-de-l-homme-saoule:mechanic:009"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-de-l-homme-saoule:mechanic:009",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "13fa38e8a312a2a4",
+    "name": "Sans retenue",
+    "type": "mechanic",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des techniques qui infligent FOR/2 D6 DM supplémentaire, lancer un objet 2 fois plus loin ou un avantage pour une action physique.",
+      "xpCost": 6,
+      "sourceReference": "moine:ecole-de-l-homme-saoule:mechanic:010"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:mechanic:moine:ecole-de-l-homme-saoule:mechanic:010",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  }
+]

@@ -1,0 +1,388 @@
+[
+  {
+    "_id": "4a60c86d5e81388b",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 aux DM. De base, un sort inflige des DM Magique.",
+      "xpCost": 1,
+      "sourceReference": "appuis:academique:key:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:appuis:academique:key:003",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "124ba6eb798484e6",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 aux DM. De base, un sort inflige des DM Magique.",
+      "xpCost": 1,
+      "sourceReference": "appuis:barde:key:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:appuis:barde:key:002",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "76f74e455c57c9f5",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par serment pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 aux DM. De base, un sort inflige des DM Magique.",
+      "xpCost": 1,
+      "sourceReference": "disciple:druide:key:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:disciple:druide:key:003",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "c02eb8efb7b0a656",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par serment pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 aux DM. De base, un sort inflige des DM magique.",
+      "xpCost": 1,
+      "sourceReference": "disciple:occultiste:key:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:disciple:occultiste:key:003",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "38d6cf4698fa0cd4",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par serment pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 aux DM. De base, un sort inflige des DM magique.",
+      "xpCost": 1,
+      "sourceReference": "disciple:pretre:key:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:disciple:pretre:key:003",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "b94797ab7fcd6c15",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 D6 aux DM. De base, un sort inflige des DM Magique.",
+      "xpCost": 1,
+      "sourceReference": "elementaliste:pyromancien:key:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:elementaliste:pyromancien:key:002",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "3a5b942b9ab24f3c",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 D6 aux DM. De base, un sort inflige des DM Magique.",
+      "xpCost": 1,
+      "sourceReference": "elementaliste:hydromancien:key:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:elementaliste:hydromancien:key:002",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "dcfeb806c35dd06f",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 D6 aux DM. De base, un sort inflige des DM Magique.",
+      "xpCost": 1,
+      "sourceReference": "elementaliste:electromancien:key:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:elementaliste:electromancien:key:002",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "b0739b92016a2187",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 au DM D6. De base, un sort inflige des DM magique.",
+      "xpCost": 1,
+      "sourceReference": "elementaliste:geomancien:key:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:elementaliste:geomancien:key:002",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "b4524f7f5e9dde31",
+    "name": "Architect",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser une terre façonnée pour obtenir un emplacement de statistique.",
+      "xpCost": -2,
+      "sourceReference": "elementaliste:geomancien:key:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:elementaliste:geomancien:key:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "22261443d2b29ba0",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 D6 aux DM. De base, un sort inflige des DM Magique.",
+      "xpCost": 1,
+      "sourceReference": "elementaliste:aeromancien:key:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:elementaliste:aeromancien:key:002",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "398b96e98ebcca66",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 D6 aux DM. De base, un sort inflige des DM Magique.",
+      "xpCost": 1,
+      "sourceReference": "magicien:illusionniste:key:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:magicien:illusionniste:key:002",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "10afd47e6d283de9",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 D6 aux DM. De base, un sort inflige des DM Magique.",
+      "xpCost": 1,
+      "sourceReference": "magicien:arcaniste:key:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:magicien:arcaniste:key:002",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "d135d7c724d7b604",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par canalisation ou par Magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 aux DM. De base, un sort inflige des DM Magique.",
+      "xpCost": 1,
+      "sourceReference": "magicien:envouteur:key:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:magicien:envouteur:key:002",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "90f68d1c31938569",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 aux DM. De base, un sort inflige des DM Magique.",
+      "xpCost": 1,
+      "sourceReference": "magicien:necromancien:key:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:magicien:necromancien:key:003",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "8cd080f7eed454c8",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par canalisation ou par Magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 aux DM. De base, un sort inflige des DM Magique.",
+      "xpCost": 1,
+      "sourceReference": "magicien:invocateur:key:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:magicien:invocateur:key:003",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "f9d5183100d7c5da",
+    "name": "Sort",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser la magie par canalisation ou par magie par fascination pour créer vos techniques. Un sort ajoute automatiquement un modificateur de MAG/2 d6 au DM. De base, un sort inflige des DM magique.",
+      "xpCost": 1,
+      "sourceReference": "roublard:ombre:key:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:roublard:ombre:key:003",
+        "origin": "guide-professions-v1",
+        "nameEn": "Spell"
+      }
+    }
+  },
+  {
+    "_id": "544046fc70dd44ee",
+    "name": "Attaque",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Une technique d’attaque inflige des dégâts à une ou plusieurs créatures. Elle se déclenche en utilisant l’action Attaquer.",
+      "xpCost": 0,
+      "sourceReference": "universal:attaque"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:universal:attaque",
+        "origin": "guide-professions-v1",
+        "nameEn": "Attack",
+        "universal": true,
+        "descriptionEn": "An attack technique deals damage to one or more creatures and triggers with the Attack action."
+      }
+    }
+  },
+  {
+    "_id": "f32cb1584dd7fd9c",
+    "name": "Rituel",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Un rituel permet d’appliquer un effet ou un état sur une cible ou un objet. Il requiert une action et un test de caractéristique de difficulté 2 ou une difficulté égale à une caractéristique /2 d’une cible si elle est adversaire. Un rituel n’est pas un sort !",
+      "xpCost": 0,
+      "sourceReference": "universal:rituel"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:universal:rituel",
+        "origin": "guide-professions-v1",
+        "nameEn": "Ritual",
+        "universal": true,
+        "descriptionEn": "A ritual applies an effect or state to a target or object. It requires an action and a difficulty-2 attribute test, or a difficulty based on half an opposing target’s attribute. A ritual is not a spell."
+      }
+    }
+  },
+  {
+    "_id": "68183e04136cfb49",
+    "name": "Réaction",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Une réaction est une technique déclenchée à tout moment du tour, en dépensant une action de réaction. Elle vient en supplément à une autre clé.",
+      "xpCost": 2,
+      "sourceReference": "universal:reaction"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:universal:reaction",
+        "origin": "guide-professions-v1",
+        "nameEn": "Reaction",
+        "universal": true,
+        "descriptionEn": "A reaction technique may trigger at any point during a turn by spending a reaction action. It supplements another key."
+      }
+    }
+  },
+  {
+    "_id": "a5e2b4a639f21a8c",
+    "name": "Opposition",
+    "type": "key",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Une opposition remplace un test classique par une piste de progression opposant les personnages. Le premier à atteindre un objectif égal à 3 + Carac/2 réussit. Un objectif de durée peut être utilisé. Cette clé vient en supplément à une autre clé. En attaque, après chaque test, le plus avancé dans la progression inflige ses DM à l’autre.",
+      "xpCost": 1,
+      "sourceReference": "universal:opposition"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:key:universal:opposition",
+        "origin": "guide-professions-v1",
+        "nameEn": "Opposition",
+        "universal": true,
+        "descriptionEn": "An opposition replaces a standard test with competing progress tracks. The first to reach 3 + attribute/2 successes wins, or an objective may use a time limit. This key supplements another. In attacks, the leader deals damage after each test."
+      }
+    }
+  }
+]

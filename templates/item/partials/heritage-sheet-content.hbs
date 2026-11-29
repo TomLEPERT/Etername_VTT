@@ -1,0 +1,72 @@
+{{!-- Héritage : présentation parchemin, détails éditables sans exposer les clés techniques. --}}
+<header class="etern-weapon-header et-parchment-header">
+  <img class="profile-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" width="90" height="90"/>
+  <div class="etern-weapon-identity">
+    <span class="etern-weapon-overline">{{localize 'ETERN.REFONTE.HERITAGE_TITLE'}}</span>
+    <input class="etern-weapon-name" name="name" type="text" value="{{item.name}}"/>
+  </div>
+  <div class="et-parchment-badges">
+    <span>{{#if isAncestralHeritage}}{{localize 'ETERN.HERITAGE.TYPE.ANCESTRAL'}}{{else}}{{localize 'ETERN.HERITAGE.TYPE.CULTURAL'}}{{/if}}</span>
+    <span>{{#if isPassiveHeritage}}{{localize 'ETERN.HERITAGE.FEATURE_TYPE.PASSIVE'}}{{else}}{{localize 'ETERN.HERITAGE.FEATURE_TYPE.TECHNIQUE'}}{{/if}}</span>
+  </div>
+</header>
+<nav class="sheet-tabs tabs item-sheet-tabs et-parchment-tabs" data-group="primary">
+  <a class="item" data-tab="general">{{localize 'ETERN.HERITAGE.TABS.GENERAL'}}</a>
+  <a class="item" data-tab="effects">{{localize 'ETERN.REFONTE.EFFECTS'}}</a>
+  <a class="item" data-tab="description">{{localize 'ETERN.HERITAGE.TABS.DESCRIPTION'}}</a>
+  {{#if isTechniqueHeritage}}
+    <a class="item" data-tab="power">{{localize 'ETERN.TECHNIQUE.TABS.POWER'}}</a>
+    <a class="item" data-tab="components">{{localize 'ETERN.TECHNIQUE.TABS.COMPONENTS'}}</a>
+  {{/if}}
+</nav>
+<div class="sheet-body et-parchment-body et-heritage-body">
+  <section class="tab" data-group="primary" data-tab="general">
+    <section class="et-parchment-panel">
+      <h2>{{localize 'ETERN.HERITAGE.IDENTITY'}}</h2>
+      <div class="et-parchment-fields">
+        <label>{{localize 'ETERN.HERITAGE.TYPE_LABEL'}}
+          <select name="system.heritageType">{{#each heritageTypeChoices}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+        </label>
+        <label>{{localize 'ETERN.HERITAGE.FEATURE_TYPE_LABEL'}}
+          <select name="system.featureType">{{#each heritageFeatureTypeChoices}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+        </label>
+      </div>
+    </section>
+    {{#if isPassiveHeritage}}
+      <section class="et-parchment-panel">
+        <h2>{{localize 'ETERN.HERITAGE.STATE'}}</h2>
+        <label class="et-parchment-toggle"><input type="checkbox" name="system.active" {{#if system.active}}checked{{/if}}/>{{localize 'ETERN.HERITAGE.ACTIVE'}}</label>
+      </section>
+    {{/if}}
+  </section>
+  <section class="tab" data-group="primary" data-tab="effects">
+    {{#if isPassiveHeritage}}
+      {{#each heritagePassiveSections as |section|}}
+        <section class="et-parchment-panel">
+          <div class="et-parchment-heading"><h2>{{section.title}}</h2>
+          {{#if ../owner}}<button type="button" data-action="builder-add-entry" data-array-key="{{section.key}}" data-entry-kind="passive">{{localize 'ETERN.UI.ADD'}}</button>{{/if}}</div>
+          {{#each section.entries as |entry|}}
+            <article class="et-heritage-effect">
+              <div class="et-heritage-effect-top"><strong>{{entry.name}}</strong><span>{{entry.signedXpLabel}} XP</span></div>
+              <p>{{entry.description}}</p>
+              <details class="et-heritage-edit"><summary>{{localize 'ETERN.REFONTE.EDIT_COMPONENT'}}</summary>
+                {{> "systems/etername/templates/item/partials/profession-module-entry.hbs" section=section entry=entry item=../../item owner=../../owner}}
+              </details>
+            </article>
+          {{else}}<p class="et-parchment-intro">{{section.emptyLabel}}</p>{{/each}}
+        </section>
+      {{/each}}
+    {{else}}
+      {{> "systems/etername/templates/item/partials/heritage-technique-general-panel.hbs"}}
+    {{/if}}
+  </section>
+  <section class="tab" data-group="primary" data-tab="description">
+    <section class="et-parchment-panel"><h2>{{localize 'ETERN.HERITAGE.DESCRIPTION'}}</h2>
+      <textarea name="system.description" rows="12">{{system.description}}</textarea>
+    </section>
+  </section>
+  {{#if isTechniqueHeritage}}
+    {{> "systems/etername/templates/item/partials/technique-sheet-power-tab.hbs"}}
+    {{> "systems/etername/templates/item/partials/technique-sheet-components-tab.hbs"}}
+  {{/if}}
+</div>

@@ -1,0 +1,1758 @@
+[
+  {
+    "name": "Dague",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "dagger",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "3d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "finesse",
+        "short",
+        "light"
+      ],
+      "tagDetails": "1 main, finesse, courte, légère",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Parade",
+          "nameEn": "Parry",
+          "description": "Votre sauvegarde de parade est améliorée de 1 quand vous maniez une dague.",
+          "descriptionEn": "Your parry save is improved by 1 while you wield a dagger.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "saves.parry",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Allonge",
+          "nameEn": "Reach",
+          "description": "Les dagues perdent le tag Courte.",
+          "descriptionEn": "Daggers lose the Short tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Sournoise",
+          "nameEn": "Sneaky",
+          "description": "Quand vous effectuez une attaque surprise avec une dague, les DM deviennent Sans limite.",
+          "descriptionEn": "When you make a surprise attack with a dagger, the DM become Unlimited.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 17,
+        "pc": 0
+      },
+      "nameEn": "Dagger"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.dagger",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Gantelet de combat",
+    "type": "weapon",
+    "img": "icons/equipment/hand/gauntlet-simple-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "combat_gauntlet",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "1d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "versatile",
+        "temporary"
+      ],
+      "tagDetails": "Polyvalente (2d6), Temporaire",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Parade",
+          "nameEn": "Parry",
+          "description": "Votre sauvegarde de parade est améliorée de 1 quand vous maniez un gantelet de combat.",
+          "descriptionEn": "Your Parry save improves by 1 while wielding combat gauntlets.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "saves.parry",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Main nue",
+          "nameEn": "Unarmed",
+          "description": "Le gantelet de combat est considéré comme étant des main nue, et y ajoute ses DM et ses compétences.",
+          "descriptionEn": "Combat gauntlets count as unarmed strikes, adding their damage and skills.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Assommeur",
+          "nameEn": "Stunner",
+          "description": "Vous obtenez un bonus de 1 dé supplémentaire quand vous effectuez une Frappe non léthal avec un gantelet de combat.",
+          "descriptionEn": "You gain 1 additional die when making a non-lethal Strike with combat gauntlets.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 17,
+        "pc": 0
+      },
+      "nameEn": "Combat Gauntlet"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.combat_gauntlet",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Épée courte",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1.0,
+      "base": "short_sword",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "light"
+      ],
+      "tagDetails": "1 main, légère",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Bouclier",
+          "nameEn": "Shield",
+          "description": "Vous obtenez un bonus de +2 en PRC avec une épée courte si vous êtes équipé d’un bouclier.",
+          "descriptionEn": "You gain a +2 attack bonus with a shortsword if you are equipped with a shield.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Ambidextre",
+          "nameEn": "Ambidextrous",
+          "description": "Vous n’avez plus de malus pour effectuer une attaque ambidextre avec une épée courte.",
+          "descriptionEn": "You no longer take a penalty for making an off-hand attack with a shortsword.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Finesse",
+          "nameEn": "Finesse",
+          "description": "Les épées courtes obtiennent le tag Finesse.",
+          "descriptionEn": "Shortswords gain the Finesse tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 17,
+        "pc": 0
+      },
+      "nameEn": "Short Sword"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.short_sword",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Épée longue",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "longsword",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "versatile",
+        "heavy",
+        "reach"
+      ],
+      "tagDetails": "Polyvalente (1d6), lourde, allonge",
+      "requirements": "3 FOR",
+      "skills": [
+        {
+          "name": "Tranchant",
+          "nameEn": "Sharp",
+          "description": "Quand vous effectuez une ATC avec une épée longue sur une créature de chair sans armure, vous obtenez un bonus de +1 en PRC et +1d6 au DM.",
+          "descriptionEn": "When you make a melee attack with a longsword against an unarmored flesh creature, you gain +1 to attack and +1d6 DM.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Estoque",
+          "nameEn": "Thrust",
+          "description": "Vous obtenez un bonus de +3 en PRC avec une épée longue.",
+          "descriptionEn": "You gain a +3 bonus to melee attacks with a longsword.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Guidance",
+          "nameEn": "Guidance",
+          "description": "Quand vous effectuez une ATC avec une épée longue, vous pouvez utiliser votre action de réaction après avoir pris connaissance du résultat pour relancer 2 dés.",
+          "descriptionEn": "When you make a melee attack with a longsword, you may use your reaction after seeing the result to reroll 2 dice.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 17,
+        "pc": 0
+      },
+      "nameEn": "Longsword"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.longsword",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Épée bâtarde",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "bastard_sword",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "versatile",
+        "heavy"
+      ],
+      "tagDetails": "Polyvalente (2d6), lourde",
+      "requirements": "2 FOR",
+      "skills": [
+        {
+          "name": "Bouclier",
+          "nameEn": "Shield",
+          "description": "Vous obtenez un bonus de +1d6 au DM avec une épée bâtarde si vous êtes équipé d’un bouclier",
+          "descriptionEn": "You gain +1d6 DM with a bastard sword if you are equipped with a shield.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Puissante",
+          "nameEn": "Powerful",
+          "description": "Les épées bâtardes obtiennent le tag Puissante.",
+          "descriptionEn": "Bastard swords gain the Powerful tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Pénétration",
+          "nameEn": "Penetration",
+          "description": "Vous obtenez un bonus de +1d6 DM quand vous effectuez une ATC à deux mains sur une créature armurée.",
+          "descriptionEn": "You gain +1d6 DM when making a two-handed melee attack against an armored creature.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 17,
+        "pc": 0
+      },
+      "nameEn": "Bastard Sword"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.bastard_sword",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Hache d’arme",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "battle_axe",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "heavy"
+      ],
+      "tagDetails": "1 main, lourde",
+      "requirements": "3 FOR",
+      "skills": [
+        {
+          "name": "Lancer",
+          "nameEn": "Throw",
+          "description": "Vous pouvez lancer la hache d’arme (ATD) à 6m.",
+          "descriptionEn": "You can throw a battleaxe as a ranged attack up to 6 m.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Légère",
+          "nameEn": "Light",
+          "description": "Les haches d’arme perdent le tag Lourde pour être remplacé par léger.",
+          "descriptionEn": "Battleaxes lose the Heavy tag and gain the Light tag instead.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Tranchant",
+          "nameEn": "Sharp",
+          "description": "Quand vous effectuez une ATC avec une hache d’arme sur une créature de chair sans armure, vous obtenez un bonus de +1 en PRC, PRD et +1d6 au DM.",
+          "descriptionEn": "When you make a melee attack with a battleaxe against an unarmored flesh creature, you gain +1 to attack and +1d6 DM.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 17,
+        "pc": 0
+      },
+      "nameEn": "Battle Axe"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.battle_axe",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Masse d’arme",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1.0,
+      "base": "mace",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "heavy",
+        "powerful"
+      ],
+      "tagDetails": "1 main, lourde, puissante",
+      "requirements": "2 FOR",
+      "skills": [
+        {
+          "name": "Temporaire",
+          "nameEn": "Temporary",
+          "description": "Les masses d’armes obtiennent le tag Temporaire.",
+          "descriptionEn": "Maces gain the Temporary tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Briser",
+          "nameEn": "Break",
+          "description": "Quand vous effectuez une ATC sur une créature armurée avec une masse d’arme et que vous infligez au moins la moitié de la valeur de DEF de l’armure en DM, la créature subit un malus de -2 en DEF non cumulable jusqu'à la fin du combat.",
+          "descriptionEn": "When you make a melee attack against an armored creature with a mace and deal at least half the armor's DEF value in DM, the creature suffers a non-stacking -2 DEF penalty until the end of the fight.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Blessure grave",
+          "nameEn": "Grievous Wound",
+          "description": "Quand vous effectuez une ATC sur une créature non armurée avec une masse d’arme et que vous infligez au moins la moitié de sa ROB en DM, alors la créature subit l’état blessure grave.",
+          "descriptionEn": "When you attack an unarmored creature in melee with a mace and deal at least half its ROB in damage, the target suffers Grievous Wound.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 17,
+        "pc": 0
+      },
+      "nameEn": "Mace"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.mace",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Marteau de guerre",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "warhammer",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "heavy",
+        "powerful"
+      ],
+      "tagDetails": "2 mains, lourde, puissante",
+      "requirements": "4 FOR",
+      "skills": [
+        {
+          "name": "Briser",
+          "nameEn": "Break",
+          "description": "Quand vous effectuez une ATC sur une créature armurée avec un marteau de guerre et que vous infligez au moins la moitié de la valeur de DEF de l’armure en DM, la créature subit un malus de -3 en DEF non cumulable jusqu'à la fin du combat.",
+          "descriptionEn": "When you make a melee attack against an armored creature with a warhammer and deal at least half the armor's DEF value in DM, the creature suffers a non-stacking -3 DEF penalty until the end of the fight.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Surpuissant",
+          "nameEn": "Overwhelming",
+          "description": "Désormais vous infligez FOR d6 DM avec un marteau de guerre.",
+          "descriptionEn": "You now deal STR d6 DM with a warhammer.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Blessure grave",
+          "nameEn": "Grievous Wound",
+          "description": "Quand vous effectuez une ATC sur une créature non armurée avec un marteau de guerre et que vous infligez au moins la moitié de sa ROB en DM, alors la créature subit l’état blessure grave.",
+          "descriptionEn": "When you attack an unarmored creature in melee with a warhammer and deal at least half its ROB in damage, the target suffers Grievous Wound.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 34,
+        "pc": 0
+      },
+      "nameEn": "Warhammer"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.warhammer",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Rapière",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1.0,
+      "base": "rapier",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "HAB/2d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "finesse",
+        "light"
+      ],
+      "tagDetails": "1 main, finesse, légère",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Précise",
+          "nameEn": "Precise",
+          "description": "Vous infligez 2d6 DM supplémentaire avec une rapière.",
+          "descriptionEn": "You deal an extra 2d6 DM with a rapier.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Affûté",
+          "nameEn": "Keen",
+          "description": "Quand vous effectuez une ATC avec une rapière, les 6 infligent 2 DM au lieu d’un.",
+          "descriptionEn": "When you make a melee attack with a rapier, 6s deal 2 DM instead of 1.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Arme de Duel",
+          "nameEn": "Dueling Weapon",
+          "description": "Vous obtenez un bonus de +2 en DEF contre les ATC quand vous êtes équipé d’une rapière.",
+          "descriptionEn": "You gain a +2 DEF bonus against melee attacks while equipped with a rapier.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 17,
+        "pc": 0
+      },
+      "nameEn": "Rapier"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.rapier",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Claymore",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "claymore",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "reach"
+      ],
+      "tagDetails": "2 mains, allonge",
+      "requirements": "4 FOR",
+      "skills": [
+        {
+          "name": "Frappe multiple",
+          "nameEn": "Multi-Strike",
+          "description": "Avec une claymore, vous pouvez effectuer une ATC avec un désavantage pour frapper une créature supplémentaire dans votre zone de contrôle.",
+          "descriptionEn": "With a claymore, you may make a melee attack with disadvantage to strike an additional creature in your control zone.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Pénétration",
+          "nameEn": "Penetration",
+          "description": "Vous obtenez un bonus de +1d6 DM quand vous effectuez un ATC sur une créature armurée avec une claymore.",
+          "descriptionEn": "You gain +1d6 DM when you make a melee attack against an armored creature with a claymore.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Surpuissant",
+          "nameEn": "Overwhelming",
+          "description": "Désormais vous infligez FOR d6 DM avec une claymore.",
+          "descriptionEn": "You now deal STR d6 DM with a claymore.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 34,
+        "pc": 0
+      },
+      "nameEn": "Claymore"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.claymore",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Hache de guerre",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "great_axe",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "heavy",
+        "reach"
+      ],
+      "tagDetails": "2 mains, lourde, allonge",
+      "requirements": "4 FOR",
+      "skills": [
+        {
+          "name": "Tranchant",
+          "nameEn": "Sharp",
+          "description": "Quand vous effectuez une ATC avec une hache de guerre sur une créature de chair sans armure, vous obtenez un bonus de +1 en PRC et +1d6 au DM.",
+          "descriptionEn": "When you make a melee attack with a war axe against an unarmored flesh creature, you gain +1 to attack and +1d6 DM.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Mortel",
+          "nameEn": "Deadly",
+          "description": "Quand vous effectuez une ATC avec une hache de guerre et que vous infligez au moins la moitié de sa ROB en DM, alors la créature subit l’état saignement.",
+          "descriptionEn": "When you attack in melee with a great axe and deal at least half the target’s ROB in damage, it suffers Bleeding.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Surpuissant",
+          "nameEn": "Overwhelming",
+          "description": "Désormais vous infligez FOR d6 DM avec une hache de guerre.",
+          "descriptionEn": "You now deal STR d6 DM with a war axe.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 34,
+        "pc": 0
+      },
+      "nameEn": "Great Axe"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.great_axe",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Lance",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "spear",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "3d6",
+      "damageType": "piercing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "heavy",
+        "reach"
+      ],
+      "tagDetails": "1 main, lourde, allonge",
+      "requirements": "2 FOR",
+      "skills": [
+        {
+          "name": "Monture",
+          "nameEn": "Mount",
+          "description": "Les lances obtiennent le tag Monture.",
+          "descriptionEn": "Spears gain the Mount tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Lancé",
+          "nameEn": "Thrown",
+          "description": "Vous pouvez lancer la lance (ATD) à 18m.",
+          "descriptionEn": "You can throw a spear as a ranged attack up to 18 m.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Épieux",
+          "nameEn": "Spearwall",
+          "description": "Les lances que vous maniés obtiennent le tag Polyvalent (2d6)",
+          "descriptionEn": "The spears you wield gain the Versatile (2d6) tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 17,
+        "pc": 0
+      },
+      "nameEn": "Spear"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.spear",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Katana",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "katana",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "5d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands"
+      ],
+      "tagDetails": "2 mains",
+      "requirements": "5 FOR et 5 HAB",
+      "skills": [
+        {
+          "name": "Finesse",
+          "nameEn": "Finesse",
+          "description": "Les katanas obtiennent le tag finesse.",
+          "descriptionEn": "Katanas gain the finesse tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Surpuissant",
+          "nameEn": "Overwhelming",
+          "description": "Vous obtenez un bonus de FOR/2 DM avec un katanas.",
+          "descriptionEn": "You gain a STR/2 DM bonus with a katana.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Affûté",
+          "nameEn": "Keen",
+          "description": "Quand vous effectuez une ATC avec un katana, les 6 infligent 2 DM au lieu d’un.",
+          "descriptionEn": "When you make a melee attack with a katana, each 6 inflicts 2 damage instead of 1.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 34,
+        "pc": 0
+      },
+      "nameEn": "Katana"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.katana",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Chakram",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1.0,
+      "base": "chakram",
+      "category": "sidearm",
+      "range": "9m",
+      "damage": "FOR/2d6",
+      "damageType": "slashing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "light",
+        "finesse",
+        "throw"
+      ],
+      "tagDetails": "1 main, légère, finesse, lancer (9m)",
+      "requirements": "4 AGI",
+      "skills": [
+        {
+          "name": "Boomerang",
+          "nameEn": "Boomerang",
+          "description": "Les chakram obtiennent le tag boomerang.",
+          "descriptionEn": "Chakrams gain the boomerang tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Ricochet",
+          "nameEn": "Ricochet",
+          "description": "Quand vous effectuez une ATD avec un chakram, l’arme peut ricocher sur une autre créature à 3m de la cible.",
+          "descriptionEn": "When you make a ranged attack with a chakram, the weapon may ricochet to another creature within 3 m of the target.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Mortel",
+          "nameEn": "Deadly",
+          "description": "Quand vous effectuez une ATC ou ATD) avec un chakram et que vous infligez au moins la moitié de sa ROB en DM, alors la créature subit l’état saignement.",
+          "descriptionEn": "When you make a melee or ranged attack with a chakram and deal at least half the target’s ROB in damage, it suffers Bleeding.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 17,
+        "pc": 0
+      },
+      "nameEn": "Chakram"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.chakram",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Fouet",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1.0,
+      "base": "whip",
+      "category": "sidearm",
+      "range": "9m",
+      "damage": "FOR/2d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range"
+      ],
+      "tagDetails": "2 mains, portée (9m)",
+      "requirements": "3 HAB",
+      "skills": [
+        {
+          "name": "Désarmer",
+          "nameEn": "Disarm",
+          "description": "Au lieu d’attaquer, vous pouvez choisir d’effectuer un test en opposition (HAB vs HAB) pour désarmer votre cible.",
+          "descriptionEn": "Instead of attacking, you can make an opposed HAB versus HAB test to disarm the target.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Finesse",
+          "nameEn": "Finesse",
+          "description": "Les fouets obtiennent le tag finesse.",
+          "descriptionEn": "Whips gain the finesse tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Douleur",
+          "nameEn": "Pain",
+          "description": "Quand vous effectuez une ATC avec un fouet et que vous infligez au moins la moitié de sa ROB en DM, alors la subit l'état douleur.",
+          "descriptionEn": "When you attack in melee with a whip and deal at least half the target’s ROB in damage, the target suffers Pain.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 34,
+        "pc": 0
+      },
+      "nameEn": "Whip"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.whip",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Hallebarde",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "halberd",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "reach"
+      ],
+      "tagDetails": "2 mains, allonge",
+      "requirements": "4 FOR",
+      "skills": [
+        {
+          "name": "Allonge",
+          "nameEn": "Reach",
+          "description": "Quand vous maniez une hallebarde, votre zone de contrôle augmente de 1.5m.",
+          "descriptionEn": "While wielding a halberd, your control zone increases by 1.5 m.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Anti-cavalerie",
+          "nameEn": "Anti-Cavalry",
+          "description": "Quand vous effectuez une ATC, les créatures montées subissent l’état Renversé.",
+          "descriptionEn": "When you make a melee attack, mounted creatures suffer Knocked Down.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Surpuissant",
+          "nameEn": "Overwhelming",
+          "description": "Désormais vous infligez FOR d6 DM avec une hallebarde.",
+          "descriptionEn": "You now deal STR d6 DM with a halberd.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 34,
+        "pc": 0
+      },
+      "nameEn": "Halberd"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.halberd",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Faux",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "scythe",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands"
+      ],
+      "tagDetails": "2 mains",
+      "requirements": "5 HAB",
+      "skills": [
+        {
+          "name": "Frappe multiple",
+          "nameEn": "Multi-Strike",
+          "description": "Vous pouvez effectuer une ATC avec un désavantage pour frapper une créature supplémentaire dans votre zone de contrôle.",
+          "descriptionEn": "You may make a melee attack with disadvantage to strike an additional creature in your control zone.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Monture",
+          "nameEn": "Mount",
+          "description": "Les faux obtiennent le tag monture.",
+          "descriptionEn": "Scythes gain the mount tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Retour",
+          "nameEn": "Return",
+          "description": "Quand vous effectuez une ATC avec une faux, vous pouvez relancer jusqu'à 3 dés.",
+          "descriptionEn": "When you make a melee attack with a scythe, you may reroll up to 3 dice.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 34,
+        "pc": 0
+      },
+      "nameEn": "Scythe"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.scythe",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Couteau de lancer",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "throwing_knife",
+      "category": "sidearm",
+      "range": "6m",
+      "damage": "3d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "finesse",
+        "throw"
+      ],
+      "tagDetails": "1 main, finesse, lancer (6m)",
+      "requirements": "4 HAB",
+      "skills": [
+        {
+          "name": "Précise",
+          "nameEn": "Precise",
+          "description": "Désormais les couteaux de lancer inflige HAB/2 DM.",
+          "descriptionEn": "Throwing knives now deal DEX/2 DM.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Grand lancer",
+          "nameEn": "Long Throw",
+          "description": "La portée de lancer est de 12m.",
+          "descriptionEn": "Throwing range becomes 12 m.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Précision chirurgicale",
+          "nameEn": "Surgical Precision",
+          "description": "Quand vous effectuez une ATD avec des couteaux de lancer, vous obtenez un bonus de +2 en PRD.",
+          "descriptionEn": "When you make a ranged attack with throwing knives, you gain a +2 bonus to ranged attacks.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 17,
+        "pc": 0
+      },
+      "nameEn": "Throwing Knife"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.throwing_knife",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Aiguilles",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "needles",
+      "category": "sidearm",
+      "range": "18m",
+      "damage": "1d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "finesse",
+        "throw",
+        "concealed"
+      ],
+      "tagDetails": "1 main, finesse, lancer (18m), dissimulé",
+      "requirements": "5 HAB",
+      "skills": [
+        {
+          "name": "Injection",
+          "nameEn": "Injection",
+          "description": "Si l’aiguille est empoisonnée, la cible subit un désavantage pour résister au poison.",
+          "descriptionEn": "If the needle is poisoned, the target suffers disadvantage to resist the poison.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Sournoise",
+          "nameEn": "Sneaky",
+          "description": "Quand vous effectuez une attaque surprise avec une aiguille, les DM deviennent Sans limite.",
+          "descriptionEn": "When you make a surprise attack with a needle, the DM become Unlimited.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Précision chirurgicale",
+          "nameEn": "Surgical Precision",
+          "description": "Quand vous effectuez une ATD avec une aiguille, vous obtenez un bonus de +6 en PRD.",
+          "descriptionEn": "When you make a ranged attack with a needle, you gain +6 PRD.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 17,
+        "pc": 0
+      },
+      "nameEn": "Needles"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.needles",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Faucille et chaîne",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1.0,
+      "base": "chain_sickle",
+      "category": "sidearm",
+      "range": "6m",
+      "damage": "FOR/2d6",
+      "damageType": "slashing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "finesse",
+        "range"
+      ],
+      "tagDetails": "2 mains, finesse, portée (6m)",
+      "requirements": "4 HAB",
+      "skills": [
+        {
+          "name": "Mortel",
+          "nameEn": "Deadly",
+          "description": "Quand vous effectuez une ATC avec la lame et que vous infligez au moins la moitié de sa ROB en DM, alors la créature subit l’état saignement.",
+          "descriptionEn": "When you make a melee attack with the blade and deal at least half the target’s ROB in damage, the target suffers Bleeding.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Emprise",
+          "nameEn": "Grip",
+          "description": "Au lieu d’attaquer, vous pouvez choisir d’effectuer un test en opposition (HAB vs FOR), en cas de réussite, vous pouvez tirer la cible a votre contact et/ou la renversé ou la désarmer.",
+          "descriptionEn": "Instead of attacking, you may make an opposed check (DEX vs STR). On a success, you may pull the target into contact with you and/or knock it prone or disarm it.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Arme de parade",
+          "nameEn": "Parrying Weapon",
+          "description": "Votre sauvegarde de parade est améliorée de 2 tant que vous maniez une Faucille et chaîne.",
+          "descriptionEn": "Your Parry save improves by 2 while wielding a chain sickle.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "saves.parry",
+              "value": 2
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 34,
+        "pc": 0
+      },
+      "nameEn": "Chain Sickle"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.chain_sickle",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Sceptre",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1.0,
+      "base": "scepter",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "3d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "heavy",
+        "temporary"
+      ],
+      "tagDetails": "1 mains, lourde, temporaire",
+      "requirements": "2 FOR",
+      "skills": [
+        {
+          "name": "Assommeur",
+          "nameEn": "Stunner",
+          "description": "Vous obtenez un bonus de 1 dé supplémentaire quand vous effectuez une Frappe non léthal avec un sceptre.",
+          "descriptionEn": "You gain 1 extra die when you make a non-lethal strike with a scepter.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Catalyseur",
+          "nameEn": "Catalyst",
+          "description": "Vous obtenez 1 de puissance pour lancer un sort avec un sceptre.",
+          "descriptionEn": "You gain 1 power when casting a spell with a scepter.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Bénédiction",
+          "nameEn": "Blessing",
+          "description": "Augmente de 1 la valeur de vos soin magique avec un sceptre.",
+          "descriptionEn": "Increase the amount you heal with magical healing by 1 while using a scepter.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 17,
+        "pc": 0
+      },
+      "nameEn": "Scepter"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.scepter",
+        "catalogRevision": 2
+      }
+    }
+  }
+]

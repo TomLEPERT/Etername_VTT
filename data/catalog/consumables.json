@@ -1,0 +1,254 @@
+[
+  {
+    "name": "Acide",
+    "type": "consumable",
+    "img": "systems/etername/assets/icons/equipment/consumable.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Une petite fiole contenant un liquide corrosif. Les aventuriers l'utilisent pour détériorer légèrement des objets, créer des distractions ou affaiblir les armures de leurs ennemis. Il est judicieux de manier cette substance avec précaution, car elle peut être tout aussi dangereuse pour celui qui l'utilise.\nIl peut être lancé à 2 x HAB mètre et inflige 4d6 DM d’acide (ATD) dans un rayon de 1,5m. De plus si la cible possède une armure manufacturée sa sauvegarde d’armure est empire de 1 (non cumulable).",
+      "weight": 0.3,
+      "price": {
+        "pa": 2
+      },
+      "category": "misc"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "consumables.acide",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Potion de soin légère",
+    "type": "consumable",
+    "img": "systems/etername/assets/icons/equipment/consumable.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un élixir médical de base qui soigne 3 PV de celui qui le boit. Les aventuriers en emportent souvent avec eux pour les petites blessures ou pour redonner un peu de vigueur lors de pauses rapides.",
+      "weight": 0.3,
+      "price": {
+        "pa": 10
+      },
+      "category": "misc"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "consumables.potion-de-soin-legere",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Antidote",
+    "type": "consumable",
+    "img": "systems/etername/assets/icons/equipment/consumable.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Une concoction à base d'herbes, capable de neutraliser les poisons courants. C'est un élément essentiel dans l'arsenal d'un aventurier, surtout lorsqu'il explore des terrains inconnus infestés de créatures venimeuses.",
+      "weight": 0.3,
+      "price": {
+        "pa": 5
+      },
+      "category": "misc"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "consumables.antidote",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Ration",
+    "type": "consumable",
+    "img": "systems/etername/assets/icons/equipment/consumable.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un repas d’aliments compactés et emballés hermétiquement, conçus pour rester frais pendant de longues périodes. Elles sont indispensables lors de voyages prolongés ou d'explorations éloignées des sources d'approvisionnement.",
+      "weight": 0.3,
+      "price": {
+        "pa": 1
+      },
+      "category": "misc"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "consumables.ration",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Huile (1L)",
+    "type": "consumable",
+    "img": "systems/etername/assets/icons/equipment/consumable.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Une huile spéciale utilisée pour alimenter les lampes à huile et les mécanismes d'ingénierie.",
+      "weight": 0.3,
+      "price": {
+        "pc": 9
+      },
+      "category": "misc"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "consumables.huile-1l",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Torche",
+    "type": "consumable",
+    "img": "systems/etername/assets/icons/equipment/consumable.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Une torche est un bâton que l’on enflamme à une extrémité pour pouvoir éclairer. Elle éclaire à 6m et à 6m en lumière faible pendant 1 heure.",
+      "weight": 0.3,
+      "price": {
+        "pc": 3
+      },
+      "category": "misc"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "consumables.torche",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Torche de la faille",
+    "type": "consumable",
+    "img": "systems/etername/assets/icons/equipment/consumable.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Une torche qui brûle sans consommer de matière. Elle émet une lumière constante à 12m et est parfaite pour les endroits humides ou lorsqu'une flamme traditionnelle n'est pas pratique. Une fois éteint, la torche est inutilisable.",
+      "weight": 0.3,
+      "price": {
+        "pa": 4
+      },
+      "category": "misc"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "consumables.torche-de-la-faille",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Cire à cacheter",
+    "type": "consumable",
+    "img": "systems/etername/assets/icons/equipment/consumable.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un sceau utilisé pour sceller des lettres ou des objets.",
+      "weight": 0.3,
+      "price": {
+        "pc": 5
+      },
+      "category": "misc"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "consumables.cire-a-cacheter",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Savon",
+    "type": "consumable",
+    "img": "systems/etername/assets/icons/equipment/consumable.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un savon qui nettoie efficacement la saleté et l'huile, tout en laissant un parfum agréable et frais.",
+      "weight": 0.3,
+      "price": {
+        "pc": 2
+      },
+      "category": "misc"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "consumables.savon",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Papier",
+    "type": "consumable",
+    "img": "systems/etername/assets/icons/equipment/consumable.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Le prix peut varier en fonction de la qualité du papier, allant des simples parchemins aux feuilles plus luxueuses et résistantes.",
+      "weight": 0.3,
+      "price": {
+        "pa": 1
+      },
+      "category": "misc"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "consumables.papier",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Poudre à canon",
+    "type": "consumable",
+    "img": "systems/etername/assets/icons/equipment/consumable.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "La Poudre à canon est un mélange explosif utilisé principalement comme propulseur dans les armes à feu. C'est un ingrédient essentiel pour la fabrication de munitions et d'explosifs. Elle doit être conservé dans une Réserve de poudre ou sera inutilisable après 24 heures.",
+      "weight": 0.3,
+      "price": {
+        "pa": 1
+      },
+      "category": "misc"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "consumables.poudre-a-canon",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Craie",
+    "type": "consumable",
+    "img": "systems/etername/assets/icons/equipment/consumable.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Une substance utilisée pour marquer temporairement des surfaces, que ce soit pour l'écriture sur un tableau noir ou la cartographie rapide dans des environnements temporaires.",
+      "weight": 0.3,
+      "price": {
+        "pc": 2
+      },
+      "category": "misc"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "consumables.craie",
+        "catalogRevision": 1
+      }
+    }
+  }
+]

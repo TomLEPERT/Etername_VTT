@@ -1,0 +1,13 @@
+{{#if isInvocationTechnique}}
+  {{> "systems/etername/templates/item/partials/invocation-technique-sheet.hbs"}}
+{{else}}
+  {{> "systems/etername/templates/item/partials/technique-sheet-header.hbs"}}
+
+<section class="sheet-body et-parchment-body">
+  {{> "systems/etername/templates/item/partials/technique-sheet-general-tab.hbs"}}
+  {{> "systems/etername/templates/item/partials/technique-sheet-power-tab.hbs"}}
+  {{> "systems/etername/templates/item/partials/technique-sheet-components-tab.hbs"}}
+  {{> "systems/etername/templates/item/partials/technique-sheet-description-tab.hbs"}}
+</section>
+
+{{/if}}

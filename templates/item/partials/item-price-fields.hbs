@@ -1,0 +1,14 @@
+{{!-- Prix et quantité communs aux catalogues d’aventurier, dans la DA de la fiche. --}}
+<section class="sheet-card et-item-commerce">
+  <div class="sheet-card-head"><h3>{{localize 'ETERN.ITEM.CATALOG.PRICE_AND_QUANTITY'}}</h3></div>
+  <div class="sheet-fields-grid sheet-fields-grid--three">
+    <div class="form-group"><label>{{localize 'ETERN.ITEM.CATALOG.QUANTITY'}}</label>
+      <input name="system.quantity" type="number" min="1" step="1" value="{{system.quantity}}" /></div>
+    <div class="form-group"><label>{{localize 'ETERN.ITEM.CATALOG.PRICE_PC'}}</label>
+      <input name="system.price.pc" type="number" min="0" step="1" value="{{system.price.pc}}" /></div>
+    <div class="form-group"><label>{{localize 'ETERN.ITEM.CATALOG.PRICE_PA'}}</label>
+      <input name="system.price.pa" type="number" min="0" step="1" value="{{system.price.pa}}" /></div>
+    <div class="form-group"><label>{{localize 'ETERN.ITEM.CATALOG.PRICE_PO'}}</label>
+      <input name="system.price.po" type="number" min="0" step="1" value="{{system.price.po}}" /></div>
+  </div>
+</section>

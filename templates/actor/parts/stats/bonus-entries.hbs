@@ -1,0 +1,34 @@
+<section class="etern-bonus-manager" aria-label="{{localize 'ETERN.BONUS_ENTRIES.TITLE'}}">
+  <header class="etern-panel-heading">
+    <h3>{{localize 'ETERN.BONUS_ENTRIES.TITLE'}}</h3>
+    {{#if isOwner}}
+      <button type="button" class="etern-panel-add" data-action="bonus-add" title="{{localize 'ETERN.BONUS_ENTRIES.ADD'}}">
+        <i class="fas fa-plus" aria-hidden="true"></i> <span>{{localize 'ETERN.BONUS_ENTRIES.ADD'}}</span>
+      </button>
+    {{/if}}
+  </header>
+  <div class="etern-bonus-list">
+    {{#each manualBonusRows as |row|}}
+      <div class="etern-bonus-line" data-bonus-row="{{row.index}}">
+        <input type="checkbox" data-bonus-field="enabled" {{checked row.enabled}} title="{{localize 'ETERN.BONUS_ENTRIES.ACTIVE'}}" aria-label="{{localize 'ETERN.BONUS_ENTRIES.ACTIVE'}}" {{#unless @root.isOwner}}disabled{{/unless}} />
+        <input data-bonus-field="name" value="{{row.name}}" placeholder="{{localize 'ETERN.BONUS_ENTRIES.SOURCE'}}" aria-label="{{localize 'ETERN.BONUS_ENTRIES.SOURCE'}}" {{#unless @root.isOwner}}disabled{{/unless}} />
+        <select data-bonus-field="target" aria-label="{{localize 'ETERN.BONUS_ENTRIES.TARGET'}}" {{#unless @root.isOwner}}disabled{{/unless}}>{{#each row.targetChoices as |choice|}}<option value="{{choice.value}}" {{#if choice.selected}}selected{{/if}}>{{choice.label}}</option>{{/each}}</select>
+        <input type="number" step="1" data-bonus-field="value" value="{{row.value}}" aria-label="{{localize 'ETERN.BONUS_ENTRIES.VALUE'}}" {{#unless @root.isOwner}}disabled{{/unless}} />
+        {{#if @root.isOwner}}
+          <button type="button" class="etern-panel-remove" data-action="bonus-remove" data-index="{{row.index}}" title="{{localize 'ETERN.BONUS_ENTRIES.REMOVE'}}" aria-label="{{localize 'ETERN.BONUS_ENTRIES.REMOVE'}}"><i class="fas fa-trash-alt" aria-hidden="true"></i></button>
+        {{/if}}
+      </div>
+    {{else}}
+      {{#unless itemBonusRows.length}}<p class="etern-panel-empty">{{localize 'ETERN.BONUS_ENTRIES.EMPTY'}}</p>{{/unless}}
+    {{/each}}
+    {{#each itemBonusRows as |row|}}
+      <div class="etern-bonus-line etern-bonus-line--item">
+        <span class="etern-bonus-status"><i class="fas fa-link" aria-hidden="true"></i></span>
+        <strong>{{row.label}}</strong>
+        <span>{{row.targetLabel}}</span>
+        <b>{{row.signedValue}}</b>
+        <span class="etern-bonus-lock" title="{{localize 'ETERN.BONUS_ENTRIES.AUTOMATIC'}}"><i class="fas fa-lock" aria-hidden="true"></i></span>
+      </div>
+    {{/each}}
+  </div>
+</section>

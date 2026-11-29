@@ -1,0 +1,6 @@
+/** Liaison parchemin entre profil d'invocation et technique de création. */
+.et-invocation-technique-header{border-color:#654f38;}
+.et-invocation-link-card{background:#eee8de;}
+.et-invocation-link-row{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;}
+.et-invocation-link-row strong{color:#443126;}
+.et-invocation-link-row button{padding:8px 14px;border:1px solid #6b5440;border-radius:7px;background:#554331;color:#fff5e9;font-weight:700;}

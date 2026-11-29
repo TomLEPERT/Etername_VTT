@@ -1,0 +1,185 @@
+/**
+ * Onglet Enchantement : direction artistique parchemin Etern’Âme.
+ * Limité à la présentation ; les données et actions sont pilotées par item-sheet-enchantments.js.
+ */
+.etername-item-sheet .et-enchant {
+  --en-ink: #332b23;
+  --en-muted: #695a49;
+  --en-edge: #625447;
+  --en-paper: #eeeae1;
+  --en-field: #fffdfa;
+  display: grid;
+  gap: 14px;
+  padding-top: 5px;
+  color: var(--en-ink);
+}
+.etername-item-sheet .et-enchant .et-enchant-panel {
+  display: grid;
+  gap: 13px;
+  padding: 17px 19px;
+  border: 2px solid var(--en-edge);
+  border-radius: 12px;
+  background: var(--en-paper);
+  color: var(--en-ink);
+  box-shadow: none;
+  min-width: 0;
+}
+.etername-item-sheet .et-enchant-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  min-width: 0;
+  border-bottom: 1px solid #b9ae9e;
+  padding-bottom: 10px;
+}
+.etername-item-sheet .et-enchant-heading h2,
+.etername-item-sheet .et-enchant .enchantment-bonus-panel h4 {
+  margin: 0;
+  font-family: var(--etern-font-title, Georgia, serif);
+  color: var(--en-ink);
+  text-shadow: none;
+  font-weight: 800;
+}
+.etername-item-sheet .et-enchant-heading h2 { font-size: 1.4rem; }
+.etername-item-sheet .et-enchant .et-enchant-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  gap: 7px;
+  width: auto;
+  min-height: 35px;
+  padding: 7px 12px;
+  border: 1px solid #a3907c;
+  border-radius: 7px;
+  background: #e5dacb;
+  color: var(--en-ink);
+  font-weight: 750;
+  line-height: 1.15;
+  text-shadow: none;
+  cursor: pointer;
+  transition: background 120ms ease, border-color 120ms ease;
+}
+.etername-item-sheet .et-enchant .et-enchant-button:hover { background: #d5c4ae; border-color: #76604c; }
+.etername-item-sheet .et-enchant .et-enchant-button:focus-visible { outline: 2px solid #7b582f; outline-offset: 2px; }
+.etername-item-sheet .et-enchant .et-enchant-button--accent { background: #584534; color: #fff9ef; border-color: #493625; }
+.etername-item-sheet .et-enchant .et-enchant-button--accent:hover { background: #6d523a; color: #fff9ef; }
+.etername-item-sheet .et-enchant .et-enchant-button--danger { color: #742f2b; border-color: #b68d84; background: #f5e6df; }
+.etername-item-sheet .et-enchant .et-enchant-button--danger:hover { background: #edd2ca; }
+.etername-item-sheet .et-enchant .et-enchant-button--icon { width: 34px; padding: 6px; }
+.etername-item-sheet .et-enchant-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 9px;
+}
+.etername-item-sheet .et-enchant-summary-item {
+  display: grid;
+  gap: 5px;
+  align-content: center;
+  padding: 10px 12px;
+  background: #faf7f0;
+  border: 1px solid #c6b7a4;
+  border-radius: 8px;
+  text-align: center;
+}
+.etername-item-sheet .et-enchant-summary-item span { font-size: .8rem; color: var(--en-muted); font-weight: 700; }
+.etername-item-sheet .et-enchant-summary-item strong { color: var(--en-ink); font-size: 1.25rem; font-weight: 850; }
+.etername-item-sheet .et-enchant-fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+.etername-item-sheet .et-enchant-field { display: grid; gap: 6px; min-width: 0; font-weight: 750; }
+.etername-item-sheet .et-enchant-field--wide { grid-column: 1 / -1; }
+.etername-item-sheet .et-enchant label,
+.etername-item-sheet .et-enchant-field span,
+.etername-item-sheet .et-enchant .form-group > label { color: #403429; opacity: 1; font-weight: 750; }
+.etername-item-sheet .et-enchant input:not([type="checkbox"]),
+.etername-item-sheet .et-enchant select,
+.etername-item-sheet .et-enchant textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 36px;
+  padding: 7px 9px;
+  border: 1px solid #ad9d8c;
+  border-radius: 7px;
+  background: var(--en-field);
+  color: #30271e;
+  box-shadow: none;
+  text-shadow: none;
+  font-weight: 600;
+}
+.etername-item-sheet .et-enchant textarea { resize: vertical; min-height: 64px; line-height: 1.4; }
+.etername-item-sheet .et-enchant input:focus,
+.etername-item-sheet .et-enchant select:focus,
+.etername-item-sheet .et-enchant textarea:focus { border-color: #8b6439; outline: 2px solid #d7c2a3; outline-offset: 0; }
+.etername-item-sheet .et-enchant-derived { display: flex; flex-wrap: wrap; gap: 7px; padding-top: 4px; }
+.etername-item-sheet .et-enchant-derived-item {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  padding: 6px 9px;
+  border: 1px solid #b7a895;
+  background: #faf7f0;
+  border-radius: 7px;
+  color: var(--en-muted);
+  font-size: .83rem;
+}
+.etername-item-sheet .et-enchant-derived-item strong { color: var(--en-ink); }
+.etername-item-sheet .et-enchant-empty,
+.etername-item-sheet .et-enchant .sheet-muted-copy { color: var(--en-muted); opacity: 1; margin: 0; line-height: 1.45; }
+.etername-item-sheet .et-enchant .enchantment-entry-list { gap: 11px; }
+.etername-item-sheet .et-enchant .enchantment-entry-card {
+  display: grid;
+  gap: 13px;
+  padding: 13px;
+  border: 1px solid #bba994;
+  border-radius: 9px;
+  background: #f8f5ee;
+  color: var(--en-ink);
+}
+.etername-item-sheet .et-enchant .et-enchant-entry-header { align-items: start; margin: 0; }
+.etername-item-sheet .et-enchant .enchantment-entry-headline { flex: 1 1 220px; }
+.etername-item-sheet .et-enchant .sheet-badge { background: #e9e0d2; color: #47392b; border: 1px solid #c4b39b; }
+.etername-item-sheet .et-enchant .enchantment-entry-grid { gap: 10px; }
+.etername-item-sheet .et-enchant .sheet-checkbox-card {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #c4b4a3;
+  background: #f0e9de;
+  color: var(--en-ink);
+}
+.etername-item-sheet .et-enchant .enchantment-tag-pill {
+  background: #e9dfcf;
+  color: #49392b;
+  border: 1px solid #c5b198;
+}
+.etername-item-sheet .et-enchant .enchantment-bonus-panel {
+  display: grid;
+  gap: 9px;
+  padding: 11px 12px;
+  border: 1px solid #c2b3a1;
+  border-radius: 8px;
+  background: #f0ebe1;
+}
+.etername-item-sheet .et-enchant .enchantment-bonus-panel .sheet-card-head { margin: 0; flex-wrap: wrap; }
+.etername-item-sheet .et-enchant .enchantment-bonus-panel h4 { font-size: 1.05rem; }
+.etername-item-sheet .et-enchant .enchantment-bonus-row { grid-template-columns: minmax(110px,1.3fr) 82px minmax(95px,1fr) 34px; gap: 7px; }
+.etername-item-sheet .et-enchant .enchantment-bonus-row input[type="number"] { text-align: center; }
+.etername-item-sheet .et-enchant .enchantment-bonus-rows { gap: 7px; }
+.etername-item-sheet .et-enchant .enchantment-bonus-row + .enchantment-bonus-row { border-top: 1px dashed #c8bba8; padding-top: 7px; }
+@media (max-width: 760px) {
+  .etername-item-sheet .et-enchant-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .etername-item-sheet .et-enchant-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .etername-item-sheet .et-enchant .enchantment-entry-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .etername-item-sheet .et-enchant .enchantment-bonus-row { grid-template-columns: minmax(100px, 1fr) 70px 34px; }
+  .etername-item-sheet .et-enchant .enchantment-bonus-row input[type="text"] { grid-column: 1 / -1; grid-row: 2; }
+}
+@media (max-width: 480px) {
+  .etername-item-sheet .et-enchant .et-enchant-panel { padding: 12px; }
+  .etername-item-sheet .et-enchant-summary { gap: 5px; }
+  .etername-item-sheet .et-enchant-fields { grid-template-columns: 1fr; }
+}

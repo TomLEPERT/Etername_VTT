@@ -1,0 +1,1497 @@
+[
+  {
+    "_id": "60c0159e224e9858",
+    "name": "Nécrorubis, lame de l'abîme",
+    "type": "profession",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Lorsque vous prenez l’épée dans vos mains, une silhouette spectrale aux contours indistincts, émettant une lueur rougeoyante apparaît. Ses yeux brillent d'une lueur malsaine, et des lambeaux d'ombre tourbillonnent autour de lui de manière menaçante. Le crâne ornant le pommeau de l'épée est le reflet de son ancienne forme physique.\nL’entité se présente sous le nom de Vérisgorn et  vous propose un pacte. En échange de services spécifiques, il vous octroie un pouvoir considérable.\nNécrorubis est une Claymore, le manche est satiné et sculpté avec un rubis de sang, un crâne orne le pommeau et la lame dentelée et irrégulière est forgée dans un métal froid. Lorsqu’elle est dégainée, une aura ténébreuse vous entoure, évoquant la présence malfaisante de Vérisgorn. Les attaques de l'épée laissent des traînées d'ombre, et chaque coup réussi résonne des murmures de ses victimes.\nL’arme n'a pas de prérequis.\nVous pouvez utiliser 1d6 PS pour utiliser votre MAG au lieu de votre FOR pour les ATC avec cette arme.\nPacte\nLes services demandés par Vérisgorn peuvent varier, mais ils impliquent généralement des actes liés à la mort ou à la propagation de la terreur.\nAccomplir sa demande octroie des PS, mais échouer ou refuser en fait perdre.",
+      "kind": "specialization",
+      "profile": "DISCIPLE",
+      "parentName": "Occultiste",
+      "parentUuid": "Compendium.etername.professions.Item.897e44d3f4e85595",
+      "specializations": [],
+      "components": [
+        {
+          "uuid": "Compendium.etername.passives.Item.c31ab52cff5e6f9b",
+          "type": "passive",
+          "name": "Cristal de sang",
+          "description": "Quand vous achevez une créature avec cette arme, le rubis de sang se remplit d’une énergie écarlate. Vous obtenez une charge de mort. Vous pouvez stocker jusqu'à 1 charges maximum.\nPour une action de réaction, vous pouvez consommer une charge et soignez 1 PV.\nAmélioration :\n4 XP : augmentez de 1 le maximum de charge disponible.\n3 XP : Soignez 1 PV supplémentaire",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.passives.Item.7443795a032af7f6",
+          "type": "passive",
+          "name": "Cœur d’abîme",
+          "description": "Tant que vous portez Nécrorubis, vous êtes immunisé aux états mentaux (peur, folie, charmer).",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.conditions.Item.8f142ed362825b26",
+          "type": "condition",
+          "name": "Affliction",
+          "description": "La technique obtient un emplacement de statistique multiplié par le nombre d’état sur la créature affectée.",
+          "xpCost": 7,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.76ab6f9ff5d19eaa",
+          "type": "mechanic",
+          "name": "Fléau",
+          "description": "Les tests de résistance infligés par cette technique, se font avec un désavantage.",
+          "xpCost": 2,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.9843443cef083efb",
+          "type": "mechanic",
+          "name": "Lien spectral",
+          "description": "Vous pouvez créer des techniques autour des charges de mort et/ou modifier leurs mécaniques.",
+          "xpCost": 3,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.537657b8e60bc57b",
+          "type": "state",
+          "name": "Peur",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.0434eb605f0d675e",
+          "type": "state",
+          "name": "Fuite de mana",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.227c1eb385b22f1f",
+          "type": "state",
+          "name": "Nécrose",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.905e4021a8756285",
+          "type": "state",
+          "name": "Immobilisé",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        }
+      ],
+      "sourceText": "Lorsque vous prenez l’épée dans vos mains, une silhouette spectrale aux contours indistincts, émettant une lueur rougeoyante apparaît. Ses yeux brillent d'une lueur malsaine, et des lambeaux d'ombre tourbillonnent autour de lui de manière menaçante. Le crâne ornant le pommeau de l'épée est le reflet de son ancienne forme physique.\nL’entité se présente sous le nom de Vérisgorn et  vous propose un pacte. En échange de services spécifiques, il vous octroie un pouvoir considérable.\nNécrorubis est une Claymore, le manche est satiné et sculpté avec un rubis de sang, un crâne orne le pommeau et la lame dentelée et irrégulière est forgée dans un métal froid. Lorsqu’elle est dégainée, une aura ténébreuse vous entoure, évoquant la présence malfaisante de Vérisgorn. Les attaques de l'épée laissent des traînées d'ombre, et chaque coup réussi résonne des murmures de ses victimes.\nL’arme n'a pas de prérequis.\nVous pouvez utiliser 1d6 PS pour utiliser votre MAG au lieu de votre FOR pour les ATC avec cette arme.\nPacte\nLes services demandés par Vérisgorn peuvent varier, mais ils impliquent généralement des actes liés à la mort ou à la propagation de la terreur.\nAccomplir sa demande octroie des PS, mais échouer ou refuser en fait perdre.\nPassif\nCristal de sang\nQuand vous achevez une créature avec cette arme, le rubis de sang se remplit d’une énergie écarlate. Vous obtenez une charge de mort. Vous pouvez stocker jusqu'à 1 charges maximum.\nPour une action de réaction, vous pouvez consommer une charge et soignez 1 PV.\nAmélioration : \n4 XP : augmentez de 1 le maximum de charge disponible. \n3 XP : Soignez 1 PV supplémentaire\nCœur d’abîme\nTant que vous portez Nécrorubis, vous êtes immunisé aux états mentaux (peur, folie, charmer).\nCondition\nAffliction (7 XP)\nLa technique obtient un emplacement de statistique multiplié par le nombre d’état sur la créature affectée.\nMécanique\nFléau (2 XP)\nLes tests de résistance infligés par cette technique, se font avec un désavantage.\nLien spectral (3 XP)\nVous pouvez créer des techniques autour des charges de mort et/ou modifier leurs mécaniques.\nÉtat \nPeur\nFuite de mana \nNécrose\nImmobilisé",
+      "sourceReference": "disciple:necrorubis-lame-de-l-abime",
+      "passives": [
+        {
+          "id": "Compendium.etername.passives.Item.c31ab52cff5e6f9b",
+          "name": "Cristal de sang",
+          "description": "Quand vous achevez une créature avec cette arme, le rubis de sang se remplit d’une énergie écarlate. Vous obtenez une charge de mort. Vous pouvez stocker jusqu'à 1 charges maximum.\nPour une action de réaction, vous pouvez consommer une charge et soignez 1 PV.\nAmélioration :\n4 XP : augmentez de 1 le maximum de charge disponible.\n3 XP : Soignez 1 PV supplémentaire",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.passives.Item.c31ab52cff5e6f9b",
+          "isActive": true
+        },
+        {
+          "id": "Compendium.etername.passives.Item.7443795a032af7f6",
+          "name": "Cœur d’abîme",
+          "description": "Tant que vous portez Nécrorubis, vous êtes immunisé aux états mentaux (peur, folie, charmer).",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.passives.Item.7443795a032af7f6",
+          "isActive": true
+        }
+      ],
+      "keys": [],
+      "conditions": [
+        {
+          "id": "Compendium.etername.conditions.Item.8f142ed362825b26",
+          "name": "Affliction",
+          "description": "La technique obtient un emplacement de statistique multiplié par le nombre d’état sur la créature affectée.",
+          "xpCost": 7,
+          "referenceKey": "Compendium.etername.conditions.Item.8f142ed362825b26",
+          "isActive": false
+        }
+      ],
+      "mechanics": [
+        {
+          "id": "Compendium.etername.mechanics.Item.76ab6f9ff5d19eaa",
+          "name": "Fléau",
+          "description": "Les tests de résistance infligés par cette technique, se font avec un désavantage.",
+          "xpCost": 2,
+          "referenceKey": "Compendium.etername.mechanics.Item.76ab6f9ff5d19eaa",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.9843443cef083efb",
+          "name": "Lien spectral",
+          "description": "Vous pouvez créer des techniques autour des charges de mort et/ou modifier leurs mécaniques.",
+          "xpCost": 3,
+          "referenceKey": "Compendium.etername.mechanics.Item.9843443cef083efb",
+          "isActive": false
+        }
+      ],
+      "states": [
+        {
+          "id": "Compendium.etername.states.Item.537657b8e60bc57b",
+          "name": "Peur",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.537657b8e60bc57b",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.0434eb605f0d675e",
+          "name": "Fuite de mana",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.0434eb605f0d675e",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.227c1eb385b22f1f",
+          "name": "Nécrose",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.227c1eb385b22f1f",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.905e4021a8756285",
+          "name": "Immobilisé",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.905e4021a8756285",
+          "isActive": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:profession:disciple:necrorubis-lame-de-l-abime",
+        "origin": "guide-professions-v1",
+        "nameEn": "Necro-Ruby, Blade of the Abyss"
+      }
+    }
+  },
+  {
+    "_id": "ebb06c9cd74a4761",
+    "name": "Zhalis, titan des profondeurs",
+    "type": "profession",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Zhalis se manifeste comme une silhouette massive, constituée d'eau profonde et d'ombres marines. Des motifs bioluminescents d'un bleu éclatant dansent à travers son corps fluide. Ses yeux, pareils à des abysses insondables, reflètent la sagesse et la puissance des océans. Des tentacules aquatiques s'étendent de sa forme, évoquant la diversité des créatures marines.\nPassé un pacte avec Zhalis fait de vous le protecteur des océans et des créatures marines. Vous êtes son messager terrestre et en échange de ces pouvoirs, vous devez protéger les créatures aquatiques et les espaces maritimes.\nPacte\nTuer délibérément une créature aquatique ou contribuer à la pollution des eaux entraîne une perte progressive de PS pour vous. La dégradation de l'écosystème marin nuit à la connexion avec Zhalis.\nL'aide active à la vie marine, la purification des eaux souillées et la punition des créatures hostiles aux océans vous permettent de regagner des PS. Les actions bienveillantes envers les océans renforcent le lien avec Zhalis.",
+      "kind": "specialization",
+      "profile": "DISCIPLE",
+      "parentName": "Occultiste",
+      "parentUuid": "Compendium.etername.professions.Item.897e44d3f4e85595",
+      "specializations": [],
+      "components": [
+        {
+          "uuid": "Compendium.etername.passives.Item.6d9f078ebc2a9774",
+          "type": "passive",
+          "name": "Modification corporelle",
+          "description": "Vous pouvez choisir une modification corporelle et obtenir ses bonus.\nTentacule : un tentacule pousse sur votre dos, il possède son action à part entière.\nBranchies : vous pouvez respirer sous l’eau.\nMembres palmés : vous obtenez une vitesse de nage de 18m.\nMutation génétique : vous soignez 2 PV au début de votre tour et l’état saignement s'arrête après une itération.\nSerres perforantes : vous obtenez des serres, la cible coche la case supérieure si elle utilise une sauvegarde lorsque vous attaquez avec.\nPince broyeuse : une de vos mains est remplacée par une pince colossale qui inflige le double des DM au structure et qui réduit de 1 la DEF octroyé par les armures, cumulable.\nPeau écailleuse : vous obtenez une armure naturelle d’écaille.\nAmélioration :\n6 XP : vous pouvez choisir une nouvelle modification corporelle.",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.conditions.Item.d7559a8da574edf5",
+          "type": "condition",
+          "name": "Immergé",
+          "description": "Si vous êtes au moins à moitié immergé dans l’eau, votre technique obtient un emplacement de statistique.",
+          "xpCost": -1,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.ebb24f708a07b236",
+          "type": "mechanic",
+          "name": "Tentaculaire",
+          "description": "Vous pouvez créer des techniques qui font apparaître sur votre corps des appendices monstrueux temporairement.",
+          "xpCost": 2,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.d26d4452e12360c2",
+          "type": "mechanic",
+          "name": "Cryomancien",
+          "description": "Vous pouvez créer des techniques autour du thème de la glace qui peuvent infliger des DM de glace.",
+          "xpCost": 2,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.fcdd3564fefbd33e",
+          "type": "mechanic",
+          "name": "Régénération",
+          "description": "Vous pouvez créer des techniques qui affectent votre régénération de PV.",
+          "xpCost": 3,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.1e4f8773cf23b6d3",
+          "type": "state",
+          "name": "Gelée",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.ce3397b3bc598835",
+          "type": "state",
+          "name": "Renversé",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.537657b8e60bc57b",
+          "type": "state",
+          "name": "Peur",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        }
+      ],
+      "sourceText": "Zhalis se manifeste comme une silhouette massive, constituée d'eau profonde et d'ombres marines. Des motifs bioluminescents d'un bleu éclatant dansent à travers son corps fluide. Ses yeux, pareils à des abysses insondables, reflètent la sagesse et la puissance des océans. Des tentacules aquatiques s'étendent de sa forme, évoquant la diversité des créatures marines.\nPassé un pacte avec Zhalis fait de vous le protecteur des océans et des créatures marines. Vous êtes son messager terrestre et en échange de ces pouvoirs, vous devez protéger les créatures aquatiques et les espaces maritimes.\nPacte\nTuer délibérément une créature aquatique ou contribuer à la pollution des eaux entraîne une perte progressive de PS pour vous. La dégradation de l'écosystème marin nuit à la connexion avec Zhalis.\nL'aide active à la vie marine, la purification des eaux souillées et la punition des créatures hostiles aux océans vous permettent de regagner des PS. Les actions bienveillantes envers les océans renforcent le lien avec Zhalis.\nPassif\nModification corporelle \nVous pouvez choisir une modification corporelle et obtenir ses bonus.\nTentacule : un tentacule pousse sur votre dos, il possède son action à part entière. \nBranchies : vous pouvez respirer sous l’eau.\nMembres palmés : vous obtenez une vitesse de nage de 18m.\nMutation génétique : vous soignez 2 PV au début de votre tour et l’état saignement s'arrête après une itération.\nSerres perforantes : vous obtenez des serres, la cible coche la case supérieure si elle utilise une sauvegarde lorsque vous attaquez avec.\nPince broyeuse : une de vos mains est remplacée par une pince colossale qui inflige le double des DM au structure et qui réduit de 1 la DEF octroyé par les armures, cumulable.\nPeau écailleuse : vous obtenez une armure naturelle d’écaille. \nAmélioration : \n6 XP : vous pouvez choisir une nouvelle modification corporelle.\nCondition\nImmergé (-1 XP)\nSi vous êtes au moins à moitié immergé dans l’eau, votre technique obtient un emplacement de statistique.\nMécanique\nTentaculaire (2 XP)\nVous pouvez créer des techniques qui font apparaître sur votre corps des appendices monstrueux temporairement.\nCryomancien (2 XP)\nVous pouvez créer des techniques autour du thème de la glace qui peuvent infliger des DM de glace.\nRégénération (3 XP)\nVous pouvez créer des techniques qui affectent votre régénération de PV.\nÉtat\nGelée\nRenversé\nPeur",
+      "sourceReference": "disciple:zhalis-titan-des-profondeurs",
+      "passives": [
+        {
+          "id": "Compendium.etername.passives.Item.6d9f078ebc2a9774",
+          "name": "Modification corporelle",
+          "description": "Vous pouvez choisir une modification corporelle et obtenir ses bonus.\nTentacule : un tentacule pousse sur votre dos, il possède son action à part entière.\nBranchies : vous pouvez respirer sous l’eau.\nMembres palmés : vous obtenez une vitesse de nage de 18m.\nMutation génétique : vous soignez 2 PV au début de votre tour et l’état saignement s'arrête après une itération.\nSerres perforantes : vous obtenez des serres, la cible coche la case supérieure si elle utilise une sauvegarde lorsque vous attaquez avec.\nPince broyeuse : une de vos mains est remplacée par une pince colossale qui inflige le double des DM au structure et qui réduit de 1 la DEF octroyé par les armures, cumulable.\nPeau écailleuse : vous obtenez une armure naturelle d’écaille.\nAmélioration :\n6 XP : vous pouvez choisir une nouvelle modification corporelle.",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.passives.Item.6d9f078ebc2a9774",
+          "isActive": true
+        }
+      ],
+      "keys": [],
+      "conditions": [
+        {
+          "id": "Compendium.etername.conditions.Item.d7559a8da574edf5",
+          "name": "Immergé",
+          "description": "Si vous êtes au moins à moitié immergé dans l’eau, votre technique obtient un emplacement de statistique.",
+          "xpCost": -1,
+          "referenceKey": "Compendium.etername.conditions.Item.d7559a8da574edf5",
+          "isActive": false
+        }
+      ],
+      "mechanics": [
+        {
+          "id": "Compendium.etername.mechanics.Item.ebb24f708a07b236",
+          "name": "Tentaculaire",
+          "description": "Vous pouvez créer des techniques qui font apparaître sur votre corps des appendices monstrueux temporairement.",
+          "xpCost": 2,
+          "referenceKey": "Compendium.etername.mechanics.Item.ebb24f708a07b236",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.d26d4452e12360c2",
+          "name": "Cryomancien",
+          "description": "Vous pouvez créer des techniques autour du thème de la glace qui peuvent infliger des DM de glace.",
+          "xpCost": 2,
+          "referenceKey": "Compendium.etername.mechanics.Item.d26d4452e12360c2",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.fcdd3564fefbd33e",
+          "name": "Régénération",
+          "description": "Vous pouvez créer des techniques qui affectent votre régénération de PV.",
+          "xpCost": 3,
+          "referenceKey": "Compendium.etername.mechanics.Item.fcdd3564fefbd33e",
+          "isActive": false
+        }
+      ],
+      "states": [
+        {
+          "id": "Compendium.etername.states.Item.1e4f8773cf23b6d3",
+          "name": "Gelée",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.1e4f8773cf23b6d3",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.ce3397b3bc598835",
+          "name": "Renversé",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.ce3397b3bc598835",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.537657b8e60bc57b",
+          "name": "Peur",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.537657b8e60bc57b",
+          "isActive": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:profession:disciple:zhalis-titan-des-profondeurs",
+        "origin": "guide-professions-v1",
+        "nameEn": "Zhalis, Titan of the Depths"
+      }
+    }
+  },
+  {
+    "_id": "ae3a7107b5436b62",
+    "name": "Vrarrag",
+    "type": "profession",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vrarrag est un collectionneur, reclus dans son immense antre où il expose des connaissances, objets et créatures. Il cherche à compléter sa collection.\nUne fois le pacte passé avec lui, vous devrez partir à la recherche de connaissances, objet de valeur et créature singulière. Vous obtenez la compétence sort “Sceau de Vrarrag”.\nPacte\nUtiliser le sceau de Vrarrag octroie 1 PS pour un livre ou connaissance, pour un objet magique autant de PS que le poids magique de l’objet. Et pour une créature 6 PS et 3 PS supplémentaire pour chaque taille au-dessus de moyenne de la créature.\nTuer ou détruire quelque chose que veut Vrarrag fait perdre des PS.",
+      "kind": "specialization",
+      "profile": "DISCIPLE",
+      "parentName": "Occultiste",
+      "parentUuid": "Compendium.etername.professions.Item.897e44d3f4e85595",
+      "specializations": [],
+      "components": [
+        {
+          "uuid": "Compendium.etername.passives.Item.eaa11802d9b48c5c",
+          "type": "passive",
+          "name": "Sceau de Vrarrag",
+          "description": "Vous effectuez un test de caractéristique MAG difficulté 1 sur un objet magique, un livre de connaissance ou une créature que Vrarrag trouve intéressante. L’objet ou la créature se retrouve envoyé dans l’antre de Vrarrag pour être ajouté à son immense collection. Dans le cas d’une créature, elle doit être vaincue et vivante.",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.passives.Item.41d43f04fe203f68",
+          "type": "passive",
+          "name": "Regard du Collectionneur",
+          "description": "Lorsque vous observez une créature durant un tour complet, vous apprenez automatiquement l'une des informations suivantes :\n•\tUn point faible\n•\tUn point fort\n•\tUn pouvoir particulier\n•\tSa valeur aux yeux de Vrarrag\nLe MJ choisit l'information révélée.",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.conditions.Item.2e1e91abc94ce1e3",
+          "type": "condition",
+          "name": "Collectionneur",
+          "description": "Si la créature/objet/connaissance intéresse Vrarrag alors vous obtenez un emplacement de statistiques.",
+          "xpCost": -2,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.conditions.Item.f38e60afc40c22b5",
+          "type": "condition",
+          "name": "Curiosité insatiable",
+          "description": "La première fois que vous rencontrez une créature inconnue, vous obtenez un emplacement de statistique jusqu'à la fin de la scène.",
+          "xpCost": -3,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.bb44f913c5d100cc",
+          "type": "mechanic",
+          "name": "Télékinésie",
+          "description": "Vous pouvez créer des techniques liées au déplacement d'objet ou de créature à distance.",
+          "xpCost": 3,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.6e9e72b1140dbeb6",
+          "type": "mechanic",
+          "name": "Collection",
+          "description": "Vous pouvez créer des techniques utilisant les objets, créatures ou connaissances déjà offerts à Vrarrag.\nCes techniques peuvent notamment :\n•\tInvoquer temporairement une créature de votre collection ;\n•\tReproduire un effet magique contenu dans un objet conservé par Vrarrag ;\n•\tMatérialiser une copie éphémère d'un objet entreposé ;\n•\tConsulter une connaissance enfermée dans sa bibliothèque.\nL'effet exact dépend toujours des éléments réellement offerts à Vrarrag.",
+          "xpCost": 8,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.537657b8e60bc57b",
+          "type": "state",
+          "name": "Peur",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.84d1ced674ec45f8",
+          "type": "state",
+          "name": "Silence",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.905e4021a8756285",
+          "type": "state",
+          "name": "Immobilisé",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.4e7f6f6f8bcfd6a6",
+          "type": "state",
+          "name": "Folie",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        }
+      ],
+      "sourceText": "Vrarrag est un collectionneur, reclus dans son immense antre où il expose des connaissances, objets et créatures. Il cherche à compléter sa collection. \nUne fois le pacte passé avec lui, vous devrez partir à la recherche de connaissances, objet de valeur et créature singulière. Vous obtenez la compétence sort “Sceau de Vrarrag”.\nPacte\nUtiliser le sceau de Vrarrag octroie 1 PS pour un livre ou connaissance, pour un objet magique autant de PS que le poids magique de l’objet. Et pour une créature 6 PS et 3 PS supplémentaire pour chaque taille au-dessus de moyenne de la créature.\nTuer ou détruire quelque chose que veut Vrarrag fait perdre des PS.\nPassif\nSceau de Vrarrag\nVous effectuez un test de caractéristique MAG difficulté 1 sur un objet magique, un livre de connaissance ou une créature que Vrarrag trouve intéressante. L’objet ou la créature se retrouve envoyé dans l’antre de Vrarrag pour être ajouté à son immense collection. Dans le cas d’une créature, elle doit être vaincue et vivante.\nRegard du Collectionneur\nLorsque vous observez une créature durant un tour complet, vous apprenez automatiquement l'une des informations suivantes :\n•\tUn point faible\n•\tUn point fort\n•\tUn pouvoir particulier \n•\tSa valeur aux yeux de Vrarrag \nLe MJ choisit l'information révélée.\nCondition\nCollectionneur (-2 XP) \nSi la créature/objet/connaissance intéresse Vrarrag alors vous obtenez un emplacement de statistiques.\nCuriosité insatiable (-3 XP)\nLa première fois que vous rencontrez une créature inconnue, vous obtenez un emplacement de statistique jusqu'à la fin de la scène.\n\n\nMécanique \nTélékinésie (3 XP)\nVous pouvez créer des techniques liées au déplacement d'objet ou de créature à distance.  \nCollection (8 XP)\nVous pouvez créer des techniques utilisant les objets, créatures ou connaissances déjà offerts à Vrarrag.\nCes techniques peuvent notamment :\n•\tInvoquer temporairement une créature de votre collection ; \n•\tReproduire un effet magique contenu dans un objet conservé par Vrarrag ; \n•\tMatérialiser une copie éphémère d'un objet entreposé ; \n•\tConsulter une connaissance enfermée dans sa bibliothèque. \nL'effet exact dépend toujours des éléments réellement offerts à Vrarrag.\nÉtat\nPeur\nSilence\nImmobilisé \nFolie",
+      "sourceReference": "disciple:vrarrag",
+      "passives": [
+        {
+          "id": "Compendium.etername.passives.Item.eaa11802d9b48c5c",
+          "name": "Sceau de Vrarrag",
+          "description": "Vous effectuez un test de caractéristique MAG difficulté 1 sur un objet magique, un livre de connaissance ou une créature que Vrarrag trouve intéressante. L’objet ou la créature se retrouve envoyé dans l’antre de Vrarrag pour être ajouté à son immense collection. Dans le cas d’une créature, elle doit être vaincue et vivante.",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.passives.Item.eaa11802d9b48c5c",
+          "isActive": true
+        },
+        {
+          "id": "Compendium.etername.passives.Item.41d43f04fe203f68",
+          "name": "Regard du Collectionneur",
+          "description": "Lorsque vous observez une créature durant un tour complet, vous apprenez automatiquement l'une des informations suivantes :\n•\tUn point faible\n•\tUn point fort\n•\tUn pouvoir particulier\n•\tSa valeur aux yeux de Vrarrag\nLe MJ choisit l'information révélée.",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.passives.Item.41d43f04fe203f68",
+          "isActive": true
+        }
+      ],
+      "keys": [],
+      "conditions": [
+        {
+          "id": "Compendium.etername.conditions.Item.2e1e91abc94ce1e3",
+          "name": "Collectionneur",
+          "description": "Si la créature/objet/connaissance intéresse Vrarrag alors vous obtenez un emplacement de statistiques.",
+          "xpCost": -2,
+          "referenceKey": "Compendium.etername.conditions.Item.2e1e91abc94ce1e3",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.conditions.Item.f38e60afc40c22b5",
+          "name": "Curiosité insatiable",
+          "description": "La première fois que vous rencontrez une créature inconnue, vous obtenez un emplacement de statistique jusqu'à la fin de la scène.",
+          "xpCost": -3,
+          "referenceKey": "Compendium.etername.conditions.Item.f38e60afc40c22b5",
+          "isActive": false
+        }
+      ],
+      "mechanics": [
+        {
+          "id": "Compendium.etername.mechanics.Item.bb44f913c5d100cc",
+          "name": "Télékinésie",
+          "description": "Vous pouvez créer des techniques liées au déplacement d'objet ou de créature à distance.",
+          "xpCost": 3,
+          "referenceKey": "Compendium.etername.mechanics.Item.bb44f913c5d100cc",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.6e9e72b1140dbeb6",
+          "name": "Collection",
+          "description": "Vous pouvez créer des techniques utilisant les objets, créatures ou connaissances déjà offerts à Vrarrag.\nCes techniques peuvent notamment :\n•\tInvoquer temporairement une créature de votre collection ;\n•\tReproduire un effet magique contenu dans un objet conservé par Vrarrag ;\n•\tMatérialiser une copie éphémère d'un objet entreposé ;\n•\tConsulter une connaissance enfermée dans sa bibliothèque.\nL'effet exact dépend toujours des éléments réellement offerts à Vrarrag.",
+          "xpCost": 8,
+          "referenceKey": "Compendium.etername.mechanics.Item.6e9e72b1140dbeb6",
+          "isActive": false
+        }
+      ],
+      "states": [
+        {
+          "id": "Compendium.etername.states.Item.537657b8e60bc57b",
+          "name": "Peur",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.537657b8e60bc57b",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.84d1ced674ec45f8",
+          "name": "Silence",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.84d1ced674ec45f8",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.905e4021a8756285",
+          "name": "Immobilisé",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.905e4021a8756285",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.4e7f6f6f8bcfd6a6",
+          "name": "Folie",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.4e7f6f6f8bcfd6a6",
+          "isActive": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:profession:disciple:vrarrag",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "0aada268189952d4",
+    "name": "Raakareldej",
+    "type": "profession",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Raakareldej, apparaît comme une entité démoniaque embrasée, évoquant un mix entre une silhouette humanoïde et une silhouette déformée de crânes enflammés. Ses yeux, d'un rouge intense, révèlent une lueur maléfique. Les flammes bleues qui l'entourent dégagent une chaleur intense, laissant derrière elles une traînée de cendres. Son apparence s'accorde avec les feux qu'il manipule, et son pouvoir est clairement lié à la destruction et à la souffrance infligée aux autres.\nPacte\nRaakareldej exige que seuls les plus forts survivent.\nArracher le crâne d’une créature octroie 1d6 PS.\nÉpargner ou laisser fuir une créature après un combat fait perdre 1d6 PS.",
+      "kind": "specialization",
+      "profile": "DISCIPLE",
+      "parentName": "Occultiste",
+      "parentUuid": "Compendium.etername.professions.Item.897e44d3f4e85595",
+      "specializations": [],
+      "components": [
+        {
+          "uuid": "Compendium.etername.passives.Item.9d1e7d054850d7da",
+          "type": "passive",
+          "name": "Chasseur de tête",
+          "description": "Lorsque vous tuez une créature possédant au moins une technique ou un passif remarquable, vous pouvez lui arracher le crâne et l'accrocher à votre ceinture.\nChaque crâne conserve le souvenir d'un unique pouvoir.\nÀ tout moment, vous pouvez briser un crâne pour utiliser immédiatement cette technique ou ce passif.\nLes techniques utilisent votre MAG à la place de leur caractéristique habituelle.\nLes passifs nécessitent une action ainsi qu'un test de MAG pour être éveillés et restent actifs pendant 3 tours.\nAprès utilisation, le crâne se réduit en cendres.\nVous pouvez conserver 1 crâne.\nAmélioration :\n6 XP : augmentez de 1 le nombre maximum de crânes conservés.",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.conditions.Item.4c20e780e03fce3c",
+          "type": "condition",
+          "name": "Brûler",
+          "description": "Si la créature est dans l'état brûlure alors vous obtenez un emplacement de statistique.",
+          "xpCost": -1,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.conditions.Item.4eaa20f86b3cb988",
+          "type": "condition",
+          "name": "Hémorragie",
+          "description": "Si la créature est dans l'état saignement, vous obtenez un emplacement de statistique.",
+          "xpCost": -1,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.a0d2f4a545fb6877",
+          "type": "mechanic",
+          "name": "Récolte",
+          "description": "Vous pouvez créer des techniques qui consiste à arracher le crâne d'une créature pour appliquer un effet.",
+          "xpCost": 3,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.3a8178bc41e19839",
+          "type": "mechanic",
+          "name": "Pyromancien",
+          "description": "Vous pouvez créer des techniques autour du thème du feu et qui peuvent infliger des DM de feu.",
+          "xpCost": 2,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.fefa745d9c878b4f",
+          "type": "mechanic",
+          "name": "Bain de sang",
+          "description": "Vous pouvez créer des techniques autour de l’état saignement est changer son fonctionnement.",
+          "xpCost": 4,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.076329246e51e7d3",
+          "type": "state",
+          "name": "Saignement",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.442f837510e76f37",
+          "type": "state",
+          "name": "Brûlure",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        }
+      ],
+      "sourceText": "Raakareldej, apparaît comme une entité démoniaque embrasée, évoquant un mix entre une silhouette humanoïde et une silhouette déformée de crânes enflammés. Ses yeux, d'un rouge intense, révèlent une lueur maléfique. Les flammes bleues qui l'entourent dégagent une chaleur intense, laissant derrière elles une traînée de cendres. Son apparence s'accorde avec les feux qu'il manipule, et son pouvoir est clairement lié à la destruction et à la souffrance infligée aux autres.\nPacte\nRaakareldej exige que seuls les plus forts survivent.\nArracher le crâne d’une créature octroie 1d6 PS.\nÉpargner ou laisser fuir une créature après un combat fait perdre 1d6 PS.\nPassif\nChasseur de tête \nLorsque vous tuez une créature possédant au moins une technique ou un passif remarquable, vous pouvez lui arracher le crâne et l'accrocher à votre ceinture.\nChaque crâne conserve le souvenir d'un unique pouvoir.\nÀ tout moment, vous pouvez briser un crâne pour utiliser immédiatement cette technique ou ce passif.\nLes techniques utilisent votre MAG à la place de leur caractéristique habituelle.\nLes passifs nécessitent une action ainsi qu'un test de MAG pour être éveillés et restent actifs pendant 3 tours.\nAprès utilisation, le crâne se réduit en cendres.\nVous pouvez conserver 1 crâne.\nAmélioration :\n6 XP : augmentez de 1 le nombre maximum de crânes conservés.\nCondition \nBrûler (-1 XP)\nSi la créature est dans l'état brûlure alors vous obtenez un emplacement de statistique. \nHémorragie (-1 XP)\nSi la créature est dans l'état saignement, vous obtenez un emplacement de statistique.\n\n\nMécanique\nRécolte (3 XP) \nVous pouvez créer des techniques qui consiste à arracher le crâne d'une créature pour appliquer un effet.\nPyromancien (2 XP)\nVous pouvez créer des techniques autour du thème du feu et qui peuvent infliger des DM de feu. \n\nBain de sang (4 XP)\nVous pouvez créer des techniques autour de l’état saignement est changer son fonctionnement. \nÉtat\nSaignement\nBrûlure",
+      "sourceReference": "disciple:raakareldej",
+      "passives": [
+        {
+          "id": "Compendium.etername.passives.Item.9d1e7d054850d7da",
+          "name": "Chasseur de tête",
+          "description": "Lorsque vous tuez une créature possédant au moins une technique ou un passif remarquable, vous pouvez lui arracher le crâne et l'accrocher à votre ceinture.\nChaque crâne conserve le souvenir d'un unique pouvoir.\nÀ tout moment, vous pouvez briser un crâne pour utiliser immédiatement cette technique ou ce passif.\nLes techniques utilisent votre MAG à la place de leur caractéristique habituelle.\nLes passifs nécessitent une action ainsi qu'un test de MAG pour être éveillés et restent actifs pendant 3 tours.\nAprès utilisation, le crâne se réduit en cendres.\nVous pouvez conserver 1 crâne.\nAmélioration :\n6 XP : augmentez de 1 le nombre maximum de crânes conservés.",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.passives.Item.9d1e7d054850d7da",
+          "isActive": true
+        }
+      ],
+      "keys": [],
+      "conditions": [
+        {
+          "id": "Compendium.etername.conditions.Item.4c20e780e03fce3c",
+          "name": "Brûler",
+          "description": "Si la créature est dans l'état brûlure alors vous obtenez un emplacement de statistique.",
+          "xpCost": -1,
+          "referenceKey": "Compendium.etername.conditions.Item.4c20e780e03fce3c",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.conditions.Item.4eaa20f86b3cb988",
+          "name": "Hémorragie",
+          "description": "Si la créature est dans l'état saignement, vous obtenez un emplacement de statistique.",
+          "xpCost": -1,
+          "referenceKey": "Compendium.etername.conditions.Item.4eaa20f86b3cb988",
+          "isActive": false
+        }
+      ],
+      "mechanics": [
+        {
+          "id": "Compendium.etername.mechanics.Item.a0d2f4a545fb6877",
+          "name": "Récolte",
+          "description": "Vous pouvez créer des techniques qui consiste à arracher le crâne d'une créature pour appliquer un effet.",
+          "xpCost": 3,
+          "referenceKey": "Compendium.etername.mechanics.Item.a0d2f4a545fb6877",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.3a8178bc41e19839",
+          "name": "Pyromancien",
+          "description": "Vous pouvez créer des techniques autour du thème du feu et qui peuvent infliger des DM de feu.",
+          "xpCost": 2,
+          "referenceKey": "Compendium.etername.mechanics.Item.3a8178bc41e19839",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.fefa745d9c878b4f",
+          "name": "Bain de sang",
+          "description": "Vous pouvez créer des techniques autour de l’état saignement est changer son fonctionnement.",
+          "xpCost": 4,
+          "referenceKey": "Compendium.etername.mechanics.Item.fefa745d9c878b4f",
+          "isActive": false
+        }
+      ],
+      "states": [
+        {
+          "id": "Compendium.etername.states.Item.076329246e51e7d3",
+          "name": "Saignement",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.076329246e51e7d3",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.442f837510e76f37",
+          "name": "Brûlure",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.442f837510e76f37",
+          "isActive": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:profession:disciple:raakareldej",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "97286aef74f89356",
+    "name": "Meleora",
+    "type": "profession",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Méléora, la Déesse des Soins et de la Compassion, est vénérée pour sa bienveillance envers les êtres vivants et sa volonté de guérir les maux du monde. Elle incarne la douceur, la miséricorde et le sacrifice désintéressé. Les adeptes de Méléora suivent les principes de l'aide aux autres, du soulagement de la souffrance et de l'encouragement à la vie.\nThèmes : Soins, Compassion et Sacrifice\nPrincipe : aider son prochain, soigner qui en a besoin, encourager la vie et sacrifier son bien être pour celui des autres.\nInterdit : Tuer, torturer, encourager la violence.",
+      "kind": "specialization",
+      "profile": "DISCIPLE",
+      "parentName": "Prêtre",
+      "parentUuid": "Compendium.etername.professions.Item.cac386570c3819f4",
+      "specializations": [],
+      "components": [
+        {
+          "uuid": "Compendium.etername.passives.Item.644db6abd82c0b3d",
+          "type": "passive",
+          "name": "Bénédiction de Méléora",
+          "description": "Les soins que vous appliquez une bénédiction qui soigne 3 PV au début du tour de votre tour pendant 3 tours. De plus, les créatures sous bénédiction sont immunisées à l’état nécrose.",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.conditions.Item.06c5759657e4ef7c",
+          "type": "condition",
+          "name": "Touché de Méléora",
+          "description": "Si vous effectuez une technique qui soigne une créature au contact, vous doublé la valeur du soin.",
+          "xpCost": 2,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.conditions.Item.e79519cf75fbacd3",
+          "type": "condition",
+          "name": "Martyr",
+          "description": "Vous pouvez cocher une case de PV pour augmenter la puissance de la technique de la valeur de la case coché.",
+          "xpCost": 4,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.37696628a9ba2afd",
+          "type": "mechanic",
+          "name": "Purge",
+          "description": "Vous pouvez créer des techniques qui retirent tout type d'état.",
+          "xpCost": 1,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.fd2c466e212444f5",
+          "type": "mechanic",
+          "name": "Don de soi",
+          "description": "Vous pouvez créer des techniques qui transfèrent vos propres ressources (PV, Sauvegardes) ou de transférer un état (Blessures graves ou états).",
+          "xpCost": 2,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.1ec812bf62f2d277",
+          "type": "mechanic",
+          "name": "Soin des blessures graves",
+          "description": "Vous pouvez créer des techniques qui soignent les blessures graves.",
+          "xpCost": 5,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.41f91e7989b685d3",
+          "type": "mechanic",
+          "name": "Magie de guérison",
+          "description": "Vous pouvez créer des techniques de soin magique.",
+          "xpCost": 1,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.0fa9bfe2799d0ed9",
+          "type": "mechanic",
+          "name": "Bénédiction",
+          "description": "Vous pouvez créer des techniques autour de la bénédiction de Méléora et/ou modifier son fonctionnement.",
+          "xpCost": 4,
+          "bonusTarget": "",
+          "bonusValue": 0
+        }
+      ],
+      "sourceText": "Méléora, la Déesse des Soins et de la Compassion, est vénérée pour sa bienveillance envers les êtres vivants et sa volonté de guérir les maux du monde. Elle incarne la douceur, la miséricorde et le sacrifice désintéressé. Les adeptes de Méléora suivent les principes de l'aide aux autres, du soulagement de la souffrance et de l'encouragement à la vie.\nThèmes : Soins, Compassion et Sacrifice\nPrincipe : aider son prochain, soigner qui en a besoin, encourager la vie et sacrifier son bien être pour celui des autres.\nInterdit : Tuer, torturer, encourager la violence.\nPassif\nBénédiction de Méléora\nLes soins que vous appliquez une bénédiction qui soigne 3 PV au début du tour de votre tour pendant 3 tours. De plus, les créatures sous bénédiction sont immunisées à l’état nécrose.\nCondition\nTouché de Méléora (2 XP)\nSi vous effectuez une technique qui soigne une créature au contact, vous doublé la valeur du soin.\nMartyr (4 XP)\nVous pouvez cocher une case de PV pour augmenter la puissance de la technique de la valeur de la case coché.\nMécanique\nPurge (1 XP) \nVous pouvez créer des techniques qui retirent tout type d'état. \nDon de soi (2 XP)\nVous pouvez créer des techniques qui transfèrent vos propres ressources (PV, Sauvegardes) ou de transférer un état (Blessures graves ou états).\nSoin des blessures graves (5 XP)\nVous pouvez créer des techniques qui soignent les blessures graves.\nMagie de guérison (1 XP) \nVous pouvez créer des techniques de soin magique.\nBénédiction (4 XP)\nVous pouvez créer des techniques autour de la bénédiction de Méléora et/ou modifier son fonctionnement.",
+      "sourceReference": "disciple:meleora",
+      "passives": [
+        {
+          "id": "Compendium.etername.passives.Item.644db6abd82c0b3d",
+          "name": "Bénédiction de Méléora",
+          "description": "Les soins que vous appliquez une bénédiction qui soigne 3 PV au début du tour de votre tour pendant 3 tours. De plus, les créatures sous bénédiction sont immunisées à l’état nécrose.",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.passives.Item.644db6abd82c0b3d",
+          "isActive": true
+        }
+      ],
+      "keys": [],
+      "conditions": [
+        {
+          "id": "Compendium.etername.conditions.Item.06c5759657e4ef7c",
+          "name": "Touché de Méléora",
+          "description": "Si vous effectuez une technique qui soigne une créature au contact, vous doublé la valeur du soin.",
+          "xpCost": 2,
+          "referenceKey": "Compendium.etername.conditions.Item.06c5759657e4ef7c",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.conditions.Item.e79519cf75fbacd3",
+          "name": "Martyr",
+          "description": "Vous pouvez cocher une case de PV pour augmenter la puissance de la technique de la valeur de la case coché.",
+          "xpCost": 4,
+          "referenceKey": "Compendium.etername.conditions.Item.e79519cf75fbacd3",
+          "isActive": false
+        }
+      ],
+      "mechanics": [
+        {
+          "id": "Compendium.etername.mechanics.Item.37696628a9ba2afd",
+          "name": "Purge",
+          "description": "Vous pouvez créer des techniques qui retirent tout type d'état.",
+          "xpCost": 1,
+          "referenceKey": "Compendium.etername.mechanics.Item.37696628a9ba2afd",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.fd2c466e212444f5",
+          "name": "Don de soi",
+          "description": "Vous pouvez créer des techniques qui transfèrent vos propres ressources (PV, Sauvegardes) ou de transférer un état (Blessures graves ou états).",
+          "xpCost": 2,
+          "referenceKey": "Compendium.etername.mechanics.Item.fd2c466e212444f5",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.1ec812bf62f2d277",
+          "name": "Soin des blessures graves",
+          "description": "Vous pouvez créer des techniques qui soignent les blessures graves.",
+          "xpCost": 5,
+          "referenceKey": "Compendium.etername.mechanics.Item.1ec812bf62f2d277",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.41f91e7989b685d3",
+          "name": "Magie de guérison",
+          "description": "Vous pouvez créer des techniques de soin magique.",
+          "xpCost": 1,
+          "referenceKey": "Compendium.etername.mechanics.Item.41f91e7989b685d3",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.0fa9bfe2799d0ed9",
+          "name": "Bénédiction",
+          "description": "Vous pouvez créer des techniques autour de la bénédiction de Méléora et/ou modifier son fonctionnement.",
+          "xpCost": 4,
+          "referenceKey": "Compendium.etername.mechanics.Item.0fa9bfe2799d0ed9",
+          "isActive": false
+        }
+      ],
+      "states": []
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:profession:disciple:meleora",
+        "origin": "guide-professions-v1",
+        "nameEn": "Meleora"
+      }
+    }
+  },
+  {
+    "_id": "50ba4e96f1b73dd1",
+    "name": "Faestarn",
+    "type": "profession",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Faestarn, le dieu des Arts et du Vent, est vénéré pour son influence sur la créativité et l'expression artistique. Il encourage la diversité des formes d'art et inspire les âmes à créer des œuvres qui captivent et enchantent. Le principe fondamental de Faestarn est d'encourager la création et le respect de l'art sous toutes ses formes. En retour, il offre son souffle créatif et le pouvoir du vent à ceux qui le vénèrent.\nThèmes : Arts, Vent\nPrincipe : Encourager la création et le respect de l’art sous toutes ses formes.\nInterdit :  Vandaliser une œuvre d’art, dénigrer l’art d’un individu, s’installer définitivement à un endroit.",
+      "kind": "specialization",
+      "profile": "DISCIPLE",
+      "parentName": "Prêtre",
+      "parentUuid": "Compendium.etername.professions.Item.cac386570c3819f4",
+      "specializations": [],
+      "components": [
+        {
+          "uuid": "Compendium.etername.passives.Item.65ff113600f34261",
+          "type": "passive",
+          "name": "Nomade",
+          "description": "Vous obtenez un bonus de 1 m de vitesse de déplacement.\nAprès deux semaines passées au même endroit sans raison importante, vous cessez d'être considéré comme Nomade jusqu'à reprendre la route.\nAmélioration :\n6 XP : +1 m de vitesse de déplacement",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.passives.Item.613c24c942d3e209",
+          "type": "passive",
+          "name": "Artiste",
+          "description": "Vous obtenez un bonus de 1 dé supplémentaire pour tous les tests de caractéristique liée à l’art.\nChaque fois que vous créez une œuvre (chant, danse, dessin, sculpture, poème...), vous pouvez utiliser 1d6 PS pour lui infuser un effets mineur (Résiste au temps, flotte dans les aires, produit une faible lumière, attire naturellement l’attention etc.)",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.conditions.Item.7fa9c15582011111",
+          "type": "condition",
+          "name": "Pénétration",
+          "description": "Si la technique inflige des DM de Vent, alors la créature ne peut pas utiliser sa sauvegarde d'armure ou de parade.",
+          "xpCost": 4,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.6fae511d180530ca",
+          "type": "mechanic",
+          "name": "Aéromancien",
+          "description": "Vous pouvez créer des techniques autour du thème du vent et qui peuvent infliger des DM de Vent.",
+          "xpCost": 2,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.a0857ca9dd66adec",
+          "type": "mechanic",
+          "name": "Poussé",
+          "description": "Vous pouvez créer des techniques qui permettent de pousser une créature de 1 mètre.",
+          "xpCost": 1,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.56ff76180a8b10e4",
+          "type": "mechanic",
+          "name": "Art magique",
+          "description": "Vous pouvez créer des techniques qui utilisent une œuvre (dessin, musique, danse, sculpture, poésie...) afin de modifier temporairement la réalité.\nCes techniques peuvent notamment :\n•\tMasquer un objet ;\n•\tCréer une illusion ;\n•\tOuvrir un passage éphémère ;\n•\tFaire apparaître des éléments de décor ;\n•\tModifier l'ambiance d'un lieu.",
+          "xpCost": 2,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.98bf0a30ac0d3fcd",
+          "type": "mechanic",
+          "name": "Art vivant",
+          "description": "Vous pouvez créer des techniques qui anime votre art en une créature.\nLancer à nouveau cette technique fait disparaître la première créature pour une nouvelle.",
+          "xpCost": 8,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.ce3397b3bc598835",
+          "type": "state",
+          "name": "Renversé",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.967220bdfb7e0a2b",
+          "type": "state",
+          "name": "Déstabiliser",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.83a3ef5c35f533c9",
+          "type": "state",
+          "name": "Dans les aires",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        }
+      ],
+      "sourceText": "Faestarn, le dieu des Arts et du Vent, est vénéré pour son influence sur la créativité et l'expression artistique. Il encourage la diversité des formes d'art et inspire les âmes à créer des œuvres qui captivent et enchantent. Le principe fondamental de Faestarn est d'encourager la création et le respect de l'art sous toutes ses formes. En retour, il offre son souffle créatif et le pouvoir du vent à ceux qui le vénèrent.\nThèmes : Arts, Vent\nPrincipe : Encourager la création et le respect de l’art sous toutes ses formes. \nInterdit :  Vandaliser une œuvre d’art, dénigrer l’art d’un individu, s’installer définitivement à un endroit.\nPassif\nNomade\nVous obtenez un bonus de 1 m de vitesse de déplacement.\nAprès deux semaines passées au même endroit sans raison importante, vous cessez d'être considéré comme Nomade jusqu'à reprendre la route.\nAmélioration : \n6 XP : +1 m de vitesse de déplacement\nArtiste\nVous obtenez un bonus de 1 dé supplémentaire pour tous les tests de caractéristique liée à l’art.\nChaque fois que vous créez une œuvre (chant, danse, dessin, sculpture, poème...), vous pouvez utiliser 1d6 PS pour lui infuser un effets mineur (Résiste au temps, flotte dans les aires, produit une faible lumière, attire naturellement l’attention etc.)\nCondition\nPénétration (4 XP)\nSi la technique inflige des DM de Vent, alors la créature ne peut pas utiliser sa sauvegarde d'armure ou de parade. \nMécanique \nAéromancien (2 XP) \nVous pouvez créer des techniques autour du thème du vent et qui peuvent infliger des DM de Vent.\nPoussé (1 XP)\nVous pouvez créer des techniques qui permettent de pousser une créature de 1 mètre.\nArt magique (2 XP) \nVous pouvez créer des techniques qui utilisent une œuvre (dessin, musique, danse, sculpture, poésie...) afin de modifier temporairement la réalité.\nCes techniques peuvent notamment :\n•\tMasquer un objet ; \n•\tCréer une illusion ; \n•\tOuvrir un passage éphémère ; \n•\tFaire apparaître des éléments de décor ; \n•\tModifier l'ambiance d'un lieu.\nArt vivant (8 XP) \nVous pouvez créer des techniques qui anime votre art en une créature. \nLancer à nouveau cette technique fait disparaître la première créature pour une nouvelle.\nÉtat\nRenversé\nDéstabiliser\nDans les aires",
+      "sourceReference": "disciple:faestarn",
+      "passives": [
+        {
+          "id": "Compendium.etername.passives.Item.65ff113600f34261",
+          "name": "Nomade",
+          "description": "Vous obtenez un bonus de 1 m de vitesse de déplacement.\nAprès deux semaines passées au même endroit sans raison importante, vous cessez d'être considéré comme Nomade jusqu'à reprendre la route.\nAmélioration :\n6 XP : +1 m de vitesse de déplacement",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.passives.Item.65ff113600f34261",
+          "isActive": true
+        },
+        {
+          "id": "Compendium.etername.passives.Item.613c24c942d3e209",
+          "name": "Artiste",
+          "description": "Vous obtenez un bonus de 1 dé supplémentaire pour tous les tests de caractéristique liée à l’art.\nChaque fois que vous créez une œuvre (chant, danse, dessin, sculpture, poème...), vous pouvez utiliser 1d6 PS pour lui infuser un effets mineur (Résiste au temps, flotte dans les aires, produit une faible lumière, attire naturellement l’attention etc.)",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.passives.Item.613c24c942d3e209",
+          "isActive": true
+        }
+      ],
+      "keys": [],
+      "conditions": [
+        {
+          "id": "Compendium.etername.conditions.Item.7fa9c15582011111",
+          "name": "Pénétration",
+          "description": "Si la technique inflige des DM de Vent, alors la créature ne peut pas utiliser sa sauvegarde d'armure ou de parade.",
+          "xpCost": 4,
+          "referenceKey": "Compendium.etername.conditions.Item.7fa9c15582011111",
+          "isActive": false
+        }
+      ],
+      "mechanics": [
+        {
+          "id": "Compendium.etername.mechanics.Item.6fae511d180530ca",
+          "name": "Aéromancien",
+          "description": "Vous pouvez créer des techniques autour du thème du vent et qui peuvent infliger des DM de Vent.",
+          "xpCost": 2,
+          "referenceKey": "Compendium.etername.mechanics.Item.6fae511d180530ca",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.a0857ca9dd66adec",
+          "name": "Poussé",
+          "description": "Vous pouvez créer des techniques qui permettent de pousser une créature de 1 mètre.",
+          "xpCost": 1,
+          "referenceKey": "Compendium.etername.mechanics.Item.a0857ca9dd66adec",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.56ff76180a8b10e4",
+          "name": "Art magique",
+          "description": "Vous pouvez créer des techniques qui utilisent une œuvre (dessin, musique, danse, sculpture, poésie...) afin de modifier temporairement la réalité.\nCes techniques peuvent notamment :\n•\tMasquer un objet ;\n•\tCréer une illusion ;\n•\tOuvrir un passage éphémère ;\n•\tFaire apparaître des éléments de décor ;\n•\tModifier l'ambiance d'un lieu.",
+          "xpCost": 2,
+          "referenceKey": "Compendium.etername.mechanics.Item.56ff76180a8b10e4",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.98bf0a30ac0d3fcd",
+          "name": "Art vivant",
+          "description": "Vous pouvez créer des techniques qui anime votre art en une créature.\nLancer à nouveau cette technique fait disparaître la première créature pour une nouvelle.",
+          "xpCost": 8,
+          "referenceKey": "Compendium.etername.mechanics.Item.98bf0a30ac0d3fcd",
+          "isActive": false
+        }
+      ],
+      "states": [
+        {
+          "id": "Compendium.etername.states.Item.ce3397b3bc598835",
+          "name": "Renversé",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.ce3397b3bc598835",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.967220bdfb7e0a2b",
+          "name": "Déstabiliser",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.967220bdfb7e0a2b",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.83a3ef5c35f533c9",
+          "name": "Dans les aires",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.83a3ef5c35f533c9",
+          "isActive": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:profession:disciple:faestarn",
+        "origin": "guide-professions-v1",
+        "nameEn": "Faestarn"
+      }
+    }
+  },
+  {
+    "_id": "874caa2bcc10249f",
+    "name": "Exdalis",
+    "type": "profession",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Exdalis, le Divin du Jeu et de la Chance, règne sur l'imprévisible, le risque et la fluctuation des destins. Son domaine englobe l'excitation des paris, la ferveur du jeu, et l'art de prendre des risques. Les adorateurs d'Exdalis embrassent l'inconnu, jouant avec les forces du hasard pour atteindre la gloire ou l'adversité. Le principe fondamental d'Exdalis est d'encourager ses disciples à jouer, parier, et à prendre des risques, car c'est dans ces moments d'incertitude que la vraie nature du destin se révèle.\nThèmes : jeu, chance, pari\nPrincipe : Jouer, parier, prendre des risques\nInterdit : Refuser un pari, Privilégier les actions sans risques,",
+      "kind": "specialization",
+      "profile": "DISCIPLE",
+      "parentName": "Prêtre",
+      "parentUuid": "Compendium.etername.professions.Item.cac386570c3819f4",
+      "specializations": [],
+      "components": [
+        {
+          "uuid": "Compendium.etername.passives.Item.836312df3b908466",
+          "type": "passive",
+          "name": "Joueur invétéré",
+          "description": "Vous pouvez faire un pari avant de lancer une technique (Test de caractéristique CHA en opposition à la CHA de la cible).",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.conditions.Item.1875922514f4262d",
+          "type": "condition",
+          "name": "Pari",
+          "description": "Si vous faire un pari et que vous le gagnez, vous obtenez 2 emplacements de statistiques.\nEn cas d'échec, la technique subit une conséquence négative définie lors de sa création, (elle échoue, son effet est inversé, elle vous cible, son coût est doublé).",
+          "xpCost": -2,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.conditions.Item.f4ceea29c8a3bc5d",
+          "type": "condition",
+          "name": "All In",
+          "description": "Si vous réussissez un pari, vous pouvez relancer un pari avec un indice empirer de 1, pour obtenir à nouveau le bonus donné par ce pari. et ceci autant de fois que vous le voulez. Si le pari échoue, la technique échoue.",
+          "xpCost": 8,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.conditions.Item.92f2f18f5bee7b41",
+          "type": "condition",
+          "name": "Pile ou face",
+          "description": "Si vous faire un pari et que vous le gagnez, vous obtenez un emplacement de statistique amélioré un nombre de fois égale au nombre de réussite, et son empiré pour chaque échec.",
+          "xpCost": -2,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.55b646d6b59bbff4",
+          "type": "mechanic",
+          "name": "Tricheur",
+          "description": "Vous pouvez créer des techniques qui permettent modifier de 1 la valeur d’un dé pour un test. Chaque dé modifier coute 3 PS.",
+          "xpCost": 4,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.663afccfb752b6d9",
+          "type": "mechanic",
+          "name": "Joueur",
+          "description": "Vous pouvez créer des techniques autour du jeu et des paris.",
+          "xpCost": 2,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.ce3397b3bc598835",
+          "type": "state",
+          "name": "Renversé",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.638b59e9428c9cee",
+          "type": "state",
+          "name": "Déstabilisé",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.905e4021a8756285",
+          "type": "state",
+          "name": "Immobilisé",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.4c5f2480411352d0",
+          "type": "state",
+          "name": "Aveuglé",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        }
+      ],
+      "sourceText": "Exdalis, le Divin du Jeu et de la Chance, règne sur l'imprévisible, le risque et la fluctuation des destins. Son domaine englobe l'excitation des paris, la ferveur du jeu, et l'art de prendre des risques. Les adorateurs d'Exdalis embrassent l'inconnu, jouant avec les forces du hasard pour atteindre la gloire ou l'adversité. Le principe fondamental d'Exdalis est d'encourager ses disciples à jouer, parier, et à prendre des risques, car c'est dans ces moments d'incertitude que la vraie nature du destin se révèle.\nThèmes : jeu, chance, pari \nPrincipe : Jouer, parier, prendre des risques\nInterdit : Refuser un pari, Privilégier les actions sans risques,\nPassif\nJoueur invétéré\nVous pouvez faire un pari avant de lancer une technique (Test de caractéristique CHA en opposition à la CHA de la cible).\nCondition \nPari (-2 XP)\nSi vous faire un pari et que vous le gagnez, vous obtenez 2 emplacements de statistiques. \nEn cas d'échec, la technique subit une conséquence négative définie lors de sa création, (elle échoue, son effet est inversé, elle vous cible, son coût est doublé).\nAll In (8 XP)\nSi vous réussissez un pari, vous pouvez relancer un pari avec un indice empirer de 1, pour obtenir à nouveau le bonus donné par ce pari. et ceci autant de fois que vous le voulez. Si le pari échoue, la technique échoue.\nPile ou face (- 2 XP) \nSi vous faire un pari et que vous le gagnez, vous obtenez un emplacement de statistique amélioré un nombre de fois égale au nombre de réussite, et son empiré pour chaque échec.\n\n\nMécanique\nTricheur (4 XP)\nVous pouvez créer des techniques qui permettent modifier de 1 la valeur d’un dé pour un test. Chaque dé modifier coute 3 PS.\nJoueur (2 XP)\nVous pouvez créer des techniques autour du jeu et des paris.\nÉtat\nRenversé\nDéstabilisé\nImmobilisé\nAveuglé",
+      "sourceReference": "disciple:exdalis",
+      "passives": [
+        {
+          "id": "Compendium.etername.passives.Item.836312df3b908466",
+          "name": "Joueur invétéré",
+          "description": "Vous pouvez faire un pari avant de lancer une technique (Test de caractéristique CHA en opposition à la CHA de la cible).",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.passives.Item.836312df3b908466",
+          "isActive": true
+        }
+      ],
+      "keys": [],
+      "conditions": [
+        {
+          "id": "Compendium.etername.conditions.Item.1875922514f4262d",
+          "name": "Pari",
+          "description": "Si vous faire un pari et que vous le gagnez, vous obtenez 2 emplacements de statistiques.\nEn cas d'échec, la technique subit une conséquence négative définie lors de sa création, (elle échoue, son effet est inversé, elle vous cible, son coût est doublé).",
+          "xpCost": -2,
+          "referenceKey": "Compendium.etername.conditions.Item.1875922514f4262d",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.conditions.Item.f4ceea29c8a3bc5d",
+          "name": "All In",
+          "description": "Si vous réussissez un pari, vous pouvez relancer un pari avec un indice empirer de 1, pour obtenir à nouveau le bonus donné par ce pari. et ceci autant de fois que vous le voulez. Si le pari échoue, la technique échoue.",
+          "xpCost": 8,
+          "referenceKey": "Compendium.etername.conditions.Item.f4ceea29c8a3bc5d",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.conditions.Item.92f2f18f5bee7b41",
+          "name": "Pile ou face",
+          "description": "Si vous faire un pari et que vous le gagnez, vous obtenez un emplacement de statistique amélioré un nombre de fois égale au nombre de réussite, et son empiré pour chaque échec.",
+          "xpCost": -2,
+          "referenceKey": "Compendium.etername.conditions.Item.92f2f18f5bee7b41",
+          "isActive": false
+        }
+      ],
+      "mechanics": [
+        {
+          "id": "Compendium.etername.mechanics.Item.55b646d6b59bbff4",
+          "name": "Tricheur",
+          "description": "Vous pouvez créer des techniques qui permettent modifier de 1 la valeur d’un dé pour un test. Chaque dé modifier coute 3 PS.",
+          "xpCost": 4,
+          "referenceKey": "Compendium.etername.mechanics.Item.55b646d6b59bbff4",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.663afccfb752b6d9",
+          "name": "Joueur",
+          "description": "Vous pouvez créer des techniques autour du jeu et des paris.",
+          "xpCost": 2,
+          "referenceKey": "Compendium.etername.mechanics.Item.663afccfb752b6d9",
+          "isActive": false
+        }
+      ],
+      "states": [
+        {
+          "id": "Compendium.etername.states.Item.ce3397b3bc598835",
+          "name": "Renversé",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.ce3397b3bc598835",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.638b59e9428c9cee",
+          "name": "Déstabilisé",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.638b59e9428c9cee",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.905e4021a8756285",
+          "name": "Immobilisé",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.905e4021a8756285",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.4c5f2480411352d0",
+          "name": "Aveuglé",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.4c5f2480411352d0",
+          "isActive": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:profession:disciple:exdalis",
+        "origin": "guide-professions-v1",
+        "nameEn": "Exdalis"
+      }
+    }
+  },
+  {
+    "_id": "38312b084fb7f79e",
+    "name": "Veritania",
+    "type": "profession",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Véritania, la Déesse de la Foudre et de la Justice, incarne l'ordre divin et la puissance électrique qui accompagne la vérité. Son règne s'étend sur la légalité, l'équité, et la rétribution justifiée envers ceux qui défient la loi. Les adorateurs de Véritania se tiennent en tant que défenseurs inflexibles de la justice, prêts à châtier les hors-la-loi et à faire respecter les règles édictées par la divinité éclairée.\nThèmes :  Foudre, loi, vérité\nPrincipe :  Respecter et faire respecter la loi\nInterdit : Enfreindre la loi et mentir",
+      "kind": "specialization",
+      "profile": "DISCIPLE",
+      "parentName": "Prêtre",
+      "parentUuid": "Compendium.etername.professions.Item.cac386570c3819f4",
+      "specializations": [],
+      "components": [
+        {
+          "uuid": "Compendium.etername.passives.Item.a216cb9509969e46",
+          "type": "passive",
+          "name": "Hors la loi",
+          "description": "Une créature est considérée comme Hors-la-loi lorsqu'elle a volontairement enfreint les lois de la société dans laquelle vous vous trouvez ou qu'elle est recherchée pour un crime grave.",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.passives.Item.b2db700bc21d20fd",
+          "type": "passive",
+          "name": "Loi de Véritania",
+          "description": "Vous connaissez instinctivement les lois, coutumes et interdits de la société dans laquelle vous évoluez.\nSi vous vous apprêtez à enfreindre une règle importante, votre divinité vous en avertit avant que l'acte ne soit commis.",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.conditions.Item.ed9fa8e7f09c92ab",
+          "type": "condition",
+          "name": "Criminel",
+          "description": "Si la cible est Hors la loi, alors vous obtenez un emplacement de statistique.",
+          "xpCost": -1,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.conditions.Item.55aaea7476f7a9e8",
+          "type": "condition",
+          "name": "Emprisonnement",
+          "description": "Si une créature déjà sous l'état Choc reçoit de nouveau cet état, elle est Étourdie pendant un tour à la place.",
+          "xpCost": 2,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.5b7098fa650392e1",
+          "type": "mechanic",
+          "name": "Electromancien",
+          "description": "Vous pouvez créer des techniques du thème de l’électricité et qui peuvent infliger des DM de Foudre.",
+          "xpCost": 2,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.159ff66f98325feb",
+          "type": "mechanic",
+          "name": "Vérité",
+          "description": "Vous pouvez créer des techniques autour de la vérité et de la loi (révélation de la vérité, détection des mensonges, les contrats, les jugements, les lois).",
+          "xpCost": 1,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.mechanics.Item.68b57b70aa9a190f",
+          "type": "mechanic",
+          "name": "Sentence",
+          "description": "Vous pouvez créer des techniques qui imposent un interdit à une créature hors la loi vaincu (Ne plus mentir, ne plus attaquer, ne plus fuir, ne plus utiliser de magie, ne plus franchir une porte, ne plus prononcer un nom).\nSi la créature désobéit, l'effet défini par la technique se déclenche immédiatement.",
+          "xpCost": 6,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.8f7c02619315d76a",
+          "type": "state",
+          "name": "Choc",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        },
+        {
+          "uuid": "Compendium.etername.states.Item.ce3397b3bc598835",
+          "type": "state",
+          "name": "Renversé",
+          "description": "",
+          "xpCost": 0,
+          "bonusTarget": "",
+          "bonusValue": 0
+        }
+      ],
+      "sourceText": "Véritania, la Déesse de la Foudre et de la Justice, incarne l'ordre divin et la puissance électrique qui accompagne la vérité. Son règne s'étend sur la légalité, l'équité, et la rétribution justifiée envers ceux qui défient la loi. Les adorateurs de Véritania se tiennent en tant que défenseurs inflexibles de la justice, prêts à châtier les hors-la-loi et à faire respecter les règles édictées par la divinité éclairée.\nThèmes :  Foudre, loi, vérité\nPrincipe :  Respecter et faire respecter la loi\nInterdit : Enfreindre la loi et mentir\nPassif\nHors la loi\nUne créature est considérée comme Hors-la-loi lorsqu'elle a volontairement enfreint les lois de la société dans laquelle vous vous trouvez ou qu'elle est recherchée pour un crime grave.\nLoi de Véritania \nVous connaissez instinctivement les lois, coutumes et interdits de la société dans laquelle vous évoluez.\nSi vous vous apprêtez à enfreindre une règle importante, votre divinité vous en avertit avant que l'acte ne soit commis.\nCondition\nCriminel (-1 XP) \nSi la cible est Hors la loi, alors vous obtenez un emplacement de statistique.\nEmprisonnement (2 XP) \nSi une créature déjà sous l'état Choc reçoit de nouveau cet état, elle est Étourdie pendant un tour à la place.\nMécanique\nElectromancien (2 XP)\nVous pouvez créer des techniques du thème de l’électricité et qui peuvent infliger des DM de Foudre.\nVérité (1 XP)\nVous pouvez créer des techniques autour de la vérité et de la loi (révélation de la vérité, détection des mensonges, les contrats, les jugements, les lois).\nSentence (6 XP)\nVous pouvez créer des techniques qui imposent un interdit à une créature hors la loi vaincu (Ne plus mentir, ne plus attaquer, ne plus fuir, ne plus utiliser de magie, ne plus franchir une porte, ne plus prononcer un nom). \nSi la créature désobéit, l'effet défini par la technique se déclenche immédiatement.\nÉtat\nChoc\nRenversé\n\n ÉLEMENTALISTE\nLes élémentalistes sont des magiciens spécialisés dans la manipulation des forces élémentaires, qui peuvent aussi être liés aux esprits naturels.\nCaractéristique principale : SAV, INS, MAG et CHA",
+      "sourceReference": "disciple:veritania",
+      "passives": [
+        {
+          "id": "Compendium.etername.passives.Item.a216cb9509969e46",
+          "name": "Hors la loi",
+          "description": "Une créature est considérée comme Hors-la-loi lorsqu'elle a volontairement enfreint les lois de la société dans laquelle vous vous trouvez ou qu'elle est recherchée pour un crime grave.",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.passives.Item.a216cb9509969e46",
+          "isActive": true
+        },
+        {
+          "id": "Compendium.etername.passives.Item.b2db700bc21d20fd",
+          "name": "Loi de Véritania",
+          "description": "Vous connaissez instinctivement les lois, coutumes et interdits de la société dans laquelle vous évoluez.\nSi vous vous apprêtez à enfreindre une règle importante, votre divinité vous en avertit avant que l'acte ne soit commis.",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.passives.Item.b2db700bc21d20fd",
+          "isActive": true
+        }
+      ],
+      "keys": [],
+      "conditions": [
+        {
+          "id": "Compendium.etername.conditions.Item.ed9fa8e7f09c92ab",
+          "name": "Criminel",
+          "description": "Si la cible est Hors la loi, alors vous obtenez un emplacement de statistique.",
+          "xpCost": -1,
+          "referenceKey": "Compendium.etername.conditions.Item.ed9fa8e7f09c92ab",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.conditions.Item.55aaea7476f7a9e8",
+          "name": "Emprisonnement",
+          "description": "Si une créature déjà sous l'état Choc reçoit de nouveau cet état, elle est Étourdie pendant un tour à la place.",
+          "xpCost": 2,
+          "referenceKey": "Compendium.etername.conditions.Item.55aaea7476f7a9e8",
+          "isActive": false
+        }
+      ],
+      "mechanics": [
+        {
+          "id": "Compendium.etername.mechanics.Item.5b7098fa650392e1",
+          "name": "Electromancien",
+          "description": "Vous pouvez créer des techniques du thème de l’électricité et qui peuvent infliger des DM de Foudre.",
+          "xpCost": 2,
+          "referenceKey": "Compendium.etername.mechanics.Item.5b7098fa650392e1",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.159ff66f98325feb",
+          "name": "Vérité",
+          "description": "Vous pouvez créer des techniques autour de la vérité et de la loi (révélation de la vérité, détection des mensonges, les contrats, les jugements, les lois).",
+          "xpCost": 1,
+          "referenceKey": "Compendium.etername.mechanics.Item.159ff66f98325feb",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.mechanics.Item.68b57b70aa9a190f",
+          "name": "Sentence",
+          "description": "Vous pouvez créer des techniques qui imposent un interdit à une créature hors la loi vaincu (Ne plus mentir, ne plus attaquer, ne plus fuir, ne plus utiliser de magie, ne plus franchir une porte, ne plus prononcer un nom).\nSi la créature désobéit, l'effet défini par la technique se déclenche immédiatement.",
+          "xpCost": 6,
+          "referenceKey": "Compendium.etername.mechanics.Item.68b57b70aa9a190f",
+          "isActive": false
+        }
+      ],
+      "states": [
+        {
+          "id": "Compendium.etername.states.Item.8f7c02619315d76a",
+          "name": "Choc",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.8f7c02619315d76a",
+          "isActive": false
+        },
+        {
+          "id": "Compendium.etername.states.Item.ce3397b3bc598835",
+          "name": "Renversé",
+          "description": "",
+          "xpCost": 0,
+          "referenceKey": "Compendium.etername.states.Item.ce3397b3bc598835",
+          "isActive": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:profession:disciple:veritania",
+        "origin": "guide-professions-v1",
+        "nameEn": "Veritania"
+      }
+    }
+  }
+]

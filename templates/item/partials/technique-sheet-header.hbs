@@ -1,0 +1,18 @@
+{{!-- Entête du constructeur : identité et synthèse, même DA que l'équipement. --}}
+<header class="etern-weapon-header et-parchment-header">
+  <img class="profile-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" width="90" height="90"/>
+  <div class="etern-weapon-identity">
+    <span class="etern-weapon-overline">{{localize 'ETERN.REFONTE.TECHNIQUE_TITLE'}}</span>
+    <input class="etern-weapon-name" name="name" type="text" value="{{item.name}}"/>
+  </div>
+  <div class="et-parchment-badges">
+    <span>{{localize 'ETERN.TECHNIQUE.POWER.LEVEL'}} : {{system.power}}</span>
+    <span>{{localize 'ETERN.TECHNIQUE.XP_TOTAL'}} : {{techniqueSummary.totalXp}}</span>
+  </div>
+</header>
+<nav class="sheet-tabs tabs item-sheet-tabs et-parchment-tabs" data-group="primary">
+  <a class="item" data-tab="general">{{localize 'ETERN.TECHNIQUE.TABS.GENERAL'}}</a>
+  <a class="item" data-tab="components">{{localize 'ETERN.REFONTE.COMPOSITION'}}</a>
+  <a class="item" data-tab="power">{{localize 'ETERN.TECHNIQUE.TABS.POWER'}}</a>
+  <a class="item" data-tab="description">{{localize 'ETERN.TECHNIQUE.TABS.DESCRIPTION'}}</a>
+</nav>

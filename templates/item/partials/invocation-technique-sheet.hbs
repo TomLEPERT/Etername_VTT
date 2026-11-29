@@ -1,0 +1,45 @@
+{{!-- Une technique d'invocation est distincte d'une technique d'attaque classique. --}}
+<header class="etern-weapon-header et-parchment-header et-invocation-technique-header">
+  <img class="profile-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" width="90" height="90"/>
+  <div class="etern-weapon-identity">
+    <span class="etern-weapon-overline">{{localize 'ETERN.REFONTE038.INVOCATION_TECHNIQUE'}}</span>
+    <input class="etern-weapon-name" name="name" value="{{item.name}}"/>
+  </div>
+  <div class="et-parchment-badges">
+    <span>{{localize 'ETERN.TECHNIQUE.POWER.LEVEL'}} {{system.power}}</span>
+    <span>{{techniqueSummary.totalXp}} XP</span>
+  </div>
+</header>
+<nav class="sheet-tabs tabs item-sheet-tabs et-parchment-tabs" data-group="primary">
+  <a class="item" data-tab="general">{{localize 'ETERN.REFONTE038.INVOCATION_PROFILE'}}</a>
+  <a class="item" data-tab="components">{{localize 'ETERN.REFONTE.COMPOSITION'}}</a>
+  <a class="item" data-tab="power">{{localize 'ETERN.TECHNIQUE.TABS.POWER'}}</a>
+  <a class="item" data-tab="description">{{localize 'ETERN.TECHNIQUE.TABS.DESCRIPTION'}}</a>
+</nav>
+<section class="sheet-body et-parchment-body">
+  <section class="tab" data-group="primary" data-tab="general">
+    <section class="sheet-card et-invocation-link-card">
+      <div class="sheet-card-head"><h3>{{localize 'ETERN.REFONTE038.INVOCATION_PROFILE'}}</h3></div>
+      <p class="sheet-muted-copy">{{localize 'ETERN.REFONTE038.INVOCATION_HELP'}}</p>
+      <div class="et-invocation-link-row">
+        <strong>{{invocationProfileName}}</strong>
+        <button type="button" data-action="open-linked-invocation-profile" data-item-id="{{invocationProfileId}}">
+          <i class="fas fa-dragon"></i> {{localize 'ETERN.REFONTE038.OPEN_PROFILE'}}
+        </button>
+      </div>
+    </section>
+    <section class="sheet-card"><div class="sheet-card-head"><h3>{{localize 'ETERN.TECHNIQUE.PROFESSION_SOURCE'}}</h3></div>
+      {{#each techniqueProfessionChoices as |choice|}}
+        <label class="sheet-checkbox-card builder-check-card"><input type="checkbox" data-technique-profession-id="{{choice.value}}" {{#if choice.selected}}checked{{/if}}/><span>{{choice.label}}</span></label>
+      {{/each}}
+    </section>
+    {{> "systems/etername/templates/item/partials/technique-conditional-statistics.hbs"}}
+    <section class="sheet-card"><div class="sheet-card-head"><h3>{{localize 'ETERN.TECHNIQUE.BUILDER_STATUS'}}</h3></div>
+      {{#each techniqueValidation.errors as |error|}}<p>{{error}}</p>{{/each}}
+      {{#each techniqueValidation.warnings as |warning|}}<p>{{warning}}</p>{{/each}}
+    </section>
+  </section>
+  {{> "systems/etername/templates/item/partials/technique-sheet-power-tab.hbs"}}
+  {{> "systems/etername/templates/item/partials/technique-sheet-components-tab.hbs"}}
+  {{> "systems/etername/templates/item/partials/technique-sheet-description-tab.hbs"}}
+</section>

@@ -1,0 +1,134 @@
+.etername-item-sheet .weapon-tag-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--etern-space-sm);
+}
+
+.etername-item-sheet .weapon-tag-choice {
+  display: flex;
+  align-items: center;
+  gap: var(--etern-space-sm);
+  padding: var(--etern-space-sm) 10px;
+  border-radius: var(--etern-radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.etername-item-sheet .weapon-skills-list {
+  display: grid;
+  gap: var(--etern-space-lg);
+}
+
+.etername-item-sheet .defense-items-list {
+  display: grid;
+  gap: var(--etern-space-sm);
+}
+
+.etername-item-sheet .defense-item-row {
+  display: grid;
+  grid-template-columns: 1.6fr 0.8fr auto;
+  gap: var(--etern-space-sm);
+  align-items: center;
+}
+
+.etername-item-sheet .defense-item-delete {
+  min-width: 36px;
+  min-height: 36px;
+  border-radius: var(--etern-radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.08);
+  color: inherit;
+}
+
+.etername-item-sheet .defense-empty {
+  margin: 0;
+  opacity: 0.8;
+}
+
+@media (min-width: 780px) {
+  .etername-item-sheet .sheet-two-column {
+    grid-template-columns: 1.3fr 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .etername-item-sheet {
+    padding: 6px;
+  }
+
+  .etername-item-sheet .sheet-header {
+    grid-template-columns: 1fr;
+  }
+
+  .etername-item-sheet .profile-img {
+    width: 72px;
+    height: 72px;
+  }
+
+  .etername-item-sheet .item-title-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .etername-item-sheet .sheet-fields-grid--two,
+  .etername-item-sheet .sheet-fields-grid--three,
+  .etername-item-sheet .defense-item-row,
+  .etername-item-sheet .weapon-tag-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.etername-item-sheet .defense-item-row select,
+.etername-item-sheet .defense-item-row input[type="number"] {
+  min-height: 46px;
+}
+
+@media (max-width: 720px) {
+  .etername-item-sheet .sheet-header {
+    grid-template-columns: 1fr;
+  }
+
+  .etername-item-sheet .item-title-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .etername-item-sheet .sheet-fields-grid--two,
+  .etername-item-sheet .sheet-fields-grid--three,
+  .etername-item-sheet .defense-item-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.etername-item-sheet .inv-list {
+  color: #462d14;
+}
+
+.etername-item-sheet .inv-row,
+.etername-item-sheet .inv-row-head,
+.etername-item-sheet .inv-name,
+.etername-item-sheet .inv-qty,
+.etername-item-sheet .inv-weight,
+.etername-item-sheet .inv-empty {
+  color: #462d14;
+}
+
+.etername-item-sheet .inv-row,
+.etername-item-sheet .inv-row-head {
+  grid-template-columns: 1fr 94px 72px 120px;
+}
+
+.etername-item-sheet .inv-actions button {
+  width: auto;
+  min-width: 92px;
+  height: 32px;
+  padding: 6px 12px;
+  color: #462d14;
+  font-weight: 700;
+}
+
+.etername-item-sheet .sheet-muted-copy {
+  margin: 0;
+  opacity: 0.78;
+}

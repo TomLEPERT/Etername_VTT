@@ -1,0 +1,673 @@
+[
+  {
+    "name": "Armure matelassée",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1,
+      "base": "padded_armor",
+      "category": "light",
+      "defFormula": "2 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 1,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.padded_armor",
+        "catalogRevision": 1,
+        "translatedNameEn": "Padded Armor"
+      }
+    }
+  },
+  {
+    "name": "Armure de cuir",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1,
+      "base": "leather_armor",
+      "category": "light",
+      "defFormula": "3 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 2,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.leather_armor",
+        "catalogRevision": 1,
+        "translatedNameEn": "Leather Armor"
+      }
+    }
+  },
+  {
+    "name": "Armure de cuir clouté",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2,
+      "base": "studded_leather_armor",
+      "category": "light",
+      "defFormula": "3 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 3,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.studded_leather_armor",
+        "catalogRevision": 1,
+        "translatedNameEn": "Studded Leather Armor"
+      }
+    }
+  },
+  {
+    "name": "Armure de plume",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2,
+      "base": "feather_armor",
+      "category": "light",
+      "defFormula": "1 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 2,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 0,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.feather_armor",
+        "catalogRevision": 1,
+        "translatedNameEn": "Feather Armor"
+      }
+    }
+  },
+  {
+    "name": "Armure de peau",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "1 dé supplémentaire pour tous les tests de caractéristique ROB liée aux températures froides.\n\nGain 1 extra die on ROB attribute tests related to cold temperatures.",
+      "equipped": false,
+      "weight": 1,
+      "base": "hide_armor",
+      "category": "medium",
+      "defFormula": "3 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 3,
+        "fire": 0,
+        "ice": 3,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.hide_armor",
+        "catalogRevision": 1,
+        "translatedNameEn": "Hide Armor"
+      }
+    }
+  },
+  {
+    "name": "Chemise de maille",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2,
+      "base": "mail_shirt",
+      "category": "medium",
+      "defFormula": "4 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 4,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.mail_shirt",
+        "catalogRevision": 1,
+        "translatedNameEn": "Mail Shirt"
+      }
+    }
+  },
+  {
+    "name": "Armure d’écaille",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous pouvez nager avec cette armure.\nVous ne subissez aucun malus en combat aquatique.\n\nYou can swim while wearing this armor.\nYou suffer no penalties in underwater combat.",
+      "equipped": false,
+      "weight": 2,
+      "base": "scale_armor",
+      "category": "medium",
+      "defFormula": "4 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 4,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.scale_armor",
+        "catalogRevision": 1,
+        "translatedNameEn": "Scale Armor"
+      }
+    }
+  },
+  {
+    "name": "Armure de carapace",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "1 dé supplémentaire pour vos tests de caractéristique AUR.\n\nGain 1 extra die on AUR attribute tests.",
+      "equipped": false,
+      "weight": 2,
+      "base": "shell_armor",
+      "category": "medium",
+      "defFormula": "4 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 4,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.shell_armor",
+        "catalogRevision": 1,
+        "translatedNameEn": "Shell Armor"
+      }
+    }
+  },
+  {
+    "name": "Armure demi-plate",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2,
+      "base": "half_plate_armor",
+      "category": "medium",
+      "defFormula": "5 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 5,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.half_plate_armor",
+        "catalogRevision": 1,
+        "translatedNameEn": "Half-Plate Armor"
+      }
+    }
+  },
+  {
+    "name": "Haubert fourré",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "2 dé supplémentaire pour tous les tests de caractéristique ROB liée aux températures froides.\n\nGain 2 extra dice on ROB attribute tests related to cold temperatures.",
+      "equipped": false,
+      "weight": 2,
+      "base": "furred_hauberk",
+      "category": "heavy",
+      "defFormula": "7",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 5,
+        "fire": 0,
+        "ice": 5,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.furred_hauberk",
+        "catalogRevision": 1,
+        "translatedNameEn": "Furred Hauberk"
+      }
+    }
+  },
+  {
+    "name": "Cotte de maille",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2,
+      "base": "chainmail",
+      "category": "heavy",
+      "defFormula": "8",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 6,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.chainmail",
+        "catalogRevision": 1,
+        "translatedNameEn": "Chainmail"
+      }
+    }
+  },
+  {
+    "name": "Harnois",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2,
+      "base": "full_plate",
+      "category": "heavy",
+      "defFormula": "10",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 7,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.full_plate",
+        "catalogRevision": 1,
+        "translatedNameEn": "Full Plate"
+      }
+    }
+  },
+  {
+    "name": "Plumes",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0,
+      "base": "feathers",
+      "category": "natural",
+      "defFormula": "1 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 2,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 0,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.feathers",
+        "catalogRevision": 1,
+        "translatedNameEn": "Feathers"
+      }
+    }
+  },
+  {
+    "name": "Écailles",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous ignorez tous les malus liés au combat aquatique.\n\nIgnore all penalties related to underwater combat.",
+      "equipped": false,
+      "weight": 0,
+      "base": "scales",
+      "category": "natural",
+      "defFormula": "4 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 5,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.scales",
+        "catalogRevision": 1,
+        "translatedNameEn": "Scales"
+      }
+    }
+  },
+  {
+    "name": "Peaux et Fourrures",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "1 dé supplémentaire pour tous les tests de caractéristique ROB liée aux températures froides.\n\nGain 1 extra die on ROB attribute tests related to cold temperatures.",
+      "equipped": false,
+      "weight": 0,
+      "base": "hides_and_furs",
+      "category": "natural",
+      "defFormula": "2 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 3,
+        "fire": 0,
+        "ice": 5,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.hides_and_furs",
+        "catalogRevision": 1,
+        "translatedNameEn": "Hides and Furs"
+      }
+    }
+  },
+  {
+    "name": "Carapace",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0,
+      "base": "carapace",
+      "category": "natural",
+      "defFormula": "4 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 5,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.carapace",
+        "catalogRevision": 1
+      }
+    }
+  }
+]

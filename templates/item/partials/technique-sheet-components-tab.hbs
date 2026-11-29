@@ -1,0 +1,58 @@
+{{!-- Atelier de composition : une seule bibliothèque et un résumé éditable compact. --}}
+<section class="tab et-parchment-body" data-group="primary" data-tab="components">
+  <section class="et-parchment-panel">
+    <h2>{{localize 'ETERN.REFONTE.AVAILABLE_COMPONENTS'}}</h2>
+    <p class="et-parchment-intro">{{localize 'ETERN.REFONTE.PICKER_HINT'}}</p>
+    <div class="et-compose-catalog">
+      {{#each techniquePickerGroups as |group|}}
+        <section class="et-compose-group">
+          <h3>{{group.label}}</h3>
+          {{#each group.entries as |choice|}}
+            <div class="et-compose-option" {{#if (eq choice.kind 'legacy')}}data-technique-source-draggable="1" data-profession-id="{{choice.professionId}}" data-array-key="{{choice.section}}" data-source-entry-id="{{choice.id}}" data-source-kind="{{choice.sourceKind}}"{{/if}}>
+              <div class="et-compose-option-copy">
+                <strong>{{choice.name}}</strong>
+                <span>{{choice.signedXpLabel}} XP {{#if choice.origin}}· {{choice.origin}}{{else if choice.professionName}}· {{choice.professionName}}{{/if}}</span>
+                {{#if choice.hasDescription}}<details><summary>{{localize 'ETERN.REFONTE.READ_RULE'}}</summary><p>{{choice.description}}</p></details>{{/if}}
+              </div>
+              {{#if ../../owner}}
+                {{#if (eq choice.kind 'base')}}
+                  <button type="button" class="et-compose-add" data-action="technique-import-base-entry" data-array-key="{{choice.section}}" data-base-entry-id="{{choice.id}}" {{#if choice.disabled}}disabled{{/if}}>{{localize 'ETERN.UI.ADD'}}</button>
+                {{else if (eq choice.kind 'owned')}}
+                  <button type="button" class="et-compose-add" data-add-owned-component="{{choice.section}}" data-component-id="{{choice.id}}" {{#if choice.disabled}}disabled{{/if}}>{{localize 'ETERN.UI.ADD'}}</button>
+                {{else}}
+                  <button type="button" class="et-compose-add" data-action="technique-import-source-entry" data-array-key="{{choice.section}}" data-profession-id="{{choice.professionId}}" data-source-entry-id="{{choice.id}}" {{#if choice.disabled}}disabled{{/if}}>{{localize 'ETERN.UI.ADD'}}</button>
+                {{/if}}
+              {{/if}}
+            </div>
+          {{else}}
+            <p class="et-parchment-intro">{{localize 'ETERN.TECH_REWORK.NO_COMPONENT'}}</p>
+          {{/each}}
+        </section>
+      {{/each}}
+    </div>
+  </section>
+  <section class="et-parchment-panel">
+    <h2>{{localize 'ETERN.REFONTE.SELECTED_COMPONENTS'}}</h2>
+    <p class="et-parchment-intro">{{localize 'ETERN.REFONTE.SELECTED_HINT'}}</p>
+    {{#each techniqueSections as |section|}}
+      <div class="et-compose-selected-section technique-drop-zone" data-technique-drop-array-key="{{section.key}}">
+        <div class="et-compose-selected-heading">
+          <h3>{{section.title}} <small>({{section.entries.length}})</small></h3>
+          {{#if ../owner}}
+            <button type="button" class="et-compose-add" data-action="builder-add-entry" data-array-key="{{section.key}}">{{localize 'ETERN.REFONTE.CUSTOM'}}</button>
+          {{/if}}
+        </div>
+        {{#if ../owner}}
+          <details class="et-compose-advanced"><summary>{{localize 'ETERN.LINKED.ADVANCED'}}</summary>
+            <button type="button" data-action="technique-sync-source-section" data-array-key="{{section.key}}">{{localize 'ETERN.TECHNIQUE.ACTION.SYNC_SECTION'}}</button>
+          </details>
+        {{/if}}
+        {{#each section.entries as |entry|}}
+          {{> "systems/etername/templates/item/partials/technique-selected-entry.hbs" section=section entry=entry owner=../../owner}}
+        {{else}}
+          <p class="et-compose-empty">{{section.emptyLabel}}</p>
+        {{/each}}
+      </div>
+    {{/each}}
+  </section>
+</section>

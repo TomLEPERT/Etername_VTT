@@ -1,0 +1,452 @@
+[
+  {
+    "_id": "ce3397b3bc598835",
+    "name": "Renversé",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:renverse"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:renverse",
+        "origin": "guide-professions-v1",
+        "nameEn": "Prone"
+      }
+    }
+  },
+  {
+    "_id": "967220bdfb7e0a2b",
+    "name": "Déstabiliser",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:destabiliser"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:destabiliser",
+        "origin": "guide-professions-v1",
+        "nameEn": "Unbalance"
+      }
+    }
+  },
+  {
+    "_id": "d5c4fc83b22f58c8",
+    "name": "Blessure grave",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:blessure-grave"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:blessure-grave",
+        "origin": "guide-professions-v1",
+        "nameEn": "Severe injury"
+      }
+    }
+  },
+  {
+    "_id": "2d0d1ac8ee60924e",
+    "name": "Étourdi",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:etourdi"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:etourdi",
+        "origin": "guide-professions-v1",
+        "nameEn": "Stunned"
+      }
+    }
+  },
+  {
+    "_id": "be159436d9faf1c9",
+    "name": "Sourd",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:sourd"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:sourd",
+        "origin": "guide-professions-v1",
+        "nameEn": "Deafened"
+      }
+    }
+  },
+  {
+    "_id": "4c5f2480411352d0",
+    "name": "Aveuglé",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:aveugle"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:aveugle",
+        "origin": "guide-professions-v1",
+        "nameEn": "Blinded"
+      }
+    }
+  },
+  {
+    "_id": "1c8d8b3286dd4dae",
+    "name": "Charmé",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:charme"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:charme",
+        "origin": "guide-professions-v1",
+        "nameEn": "Charmed"
+      }
+    }
+  },
+  {
+    "_id": "940755f136097fb9",
+    "name": "Empoisonnée",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:empoisonnee"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:empoisonnee",
+        "origin": "guide-professions-v1",
+        "nameEn": "Poisoned"
+      }
+    }
+  },
+  {
+    "_id": "537657b8e60bc57b",
+    "name": "Peur",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:peur"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:peur",
+        "origin": "guide-professions-v1",
+        "nameEn": "Fear"
+      }
+    }
+  },
+  {
+    "_id": "0434eb605f0d675e",
+    "name": "Fuite de mana",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:fuite-de-mana"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:fuite-de-mana",
+        "origin": "guide-professions-v1",
+        "nameEn": "Mana leak"
+      }
+    }
+  },
+  {
+    "_id": "227c1eb385b22f1f",
+    "name": "Nécrose",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:necrose"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:necrose",
+        "origin": "guide-professions-v1",
+        "nameEn": "Necrosis"
+      }
+    }
+  },
+  {
+    "_id": "905e4021a8756285",
+    "name": "Immobilisé",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:immobilise"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:immobilise",
+        "origin": "guide-professions-v1",
+        "nameEn": "Restrained"
+      }
+    }
+  },
+  {
+    "_id": "1e4f8773cf23b6d3",
+    "name": "Gelée",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:gelee"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:gelee",
+        "origin": "guide-professions-v1",
+        "nameEn": "Frozen"
+      }
+    }
+  },
+  {
+    "_id": "84d1ced674ec45f8",
+    "name": "Silence",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:silence"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:silence",
+        "origin": "guide-professions-v1",
+        "nameEn": "Silenced"
+      }
+    }
+  },
+  {
+    "_id": "4e7f6f6f8bcfd6a6",
+    "name": "Folie",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:folie"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:folie",
+        "origin": "guide-professions-v1",
+        "nameEn": "Madness"
+      }
+    }
+  },
+  {
+    "_id": "076329246e51e7d3",
+    "name": "Saignement",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:saignement"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:saignement",
+        "origin": "guide-professions-v1",
+        "nameEn": "Bleeding"
+      }
+    }
+  },
+  {
+    "_id": "442f837510e76f37",
+    "name": "Brûlure",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:brulure"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:brulure",
+        "origin": "guide-professions-v1",
+        "nameEn": "Burning"
+      }
+    }
+  },
+  {
+    "_id": "83a3ef5c35f533c9",
+    "name": "Dans les aires",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:dans-les-aires"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:dans-les-aires",
+        "origin": "guide-professions-v1",
+        "nameEn": "Airborne"
+      }
+    }
+  },
+  {
+    "_id": "638b59e9428c9cee",
+    "name": "Déstabilisé",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:destabilise"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:destabilise",
+        "origin": "guide-professions-v1",
+        "nameEn": "Unbalanced"
+      }
+    }
+  },
+  {
+    "_id": "8f7c02619315d76a",
+    "name": "Choc",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:choc"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:choc",
+        "origin": "guide-professions-v1",
+        "nameEn": "Shock"
+      }
+    }
+  },
+  {
+    "_id": "6a7176475b8872d2",
+    "name": "Ralenti",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:ralenti"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:ralenti",
+        "origin": "guide-professions-v1",
+        "nameEn": "Slowed"
+      }
+    }
+  },
+  {
+    "_id": "d6b539e08e7f8024",
+    "name": "Charmer",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:charmer"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:charmer",
+        "origin": "guide-professions-v1",
+        "nameEn": "Charmed"
+      }
+    }
+  },
+  {
+    "_id": "58574ee54ae97d8b",
+    "name": "Sommeil",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:sommeil"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:sommeil",
+        "origin": "guide-professions-v1",
+        "nameEn": "Sleep"
+      }
+    }
+  },
+  {
+    "_id": "298f72ec403ff79e",
+    "name": "Douleur",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:douleur"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:douleur",
+        "origin": "guide-professions-v1",
+        "nameEn": "Pain"
+      }
+    }
+  },
+  {
+    "_id": "bfbdb4f01319deaf",
+    "name": "Dans les airs",
+    "type": "state",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "",
+      "xpCost": 0,
+      "sourceReference": "global:dans-les-airs"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:state:global:dans-les-airs",
+        "origin": "guide-professions-v1",
+        "nameEn": "Airborne"
+      }
+    }
+  }
+]

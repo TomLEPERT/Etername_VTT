@@ -1,0 +1,158 @@
+/** Statistiques : deux outils de suivi côte à côte, dans la DA parchemin Etern’Âme. */
+.etername.sheet.actor.character .etern-tracker-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 14px;
+  margin: 16px 0;
+}
+.etername.sheet.actor.character .etern-tracker-grid > section {
+  min-width: 0;
+  margin: 0;
+  padding: 13px 14px;
+  background: #eee9df;
+  border: 2px solid #3d352d;
+  border-radius: 12px;
+  color: #342e27;
+}
+.etername.sheet.actor.character .etern-panel-heading h3 {
+  color: #342e27;
+  font-family: var(--etern-font-title);
+  font-variant: small-caps;
+  font-size: 1.3rem;
+  line-height: 1.2;
+  text-shadow: none;
+}
+.etername.sheet.actor.character .etern-panel-add,
+.etername.sheet.actor.character .etern-panel-remove,
+.etername.sheet.actor.character .etern-counter-operations button {
+  flex: 0 0 auto;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  min-height: 32px;
+  padding: 4px 10px;
+  border: 1px solid #655345;
+  border-radius: 7px;
+  background: #493c31;
+  color: #fff3df;
+  font-weight: 750;
+  cursor: pointer;
+  box-shadow: none;
+}
+.etername.sheet.actor.character .etern-panel-add:hover,
+.etername.sheet.actor.character .etern-panel-remove:hover,
+.etername.sheet.actor.character .etern-counter-operations button:hover:not(:disabled) {
+  background: #765039;
+  color: white;
+  border-color: #765039;
+}
+.etername.sheet.actor.character .etern-panel-remove {
+  width: 34px;
+  padding: 5px;
+  background: #eee2d6;
+  color: #744336;
+  border-color: #ad9484;
+}
+.etername.sheet.actor.character .etern-tracker-grid button:disabled {
+  opacity: .45;
+  cursor: default;
+}
+.etername.sheet.actor.character .etern-bonus-line {
+  grid-template-columns: 25px minmax(90px, 1fr) minmax(120px, 1fr) 56px 34px;
+  gap: 6px;
+  padding: 7px;
+  background: #fbf8f1;
+  border-color: #c1b19d;
+}
+.etername.sheet.actor.character .etern-bonus-line input,
+.etername.sheet.actor.character .etern-bonus-line select,
+.etername.sheet.actor.character .etern-counter-line input {
+  min-width: 0;
+  width: 100%;
+  background: #fffdf7;
+  color: #332d26;
+  border: 1px solid #afa18d;
+  border-radius: 6px;
+  min-height: 31px;
+}
+.etername.sheet.actor.character .etern-bonus-line input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  min-height: unset;
+  accent-color: #98652c;
+  justify-self: center;
+}
+.etername.sheet.actor.character .etern-bonus-line--item {
+  grid-template-columns: 25px minmax(90px, 1fr) minmax(100px, 1fr) 45px 25px;
+  background: #e2e9dd;
+  font-size: .84rem;
+}
+.etername.sheet.actor.character .etern-bonus-line--item strong {
+  overflow-wrap: anywhere;
+}
+.etername.sheet.actor.character .etern-counter-list {
+  display: grid;
+  gap: 9px;
+}
+.etername.sheet.actor.character .etern-counter-line {
+  display: grid;
+  gap: 7px;
+  padding: 9px 10px;
+  border: 1px solid #bda995;
+  border-radius: 8px;
+  background: #fbf8f1;
+}
+.etername.sheet.actor.character .etern-counter-identity,
+.etername.sheet.actor.character .etern-counter-operations {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.etername.sheet.actor.character .etern-counter-identity > input {
+  flex: 1;
+}
+.etername.sheet.actor.character .etern-counter-limit {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: .8rem;
+  font-weight: 750;
+}
+.etername.sheet.actor.character .etern-counter-limit input {
+  width: 64px;
+  text-align: center;
+}
+.etername.sheet.actor.character .etern-counter-operations {
+  justify-content: flex-end;
+}
+.etername.sheet.actor.character .etern-counter-operations > button {
+  width: 33px;
+  padding: 4px;
+}
+.etername.sheet.actor.character .etern-counter-operations output {
+  min-width: 68px;
+  text-align: center;
+  font-family: var(--etern-font-title);
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: #443428;
+}
+.etername.sheet.actor.character .etern-panel-empty {
+  margin: 10px 2px;
+  color: #726454;
+  font-size: .86rem;
+}
+@media (max-width: 1050px) {
+  .etername.sheet.actor.character .etern-tracker-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 630px) {
+  .etername.sheet.actor.character .etern-bonus-line {
+    grid-template-columns: 22px minmax(60px, 1fr) minmax(90px, 1fr) 47px 32px;
+    gap: 4px;
+  }
+  .etername.sheet.actor.character .etern-panel-add span { display: none; }
+}

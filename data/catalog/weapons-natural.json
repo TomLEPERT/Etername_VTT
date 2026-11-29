@@ -1,0 +1,570 @@
+[
+  {
+    "name": "Main nue",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0,
+      "base": "unarmed",
+      "category": "natural",
+      "range": "melee",
+      "damage": "1d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "temporary"
+      ],
+      "tagDetails": "Temporaire",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Finesse",
+          "nameEn": "Finesse",
+          "description": "Les mains nues obtiennent le tag finesse.",
+          "descriptionEn": "Unarmed strikes gain the finesse tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Auto-défense",
+          "nameEn": "Self-Defense",
+          "description": "Vous obtenez un bonus de +2 en DEF quand vous combattez à main nue.",
+          "descriptionEn": "You gain a +2 DEF bonus while fighting unarmed.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "combat.def",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "Surpuissant",
+          "nameEn": "Overwhelming",
+          "description": "Désormais vous infligez FOR/2 d6 DM à main nue.",
+          "descriptionEn": "You now deal STR/2 d6 DM with unarmed strikes.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 0,
+        "pc": 0
+      },
+      "nameEn": "Unarmed"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.unarmed",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Croc",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0,
+      "base": "fang",
+      "category": "natural",
+      "range": "melee",
+      "damage": "4d6",
+      "damageType": "piercing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [],
+      "tagDetails": "",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Mortel",
+          "nameEn": "Deadly",
+          "description": "Quand vous effectuez une ATC avec vos crocs et que vous infligez au moins la moitié de sa ROB en DM, subit l’état saignement.",
+          "descriptionEn": "When you make a melee attack with your fangs and deal at least half the target’s ROB in damage, it suffers Bleeding.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Saisit",
+          "nameEn": "Grapple",
+          "description": "Cette compétence utilise une piste de progression de difficulté égale 3 + FOR/2. Lorsque vous effectuez une ATC avec des crocs et que vous infligez au moins la moitié de sa ROB en DM, vous pouvez choisir de bloquer la cible et lui infliger l’état immobilisé. À son tour, la créature peut utiliser une action pour effectuer un test de caractéristique FOR pour se libérer. S’il atteint l’objectif de la piste de progression il se libère.",
+          "descriptionEn": "This skill uses a progress track with difficulty 3 + STR/2. When you make a melee attack with your fangs and deal at least half the target’s ROB in damage, you may hold it and inflict Immobilized. On its turn, the creature may use an action to make a STR attribute test to break free. It escapes once the progress objective is reached.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Attaque naturelle",
+          "nameEn": "Natural Attack",
+          "description": "Quand vous effectuez une ATC avec une autre arme vous pouvez utiliser votre action de réaction, pour effectuer une attaque de morsure.",
+          "descriptionEn": "When you make a melee attack with another weapon, you may use your reaction to make a bite attack.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 0,
+        "pc": 0
+      },
+      "nameEn": "Fang"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.fang",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Griffe ou serre",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0,
+      "base": "claw_or_talon",
+      "category": "natural",
+      "range": "melee",
+      "damage": "FOR/2d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "finesse"
+      ],
+      "tagDetails": "Finesse",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Auto-défense",
+          "nameEn": "Self-Defense",
+          "description": "Vous obtenez un bonus de +2 en DEF quand vous combattez avec des griffes ou des serres.",
+          "descriptionEn": "You gain a +2 DEF bonus while fighting with claws or talons.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "combat.def",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "Tranchant",
+          "nameEn": "Sharp",
+          "description": "Quand vous effectuez une ATC avec des Griffes ou des serres sur une créature de chair sans armure, vous obtenez un bonus de +1 en PRC et +1d6 au DM.",
+          "descriptionEn": "When you make a melee attack with claws or talons against an unarmored flesh creature, you gain +1 to attack and +1d6 DM.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Mortel",
+          "nameEn": "Deadly",
+          "description": "Quand vous effectuez une ATC avec des Griffes ou des serres et que vous infligez au moins la moitié de sa ROB en DM, alors la créature subit l’état saignement.",
+          "descriptionEn": "When you attack in melee with claws or talons and deal at least half the target’s ROB in damage, it suffers Bleeding.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 0,
+        "pc": 0
+      },
+      "nameEn": "Claw or Talon"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.claw_or_talon",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Corne",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0,
+      "base": "horn",
+      "category": "natural",
+      "range": "melee",
+      "damage": "4d6",
+      "damageType": "piercing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [],
+      "tagDetails": "",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Attaque chargée",
+          "nameEn": "Charging Attack",
+          "description": "Si vous effectuez une ATC qui vous permet de vous déplacer. Avant la résolution de l’attaque, vous pouvez effectuer une ATC avec vos cornes en action gratuite. La cible subit l’état renversé.",
+          "descriptionEn": "When you make a melee attack that lets you move, you may make a free melee attack with your horns before resolving that attack. The target suffers Knocked Down.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Douleur",
+          "nameEn": "Pain",
+          "description": "Quand vous effectuez une ATC avec vos cornes et que vous infligez au moins la moitié de sa ROB en DM, alors la créature subit l'état douleur.",
+          "descriptionEn": "When you make a melee attack with your horns and deal at least half the target’s ROB in damage, the target suffers Pain.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Précise",
+          "nameEn": "Precise",
+          "description": "Vous obtenez un bonus de +2 en PRC avec une corne.",
+          "descriptionEn": "You gain a +2 bonus to melee attacks with horns.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 0,
+        "pc": 0
+      },
+      "nameEn": "Horn"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.horn",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Queue",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0,
+      "base": "tail",
+      "category": "natural",
+      "range": "melee",
+      "damage": "AGI/2d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "temporary"
+      ],
+      "tagDetails": "Temporaire",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Allonge",
+          "nameEn": "Reach",
+          "description": "Votre zone de contrôle augmente de 1.5 m quand vous combattez avec votre queue.",
+          "descriptionEn": "Your control zone increases by 1.5 m while fighting with your tail.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Finesse",
+          "nameEn": "Finesse",
+          "description": "Les queues obtiennent le tag finesse.",
+          "descriptionEn": "Tails gain the finesse tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Contre-attaque",
+          "nameEn": "Counterattack",
+          "description": "Quand une créature vous attaque, vous pouvez utiliser une action de réaction pour lui infliger une attaque d’opportunité avec votre queue.",
+          "descriptionEn": "When a creature attacks you, you may use your reaction to make an opportunity attack with your tail against it.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 0,
+        "pc": 0
+      },
+      "nameEn": "Tail"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.tail",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Dard",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0,
+      "base": "stinger",
+      "category": "natural",
+      "range": "melee",
+      "damage": "4d6",
+      "damageType": "piercing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [],
+      "tagDetails": "",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Auto-défense",
+          "nameEn": "Self-Defense",
+          "description": "Vous obtenez un bonus de +1 en DEF avec un dard.",
+          "descriptionEn": "You gain a +1 DEF bonus with a stinger.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "combat.def",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Contre-attaque",
+          "nameEn": "Counterattack",
+          "description": "Quand une créature vous attaque et obtient moins de réussite que votre AGI/2, vous pouvez utiliser une action de réaction pour lui infliger une attaque d’opportunité avec un dard.",
+          "descriptionEn": "When a creature attacks you and rolls fewer successes than your AGI/2, you may use your reaction to make an opportunity attack with your stinger.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Ponction",
+          "nameEn": "Puncture",
+          "description": "Lorsque vous effectuez une attaque avec votre dard et que vous infligez au moins la moitié de sa ROB en DM, alors la cible subir un malus de -1 en DEF cumulable 3 fois.",
+          "descriptionEn": "When you attack with your stinger and deal at least half the target’s ROB in damage, the target suffers a cumulative −1 DEF penalty, up to three times.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 0,
+        "pc": 0
+      },
+      "nameEn": "Stinger"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.stinger",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Tentacule",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0,
+      "base": "tentacle",
+      "category": "natural",
+      "range": "melee",
+      "damage": "FOR/2d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "temporary"
+      ],
+      "tagDetails": "Temporaire",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Auto-défense",
+          "nameEn": "Self-Defense",
+          "description": "Vous obtenez un bonus de +2 en DEF quand vous combattez avec des tentacules.",
+          "descriptionEn": "You gain a +2 DEF bonus while fighting with tentacles.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "combat.def",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "Finesse",
+          "nameEn": "Finesse",
+          "description": "Les tentacules obtiennent le tag finesse.",
+          "descriptionEn": "Tentacles gain the finesse tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Saisit",
+          "nameEn": "Grapple",
+          "description": "Cette compétence utilise une piste de progression de difficulté égale 3 + FOR/2. Lorsque vous effectuez une ATC avec une tentacule et que vous infligez au moins la moitié de sa ROB en DM, vous pouvez choisir de bloquer la cible et lui infliger l’état immobilisé. À son tour, la créature peut utiliser une action pour effectuer un test de caractéristique FOR pour se libérer. S’il atteint l’objectif de la piste de progression il se libère.",
+          "descriptionEn": "This skill uses a progress track with difficulty 3 + STR/2. When you make a melee attack with a tentacle and deal at least half the target’s ROB in damage, you may restrain it and inflict Immobilized. On its turn, the creature may use an action to make a STR attribute test to escape. It breaks free once the progress objective is reached.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 0,
+        "pc": 0
+      },
+      "nameEn": "Tentacle"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.tentacle",
+        "catalogRevision": 2
+      }
+    }
+  }
+]

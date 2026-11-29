@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Matériaux d’ingénierie — basique",
+    "type": "material",
+    "img": "systems/etername/assets/icons/equipment/engineering.svg",
+    "system": {
+      "description": "Pièces simples, brutes ou communes pour l’entretien et les réparations mineures.",
+      "quantity": 1,
+      "weight": 0,
+      "location": "backpack",
+      "category": "engineering",
+      "price": {
+        "pa": 15
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "engineering-materials.basique",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Matériaux d’ingénierie — intermédiaire",
+    "type": "material",
+    "img": "systems/etername/assets/icons/equipment/engineering.svg",
+    "system": {
+      "description": "Composants spécialisés ou raffinés utilisés pour les fonctions d’une invention et les gadgets.",
+      "quantity": 1,
+      "weight": 0,
+      "location": "backpack",
+      "category": "engineering",
+      "price": {
+        "po": 85
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "engineering-materials.intermediaire",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Matériaux d’ingénierie — complexe",
+    "type": "material",
+    "img": "systems/etername/assets/icons/equipment/engineering.svg",
+    "system": {
+      "description": "Pièces maîtresses rares nécessaires au noyau technologique d’une invention complète, parfois récupérables après destruction.",
+      "quantity": 1,
+      "weight": 0,
+      "location": "backpack",
+      "category": "engineering",
+      "price": {
+        "po": 800
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "engineering-materials.complexe",
+        "catalogRevision": 1
+      }
+    }
+  }
+]

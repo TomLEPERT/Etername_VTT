@@ -1,0 +1,75 @@
+{{#if techniqueUsage.isAttack}}
+<section class="sheet-card technique-damage-modifiers">
+  <div class="sheet-card-head"><h3>{{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.TITLE'}}</h3></div>
+  <p class="sheet-muted-copy">{{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.HELP'}}</p>
+  {{#unless techniqueDamageModifiers.hasActor}}
+    <p class="builder-validation-panel builder-validation-panel--warning">{{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.NO_ACTOR'}}</p>
+  {{/unless}}
+
+  {{#each techniqueDamageModifiers.entries as |entry|}}
+    <div class="technique-damage-modifiers__entry">
+      <div class="technique-damage-modifiers__header">
+        <strong>{{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.ENTRY'}} {{entry.displayIndex}}</strong>
+        <button type="button" class="sheet-action-button" data-action="technique-damage-remove" data-entry-index="{{entry.index}}" title="{{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.REMOVE'}}">
+          <i class="fas fa-trash" aria-hidden="true"></i> {{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.REMOVE'}}
+        </button>
+      </div>
+      <div class="sheet-fields-grid sheet-fields-grid--two">
+        <div class="form-group">
+          <label>{{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.TYPE'}}</label>
+          <select data-technique-damage-field="type" data-entry-index="{{entry.index}}">
+            {{#each entry.typeChoices as |choice|}}
+              <option value="{{choice.value}}" {{#if choice.selected}}selected{{/if}}>{{choice.label}}</option>
+            {{/each}}
+          </select>
+        </div>
+        {{#if entry.isAttribute}}
+          <div class="form-group">
+            <label>{{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.ATTRIBUTE'}}</label>
+            <select data-technique-damage-field="attributeKey" data-entry-index="{{entry.index}}">
+              {{#each entry.attributeChoices as |choice|}}
+                <option value="{{choice.value}}" {{#if choice.selected}}selected{{/if}}>{{choice.label}}</option>
+              {{/each}}
+            </select>
+          </div>
+        {{/if}}
+        {{#if entry.isWeapon}}
+          <div class="form-group">
+            <label>{{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.WEAPON'}}</label>
+            <select data-technique-damage-field="weaponId" data-entry-index="{{entry.index}}">
+              <option value="">{{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.CHOOSE_WEAPON'}}</option>
+              {{#each entry.weaponChoices as |choice|}}
+                <option value="{{choice.value}}" {{#if choice.selected}}selected{{/if}}>{{choice.label}}</option>
+              {{/each}}
+            </select>
+            {{#if entry.noWeapons}}
+              <p class="sheet-muted-copy">{{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.NO_WEAPONS'}}</p>
+            {{/if}}
+          </div>
+        {{/if}}
+        {{#if entry.isCustom}}
+          <div class="form-group">
+            <label>{{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.DICE'}}</label>
+            <div class="technique-damage-modifiers__dice">
+              <input type="number" min="0" step="1" value="{{entry.dice}}" data-technique-damage-field="dice" data-entry-index="{{entry.index}}" />
+              <strong>d6</strong>
+            </div>
+          </div>
+        {{/if}}
+      </div>
+      <p class="sheet-muted-copy">
+        {{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.CONTRIBUTION'}} : +{{entry.resolvedDice}}d6
+        {{#if entry.missing}}— {{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.UNAVAILABLE'}}{{/if}}
+      </p>
+    </div>
+  {{/each}}
+
+  <button type="button" class="sheet-action-button technique-damage-modifiers__add" data-action="technique-damage-add">
+    <i class="fas fa-plus" aria-hidden="true"></i> {{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.ADD'}}
+  </button>
+  <div class="technique-damage-modifiers__total">
+    <span>{{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.BASE'}} : {{techniqueDamageModifiers.baseDamage}}</span>
+    <strong>{{localize 'ETERN.TECHNIQUE.DAMAGE_MODIFIERS.TOTAL'}} : {{techniqueDamageModifiers.totalDice}}d6</strong>
+  </div>
+</section>
+{{/if}}

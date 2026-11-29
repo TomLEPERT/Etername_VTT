@@ -1,0 +1,2785 @@
+[
+  {
+    "name": "Main nue / Unarmed",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Les mains nues obtiennent le tag finesse.\n\nUnarmed strikes gain the finesse tag.",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "unarmed",
+      "category": "natural",
+      "range": "melee",
+      "damage": "1d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "temporary"
+      ],
+      "skills": [
+        {
+          "name": "Finesse",
+          "description": "Les mains nues obtiennent le tag finesse.\n\nUnarmed strikes gain the finesse tag.",
+          "learned": false
+        },
+        {
+          "name": "Auto-défense / Self-Defense",
+          "description": "Vous obtenez un bonus de +2 en DEF quand vous combattez à main nue.\n\nYou gain a +2 DEF bonus while fighting unarmed.",
+          "learned": false
+        },
+        {
+          "name": "Surpuissant / Overwhelming",
+          "description": "Désormais vous infligez FOR/2 d6 DM à main nue.\n\nYou now deal STR/2 d6 DM with unarmed strikes.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.unarmed",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Croc / Fang",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Quand vous effectuez une ATC avec vos crocs et que vous infligez au moins la moitié de sa ROB en DM, alors la créature doit effectuer un test de Résistance (ROB) ou subir l’état saignement.\n\nWhen you make a melee attack with your fangs and deal at least half the target's ROB in DM, the creature must make a Resistance check (ROB) or suffer bleeding.",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "fang",
+      "category": "natural",
+      "range": "melee",
+      "damage": "4d6",
+      "damageType": "piercing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [],
+      "skills": [
+        {
+          "name": "Mortel / Deadly",
+          "description": "Quand vous effectuez une ATC avec vos crocs et que vous infligez au moins la moitié de sa ROB en DM, alors la créature doit effectuer un test de Résistance (ROB) ou subir l’état saignement.\n\nWhen you make a melee attack with your fangs and deal at least half the target's ROB in DM, the creature must make a Resistance check (ROB) or suffer bleeding.",
+          "learned": false
+        },
+        {
+          "name": "Saisit / Grapple",
+          "description": "Cette compétence utilise une piste de progression de difficulté égale aux DM infligé par l’attaque. Lorsque vous effectuez une ATC avec vos crocs et que vous infligez au moins 2 DM, vous pouvez choisir de bloquer la cible dans votre mâchoire et lui infliger l’état immobilisé. À son tour, la créature peut utiliser une action pour effectuer un test de caractéristique FOR pour se libérer. S’il atteint l’objectif de la piste de progression il se libère.\n\nThis skill uses a progress track with a difficulty equal to the DM dealt by the attack. When you make a melee attack with your fangs and deal at least 2 DM, you may choose to lock the target in your jaws and inflict the immobilized state. On its turn, the creature may use an action to make a STR check to free itself. If it reaches the track objective, it breaks free.",
+          "learned": false
+        },
+        {
+          "name": "Attaque naturelle / Natural Attack",
+          "description": "Quand vous effectuez une ATC avec une autre arme vous pouvez utiliser votre action de réaction, pour effectuer une attaque de morsure.\n\nWhen you make a melee attack with another weapon, you may use your reaction to make a bite attack.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.fang",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Griffe ou serre / Claw or Talon",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous obtenez un bonus de +2 en DEF quand vous combattez avec des griffes ou des serres.\n\nYou gain a +2 DEF bonus while fighting with claws or talons.",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "claw_or_talon",
+      "category": "natural",
+      "range": "melee",
+      "damage": "HAB/2 d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "finesse"
+      ],
+      "skills": [
+        {
+          "name": "Auto-défense / Self-Defense",
+          "description": "Vous obtenez un bonus de +2 en DEF quand vous combattez avec des griffes ou des serres.\n\nYou gain a +2 DEF bonus while fighting with claws or talons.",
+          "learned": false
+        },
+        {
+          "name": "Tranchant / Sharp",
+          "description": "Quand vous effectuez une ATC avec des Griffes ou des serres sur une créature de chair sans armure, vous obtenez un bonus de +1 en attaque et +1d6 au DM.\n\nWhen you make a melee attack with claws or talons against an unarmored flesh creature, you gain +1 to attack and +1d6 DM.",
+          "learned": false
+        },
+        {
+          "name": "Mortel / Deadly",
+          "description": "Quand vous effectuez une ATC avec des Griffes ou des serres et que vous infligez au moins la moitié de sa ROB en DM, alors la créature doit effectuer un test de Résistance (ROB) ou subir l’état saignement.\n\nWhen you make a melee attack with claws or talons and deal at least half the target's ROB in DM, the creature must make a Resistance check (ROB) or suffer bleeding.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.claw_or_talon",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Corne / Horn",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Si vous effectuez une ATC qui vous permet de vous déplacer. Avant la résolution de l’attaque, vous pouvez effectuer une ATC avec vos cornes en action gratuite. La cible doit effectuer un test de Résistance (FOR) ou subir l’état renversé.\n\nIf you make a melee attack that lets you move, you may make a melee attack with your horns as a free action before resolving that attack. The target must make a Resistance check (STR) or suffer the prone state.",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "horn",
+      "category": "natural",
+      "range": "melee",
+      "damage": "4d6",
+      "damageType": "piercing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [],
+      "skills": [
+        {
+          "name": "Attaque chargée / Charging Attack",
+          "description": "Si vous effectuez une ATC qui vous permet de vous déplacer. Avant la résolution de l’attaque, vous pouvez effectuer une ATC avec vos cornes en action gratuite. La cible doit effectuer un test de Résistance (FOR) ou subir l’état renversé.\n\nIf you make a melee attack that lets you move, you may make a melee attack with your horns as a free action before resolving that attack. The target must make a Resistance check (STR) or suffer the prone state.",
+          "learned": false
+        },
+        {
+          "name": "Douleur / Pain",
+          "description": "Quand vous effectuez une ATC avec vos cornes et que vous infligez au moins la moitié de sa ROB en DM, alors la créature doit effectuer un test de Résistance (ROB) ou subir l'état douleur.\n\nWhen you make a melee attack with your horns and deal at least half the target's ROB in DM, the creature must make a Resistance check (ROB) or suffer the pain state.",
+          "learned": false
+        },
+        {
+          "name": "Précise / Precise",
+          "description": "Vous obtenez un bonus de +2 en ATC avec une corne.\n\nYou gain a +2 bonus to melee attacks with horns.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.horn",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Queue / Tail",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Votre zone de contrôle augmente de 1.5 m quand vous combattez avec votre queue.\n\nYour control zone increases by 1.5 m while fighting with your tail.",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "tail",
+      "category": "natural",
+      "range": "melee",
+      "damage": "AGI/2 d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "temporary"
+      ],
+      "skills": [
+        {
+          "name": "Allonge / Reach",
+          "description": "Votre zone de contrôle augmente de 1.5 m quand vous combattez avec votre queue.\n\nYour control zone increases by 1.5 m while fighting with your tail.",
+          "learned": false
+        },
+        {
+          "name": "Finesse",
+          "description": "Les queues obtiennent le tag finesse.\n\nTails gain the finesse tag.",
+          "learned": false
+        },
+        {
+          "name": "Contre-attaque / Counterattack",
+          "description": "Quand une créature vous attaque, vous pouvez utiliser une action de réaction pour lui infliger une attaque d’opportunité avec votre queue.\n\nWhen a creature attacks you, you may use your reaction to make an opportunity attack with your tail against it.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.tail",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Dard / Stinger",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous obtenez un bonus de +1 en DEF avec un dard.\n\nYou gain a +1 DEF bonus with a stinger.",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "stinger",
+      "category": "natural",
+      "range": "melee",
+      "damage": "4d6",
+      "damageType": "piercing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [],
+      "skills": [
+        {
+          "name": "Auto-défense / Self-Defense",
+          "description": "Vous obtenez un bonus de +1 en DEF avec un dard.\n\nYou gain a +1 DEF bonus with a stinger.",
+          "learned": false
+        },
+        {
+          "name": "Contre-attaque / Counterattack",
+          "description": "Quand une créature obtient un échec supérieur sur une attaque contre vous, vous pouvez utiliser une action de réaction pour lui infliger une attaque d’opportunité avec un dard.\n\nWhen a creature gets a major failure on an attack against you, you may use your reaction to make an opportunity attack with a stinger against it.",
+          "learned": false
+        },
+        {
+          "name": "Ponction / Puncture",
+          "description": "Lorsque vous effectuez une attaque avec votre dard et que vous infligez au moins la moitié de sa ROB en DM, alors la cible doit effectuer un test de Résistance (ROB) ou subir un malus de -1 en DEF cumulable 3 fois.\n\nWhen you attack with your stinger and deal at least half the target's ROB in DM, the target must make a Resistance check (ROB) or suffer a cumulative -1 DEF penalty, up to 3 times.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.stinger",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Tentacule / Tentacle",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous obtenez un bonus de +2 en DEF quand vous combattez avec des tentacules.\n\nYou gain a +2 DEF bonus while fighting with tentacles.",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "tentacle",
+      "category": "natural",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "temporary"
+      ],
+      "skills": [
+        {
+          "name": "Auto-défense / Self-Defense",
+          "description": "Vous obtenez un bonus de +2 en DEF quand vous combattez avec des tentacules.\n\nYou gain a +2 DEF bonus while fighting with tentacles.",
+          "learned": false
+        },
+        {
+          "name": "Finesse",
+          "description": "Les tentacules obtiennent le tag finesse.\n\nTentacles gain the finesse tag.",
+          "learned": false
+        },
+        {
+          "name": "Saisit / Grapple",
+          "description": "Cette compétence utilise une piste de progression de difficulté égale aux DM infligé par l’attaque. Lorsque vous effectuez une ATC avec vos crocs et que vous infligez au moins 2 DM, vous pouvez choisir de bloquer la cible dans votre mâchoire et lui infliger l’état immobilisé. À son tour, la créature peut utiliser une action pour effectuer un test de caractéristique FOR pour se libérer. S’il atteint l’objectif de la piste de progression il se libère.\n\nThis skill uses a progress track with a difficulty equal to the DM dealt by the attack. When you make a melee attack with your tentacles and deal at least 2 DM, you may choose to hold the target and inflict the immobilized state. On its turn, the creature may use an action to make a STR check to free itself. If it reaches the track objective, it breaks free.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.tentacle",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Dague / Dagger",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Votre sauvegarde de parade est améliorée de 1 quand vous maniez une dague.\n\nYour parry save is improved by 1 while you wield a dagger.",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "dagger",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "3d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "finesse",
+        "short",
+        "light"
+      ],
+      "skills": [
+        {
+          "name": "Parade / Parry",
+          "description": "Votre sauvegarde de parade est améliorée de 1 quand vous maniez une dague.\n\nYour parry save is improved by 1 while you wield a dagger.",
+          "learned": false
+        },
+        {
+          "name": "Allonge / Reach",
+          "description": "Les dagues perdent le tag Courte.\n\nDaggers lose the Short tag.",
+          "learned": false
+        },
+        {
+          "name": "Sournoise / Sneaky",
+          "description": "Quand vous effectuez une attaque surprise avec une dague, les DM deviennent Sans limite.\n\nWhen you make a surprise attack with a dagger, the DM become Unlimited.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.dagger",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Épée courte / Short Sword",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous obtenez un bonus de +2 en attaque avec une épée courte si vous êtes équipé d’un bouclier.\n\nYou gain a +2 attack bonus with a shortsword if you are equipped with a shield.",
+      "equipped": false,
+      "weight": 1,
+      "base": "short_sword",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "light"
+      ],
+      "skills": [
+        {
+          "name": "Bouclier / Shield",
+          "description": "Vous obtenez un bonus de +2 en attaque avec une épée courte si vous êtes équipé d’un bouclier.\n\nYou gain a +2 attack bonus with a shortsword if you are equipped with a shield.",
+          "learned": false
+        },
+        {
+          "name": "Ambidextre / Ambidextrous",
+          "description": "Vous n’avez plus de malus pour effectuer une attaque ambidextre avec une épée courte.\n\nYou no longer take a penalty for making an off-hand attack with a shortsword.",
+          "learned": false
+        },
+        {
+          "name": "Finesse",
+          "description": "Les épées courtes obtiennent le tag Finesse.\n\nShortswords gain the Finesse tag.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.short_sword",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Épée longue / Longsword",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Quand vous effectuez une ATC avec une épée longue sur une créature de chair sans armure, vous obtenez un bonus de +1 en attaque et +1d6 au DM.\n\nWhen you make a melee attack with a longsword against an unarmored flesh creature, you gain +1 to attack and +1d6 DM.",
+      "equipped": false,
+      "weight": 2,
+      "base": "longsword",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "versatile",
+        "heavy",
+        "reach"
+      ],
+      "skills": [
+        {
+          "name": "Tranchant / Sharp",
+          "description": "Quand vous effectuez une ATC avec une épée longue sur une créature de chair sans armure, vous obtenez un bonus de +1 en attaque et +1d6 au DM.\n\nWhen you make a melee attack with a longsword against an unarmored flesh creature, you gain +1 to attack and +1d6 DM.",
+          "learned": false
+        },
+        {
+          "name": "Estoque / Thrust",
+          "description": "Vous obtenez un bonus de +3 en ATC avec une épée longue.\n\nYou gain a +3 bonus to melee attacks with a longsword.",
+          "learned": false
+        },
+        {
+          "name": "Guidance",
+          "description": "Quand vous effectuez une ATC avec une épée longue, vous pouvez utiliser votre action de réaction après avoir pris connaissance du résultat pour relancer 2 dés.\n\nWhen you make a melee attack with a longsword, you may use your reaction after seeing the result to reroll 2 dice.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.longsword",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Épée bâtarde / Bastard Sword",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous obtenez un bonus de +1d6 au DM avec une épée bâtarde si vous êtes équipé d’un bouclier\n\nYou gain +1d6 DM with a bastard sword if you are equipped with a shield.",
+      "equipped": false,
+      "weight": 2,
+      "base": "bastard_sword",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "versatile",
+        "heavy"
+      ],
+      "skills": [
+        {
+          "name": "Bouclier / Shield",
+          "description": "Vous obtenez un bonus de +1d6 au DM avec une épée bâtarde si vous êtes équipé d’un bouclier\n\nYou gain +1d6 DM with a bastard sword if you are equipped with a shield.",
+          "learned": false
+        },
+        {
+          "name": "Puissante / Powerful",
+          "description": "Les épées bâtardes obtiennent le tag Puissante.\n\nBastard swords gain the Powerful tag.",
+          "learned": false
+        },
+        {
+          "name": "Pénétration / Penetration",
+          "description": "Vous obtenez un bonus de +1d6 DM quand vous effectuez une ATC à deux mains sur une créature armurée.\n\nYou gain +1d6 DM when making a two-handed melee attack against an armored creature.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.bastard_sword",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Claymore",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Avec une claymore, vous pouvez effectuer une ATC avec un désavantage pour frapper une créature supplémentaire dans votre zone de contrôle.\n\nWith a claymore, you may make a melee attack with disadvantage to strike an additional creature in your control zone.",
+      "equipped": false,
+      "weight": 2,
+      "base": "claymore",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "reach"
+      ],
+      "skills": [
+        {
+          "name": "Frappe multiple / Multi-Strike",
+          "description": "Avec une claymore, vous pouvez effectuer une ATC avec un désavantage pour frapper une créature supplémentaire dans votre zone de contrôle.\n\nWith a claymore, you may make a melee attack with disadvantage to strike an additional creature in your control zone.",
+          "learned": false
+        },
+        {
+          "name": "Pénétration / Penetration",
+          "description": "Vous obtenez un bonus de +1d6 DM quand vous effectuez un ATC sur une créature armurée avec une claymore.\n\nYou gain +1d6 DM when you make a melee attack against an armored creature with a claymore.",
+          "learned": false
+        },
+        {
+          "name": "Surpuissant / Overwhelming",
+          "description": "Désormais vous infligez FOR d6 DM avec une claymore.\n\nYou now deal STR d6 DM with a claymore.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.claymore",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Masse d’arme / Mace",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Les masses d’armes obtiennent le tag Temporaire.\n\nMaces gain the Temporary tag.",
+      "equipped": false,
+      "weight": 1,
+      "base": "mace",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "heavy",
+        "powerful",
+        "temporary"
+      ],
+      "skills": [
+        {
+          "name": "Temporaire / Temporary",
+          "description": "Les masses d’armes obtiennent le tag Temporaire.\n\nMaces gain the Temporary tag.",
+          "learned": false
+        },
+        {
+          "name": "Briser / Break",
+          "description": "Quand vous effectuez une ATC sur une créature armurée avec une masse d’arme et que vous infligez au moins la moitié de la valeur de DEF de l’armure en DM, la créature subit un malus de -2 en DEF non cumulable jusqu'à la fin du combat.\n\nWhen you make a melee attack against an armored creature with a mace and deal at least half the armor's DEF value in DM, the creature suffers a non-stacking -2 DEF penalty until the end of the fight.",
+          "learned": false
+        },
+        {
+          "name": "Blessure grave / Grievous Wound",
+          "description": "Quand vous effectuez une ATC sur une créature non armurée avec une masse d’arme et que vous infligez au moins la moitié de sa ROB en DM, alors la créature doit effectuer un test de Résistance (ROB) ou subir l’état blessure grave.\n\nWhen you make a melee attack against an unarmored creature with a mace and deal at least half its ROB in DM, the creature must make a Resistance check (ROB) or suffer the grievous wound state.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.mace",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Hache d’arme / Battle Axe",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous pouvez lancer la hache d’arme (ATD) à 6m.\n\nYou can throw a battleaxe as a ranged attack up to 6 m.",
+      "equipped": false,
+      "weight": 2,
+      "base": "battle_axe",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "heavy"
+      ],
+      "skills": [
+        {
+          "name": "Lancer / Throw",
+          "description": "Vous pouvez lancer la hache d’arme (ATD) à 6m.\n\nYou can throw a battleaxe as a ranged attack up to 6 m.",
+          "learned": false
+        },
+        {
+          "name": "Légère / Light",
+          "description": "Les haches d’arme perdent le tag Lourde pour être remplacé par léger.\n\nBattleaxes lose the Heavy tag and gain the Light tag instead.",
+          "learned": false
+        },
+        {
+          "name": "Tranchant / Sharp",
+          "description": "Quand vous effectuez une ATC avec une hache d’arme sur une créature de chair sans armure, vous obtenez un bonus de +1 en attaque et +1d6 au DM.\n\nWhen you make a melee attack with a battleaxe against an unarmored flesh creature, you gain +1 to attack and +1d6 DM.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.battle_axe",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Marteau de guerre / Warhammer",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Quand vous effectuez une ATC sur une créature armurée avec un marteau de guerre et que vous infligez au moins la moitié de la valeur de DEF de l’armure en DM, la créature subit un malus de -3 en DEF non cumulable jusqu'à la fin du combat.\n\nWhen you make a melee attack against an armored creature with a warhammer and deal at least half the armor's DEF value in DM, the creature suffers a non-stacking -3 DEF penalty until the end of the fight.",
+      "equipped": false,
+      "weight": 2,
+      "base": "warhammer",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "heavy",
+        "powerful"
+      ],
+      "skills": [
+        {
+          "name": "Briser / Break",
+          "description": "Quand vous effectuez une ATC sur une créature armurée avec un marteau de guerre et que vous infligez au moins la moitié de la valeur de DEF de l’armure en DM, la créature subit un malus de -3 en DEF non cumulable jusqu'à la fin du combat.\n\nWhen you make a melee attack against an armored creature with a warhammer and deal at least half the armor's DEF value in DM, the creature suffers a non-stacking -3 DEF penalty until the end of the fight.",
+          "learned": false
+        },
+        {
+          "name": "Surpuissant / Overwhelming",
+          "description": "Désormais vous infligez FOR d6 DM avec un marteau de guerre.\n\nYou now deal STR d6 DM with a warhammer.",
+          "learned": false
+        },
+        {
+          "name": "Blessure grave / Grievous Wound",
+          "description": "Quand vous effectuez une ATC sur une créature non armurée avec un marteau de guerre et que vous infligez au moins la moitié de sa ROB en DM, alors la créature doit effectuer un test de Résistance (ROB) ou subir l’état blessure grave.\n\nWhen you make a melee attack against an unarmored creature with a warhammer and deal at least half its ROB in DM, the creature must make a Resistance check (ROB) or suffer the grievous wound state.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.warhammer",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Rapière / Rapier",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous infligez 2d6 DM supplémentaire avec une rapière.\n\nYou deal an extra 2d6 DM with a rapier.",
+      "equipped": false,
+      "weight": 1,
+      "base": "rapier",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "HAB/2",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "finesse",
+        "light"
+      ],
+      "skills": [
+        {
+          "name": "Précise / Precise",
+          "description": "Vous infligez 2d6 DM supplémentaire avec une rapière.\n\nYou deal an extra 2d6 DM with a rapier.",
+          "learned": false
+        },
+        {
+          "name": "Affûté / Keen",
+          "description": "Quand vous effectuez une ATC avec une rapière, les 6 infligent 2 DM au lieu d’un.\n\nWhen you make a melee attack with a rapier, 6s deal 2 DM instead of 1.",
+          "learned": false
+        },
+        {
+          "name": "Arme de Duel / Dueling Weapon",
+          "description": "Vous obtenez un bonus de +2 en DEF contre les ATC quand vous êtes équipé d’une rapière.\n\nYou gain a +2 DEF bonus against melee attacks while equipped with a rapier.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.rapier",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Hache de guerre / Great Axe",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Quand vous effectuez une ATC avec une hache de guerre sur une créature de chair sans armure, vous obtenez un bonus de +1 en attaque et +1d6 au DM.\n\nWhen you make a melee attack with a war axe against an unarmored flesh creature, you gain +1 to attack and +1d6 DM.",
+      "equipped": false,
+      "weight": 2,
+      "base": "great_axe",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "heavy",
+        "reach"
+      ],
+      "skills": [
+        {
+          "name": "Tranchant / Sharp",
+          "description": "Quand vous effectuez une ATC avec une hache de guerre sur une créature de chair sans armure, vous obtenez un bonus de +1 en attaque et +1d6 au DM.\n\nWhen you make a melee attack with a war axe against an unarmored flesh creature, you gain +1 to attack and +1d6 DM.",
+          "learned": false
+        },
+        {
+          "name": "Mortel / Deadly",
+          "description": "Quand vous effectuez une ATC avec une hache de guerre et que vous infligez au moins la moitié de sa ROB en DM, alors la créature doit effectuer un test de Résistance (ROB) ou subir l’état saignement.\n\nWhen you make a melee attack with a war axe and deal at least half the target's ROB in DM, the creature must make a Resistance check (ROB) or suffer bleeding.",
+          "learned": false
+        },
+        {
+          "name": "Surpuissant / Overwhelming",
+          "description": "Désormais vous infligez FOR d6 DM avec une hache de guerre.\n\nYou now deal STR d6 DM with a war axe.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.great_axe",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Lance / Spear",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Les lances obtiennent le tag Monture.\n\nSpears gain the Mount tag.",
+      "equipped": false,
+      "weight": 2,
+      "base": "spear",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "3d6",
+      "damageType": "piercing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "heavy",
+        "reach"
+      ],
+      "skills": [
+        {
+          "name": "Monture / Mount",
+          "description": "Les lances obtiennent le tag Monture.\n\nSpears gain the Mount tag.",
+          "learned": false
+        },
+        {
+          "name": "Lancé / Thrown",
+          "description": "Vous pouvez lancer la lance (ATD) à 18m.\n\nYou can throw a spear as a ranged attack up to 18 m.",
+          "learned": false
+        },
+        {
+          "name": "Épieux / Spearwall",
+          "description": "Les lances que vous maniés obtiennent le tag Polyvalent (2d6)\n\nThe spears you wield gain the Versatile (2d6) tag.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.spear",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Fouet / Whip",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Quand vous effectuez une ATC avec un fouet et que vous infligez au moins la moitié de son HAB en DM, alors vous pouvez effectuer un test en opposition (FOR vs FOR) pour désarmer votre cible. Dans ce cas, vous ne lui infligez aucun DM.\n\nWhen you make a melee attack with a whip and deal at least half the target's HAB in DM, you may make an opposed check (STR vs STR) to disarm your target. If you do, you deal no DM.",
+      "equipped": false,
+      "weight": 1,
+      "base": "whip",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range"
+      ],
+      "skills": [
+        {
+          "name": "Désarmer / Disarm",
+          "description": "Quand vous effectuez une ATC avec un fouet et que vous infligez au moins la moitié de son HAB en DM, alors vous pouvez effectuer un test en opposition (FOR vs FOR) pour désarmer votre cible. Dans ce cas, vous ne lui infligez aucun DM.\n\nWhen you make a melee attack with a whip and deal at least half the target's HAB in DM, you may make an opposed check (STR vs STR) to disarm your target. If you do, you deal no DM.",
+          "learned": false
+        },
+        {
+          "name": "Finesse",
+          "description": "Les fouets obtiennent le tag finesse.\n\nWhips gain the finesse tag.",
+          "learned": false
+        },
+        {
+          "name": "Douleur / Pain",
+          "description": "Quand vous effectuez une ATC avec un fouet et que vous infligez au moins la moitié de sa ROB en DM, alors la créature doit effectuer un test de Résistance (ROB) ou subir l'état douleur.\n\nWhen you make a melee attack with a whip and deal at least half the target's ROB in DM, the creature must make a Resistance check (ROB) or suffer the pain state.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.whip",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Katana",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Les katanas obtiennent le tag finesse.\n\nKatanas gain the finesse tag.",
+      "equipped": false,
+      "weight": 2,
+      "base": "katana",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "5d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands"
+      ],
+      "skills": [
+        {
+          "name": "Finesse",
+          "description": "Les katanas obtiennent le tag finesse.\n\nKatanas gain the finesse tag.",
+          "learned": false
+        },
+        {
+          "name": "Surpuissant / Overwhelming",
+          "description": "Vous obtenez un bonus de FOR/2 DM avec un katanas.\n\nYou gain a STR/2 DM bonus with a katana.",
+          "learned": false
+        },
+        {
+          "name": "Affûté / Keen",
+          "description": "Quand vous effectuez une ATC avec un katanas et que vous obtenez une réussite critique, vous ajoutez 2 réussites au DM.\n\nWhen you make a melee attack with a katana and score a critical success, you add 2 successes to the DM.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.katana",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Chakram",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Les chakram obtiennent le tag boomerang.\n\nChakrams gain the boomerang tag.",
+      "equipped": false,
+      "weight": 1,
+      "base": "chakram",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "slashing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "light",
+        "finesse",
+        "throw"
+      ],
+      "skills": [
+        {
+          "name": "Boomerang",
+          "description": "Les chakram obtiennent le tag boomerang.\n\nChakrams gain the boomerang tag.",
+          "learned": false
+        },
+        {
+          "name": "Ricochet",
+          "description": "Quand vous effectuez une ATD avec un chakram, l’arme peut ricocher sur une autre créature à 3m de la cible.\n\nWhen you make a ranged attack with a chakram, the weapon may ricochet to another creature within 3 m of the target.",
+          "learned": false
+        },
+        {
+          "name": "Mortel / Deadly",
+          "description": "Quand vous effectuez une ATC ou ATD) avec un chakram et que vous infligez au moins la moitié de sa ROB en DM, alors la créature doit effectuer un test de Résistance (ROB) ou subir l’état saignement.\n\nWhen you make a melee or ranged attack with a chakram and deal at least half the target's ROB in DM, the creature must make a Resistance check (ROB) or suffer bleeding.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.chakram",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Hallebarde / Halberd",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Quand vous maniez une hallebarde, votre zone de contrôle augmente de 1.5m.\n\nWhile wielding a halberd, your control zone increases by 1.5 m.",
+      "equipped": false,
+      "weight": 2,
+      "base": "halberd",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "reach"
+      ],
+      "skills": [
+        {
+          "name": "Allonge / Reach",
+          "description": "Quand vous maniez une hallebarde, votre zone de contrôle augmente de 1.5m.\n\nWhile wielding a halberd, your control zone increases by 1.5 m.",
+          "learned": false
+        },
+        {
+          "name": "Anti-cavalerie / Anti-Cavalry",
+          "description": "Quand vous effectuez une ATC, les créatures montées doivent effectuer un test de Résistance (ROB) ou subir l’état Renversé.\n\nWhen you make a melee attack, mounted creatures must make a Resistance check (ROB) or suffer the prone state.",
+          "learned": false
+        },
+        {
+          "name": "Surpuissant / Overwhelming",
+          "description": "Désormais vous infligez FOR d6 DM avec une hallebarde.\n\nYou now deal STR d6 DM with a halberd.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.halberd",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Faux / Scythe",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous pouvez effectuer une ATC avec un désavantage pour frapper une créature supplémentaire dans votre zone de contrôle.\n\nYou may make a melee attack with disadvantage to strike an additional creature in your control zone.",
+      "equipped": false,
+      "weight": 2,
+      "base": "scythe",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "slashing",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands"
+      ],
+      "skills": [
+        {
+          "name": "Frappe multiple / Multi-Strike",
+          "description": "Vous pouvez effectuer une ATC avec un désavantage pour frapper une créature supplémentaire dans votre zone de contrôle.\n\nYou may make a melee attack with disadvantage to strike an additional creature in your control zone.",
+          "learned": false
+        },
+        {
+          "name": "Monture / Mount",
+          "description": "Les faux obtiennent le tag monture.\n\nScythes gain the mount tag.",
+          "learned": false
+        },
+        {
+          "name": "Retour / Return",
+          "description": "Quand vous effectuez une ATC avec une faux, vous pouvez relancer jusqu'à 3 dés.\n\nWhen you make a melee attack with a scythe, you may reroll up to 3 dice.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.scythe",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Couteau de lancer / Throwing Knife",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Désormais les couteaux de lancer inflige HAB/2 DM.\n\nThrowing knives now deal DEX/2 DM.",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "throwing_knife",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "3d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "finesse",
+        "throw"
+      ],
+      "skills": [
+        {
+          "name": "Précise / Precise",
+          "description": "Désormais les couteaux de lancer inflige HAB/2 DM.\n\nThrowing knives now deal DEX/2 DM.",
+          "learned": false
+        },
+        {
+          "name": "Grand Lancer / Long Throw",
+          "description": "La portée de lancer est de 12m.\n\nThrowing range becomes 12 m.",
+          "learned": false
+        },
+        {
+          "name": "Précision chirurgicale / Surgical Precision",
+          "description": "Quand vous effectuez une ATD avec des couteaux de lancer, vous obtenez un bonus de +2 en ATD.\n\nWhen you make a ranged attack with throwing knives, you gain a +2 bonus to ranged attacks.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.throwing_knife",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Aiguilles / Needles",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Si l’aiguille est empoisonnée, la cible subit un désavantage pour résister au poison.\n\nIf the needle is poisoned, the target suffers disadvantage to resist the poison.",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "needles",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "1d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "finesse",
+        "throw",
+        "concealed"
+      ],
+      "skills": [
+        {
+          "name": "Injection",
+          "description": "Si l’aiguille est empoisonnée, la cible subit un désavantage pour résister au poison.\n\nIf the needle is poisoned, the target suffers disadvantage to resist the poison.",
+          "learned": false
+        },
+        {
+          "name": "Sournoise / Sneaky",
+          "description": "Quand vous effectuez une attaque surprise avec une dague, les DM deviennent Sans limite.\n\nWhen you make a surprise attack with a needle, the DM become Unlimited.",
+          "learned": false
+        },
+        {
+          "name": "Précision chirurgicale / Surgical Precision",
+          "description": "Quand vous effectuez une ATD avec des couteaux de lancer, vous obtenez un bonus de +6 en ATD.\n\nWhen you make a ranged attack with needles, you gain a +6 bonus to ranged attacks.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.needles",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Faucille et chaîne / Chain Sickle",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Quand vous effectuez une ATC avec la lame et que vous infligez au moins la moitié de sa ROB en DM, alors la créature doit effectuer un test de Résistance (ROB) ou subir l’état saignement.\n\nWhen you make a melee attack with the blade and deal at least half the target's ROB in DM, the creature must make a Resistance check (ROB) or suffer bleeding.",
+      "equipped": false,
+      "weight": 1,
+      "base": "chain_sickle",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "HAB/2 d6",
+      "damageType": "slashing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "finesse",
+        "range"
+      ],
+      "skills": [
+        {
+          "name": "Mortel / Deadly",
+          "description": "Quand vous effectuez une ATC avec la lame et que vous infligez au moins la moitié de sa ROB en DM, alors la créature doit effectuer un test de Résistance (ROB) ou subir l’état saignement.\n\nWhen you make a melee attack with the blade and deal at least half the target's ROB in DM, the creature must make a Resistance check (ROB) or suffer bleeding.",
+          "learned": false
+        },
+        {
+          "name": "Emprise / Grip",
+          "description": "Au lieu d’attaquer, vous pouvez choisir d’effectuer un test en opposition (HAB vs FOR), en cas de réussite, vous pouvez tirer la cible a votre contact et/ou la renversé ou la désarmer.\n\nInstead of attacking, you may make an opposed check (DEX vs STR). On a success, you may pull the target into contact with you and/or knock it prone or disarm it.",
+          "learned": false
+        },
+        {
+          "name": "Arme de parade / Parrying Weapon",
+          "description": "Votre sauvegarde de parade est améliorée de 2 tant que vous maniez cette arme.\n\nYour parry save is improved by 2 while you wield this weapon.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.chain_sickle",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Sceptre / Scepter",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous obtenez un bonus de 1 dé supplémentaire quand vous effectuez une Frappe non léthal avec un boomerang.\n\nYou gain 1 extra die when you make a non-lethal strike with a scepter.",
+      "equipped": false,
+      "weight": 1,
+      "base": "scepter",
+      "category": "sidearm",
+      "range": "melee",
+      "damage": "3d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "heavy",
+        "temporary"
+      ],
+      "skills": [
+        {
+          "name": "Assommeur / Stunner",
+          "description": "Vous obtenez un bonus de 1 dé supplémentaire quand vous effectuez une Frappe non léthal avec un boomerang.\n\nYou gain 1 extra die when you make a non-lethal strike with a scepter.",
+          "learned": false
+        },
+        {
+          "name": "Catalyseur / Catalyst",
+          "description": "Vous obtenez 1 de puissance pour lancer un sort avec un sceptre.\n\nYou gain 1 power when casting a spell with a scepter.",
+          "learned": false
+        },
+        {
+          "name": "Bénédiction / Blessing",
+          "description": "Augmente de 1 la valeur de vos soin magique avec un sceptre.\n\nIncrease your magical healing value by 1 while using a scepter.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.scepter",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Bâton / Staff",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Les bâtons que vous maniés obtiennent le tag polyvalent (2d6)\n\nThe staves you wield gain the Versatile (2d6) tag.",
+      "equipped": false,
+      "weight": 1,
+      "base": "staff",
+      "category": "wooden",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "temporary"
+      ],
+      "skills": [
+        {
+          "name": "Polyvalent / Versatile",
+          "description": "Les bâtons que vous maniés obtiennent le tag polyvalent (2d6)\n\nThe staves you wield gain the Versatile (2d6) tag.",
+          "learned": false
+        },
+        {
+          "name": "Position défensive / Defensive Stance",
+          "description": "Quand vous maniez un bâton et que vous êtes en Position défensive (C), vous obtenez un bonus de +2 en DEF supplémentaire.\n\nWhile wielding a staff and in Defensive Stance (C), you gain an additional +2 DEF bonus.",
+          "learned": false
+        },
+        {
+          "name": "Arme de réaction / Reactive Weapon",
+          "description": "Quand vous maniez un bâton, votre sauvegarde de parade est améliorée de 2.\n\nWhile wielding a staff, your parry save is improved by 2.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.staff",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Bâton de mage / Mage Staff",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous obtenez un bonus de +3 en DEF quand vous combattez avec un bâton de mage.\n\nYou gain a +3 DEF bonus while fighting with a mage staff.",
+      "equipped": false,
+      "weight": 1,
+      "base": "mage_staff",
+      "category": "wooden",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRM",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "temporary"
+      ],
+      "skills": [
+        {
+          "name": "Auto-défense / Self-Defense",
+          "description": "Vous obtenez un bonus de +3 en DEF quand vous combattez avec un bâton de mage.\n\nYou gain a +3 DEF bonus while fighting with a mage staff.",
+          "learned": false
+        },
+        {
+          "name": "Arme de mage / Mage Weapon",
+          "description": "Vos sorts infligent 2d6 DM supplémentaire avec une baguette.\n\nYour spells deal an extra 2d6 DM with a wand.",
+          "learned": false
+        },
+        {
+          "name": "Arme de réaction / Reactive Weapon",
+          "description": "Quand vous maniez un bâton, votre sauvegarde de parade est améliorée de 2.\n\nWhile wielding a staff, your parry save is improved by 2.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.mage_staff",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Javeline / Javelin",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Quand vous effectuez une ATC ou ATD avec une javeline, vous ajoutez votre 1d6 par tranche de 2 de HAB aux DM.\n\nWhen you make a melee or ranged attack with a javelin, you add 1d6 per 2 HAB to the DM.",
+      "equipped": false,
+      "weight": 1,
+      "base": "javelin",
+      "category": "wooden",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "throw"
+      ],
+      "skills": [
+        {
+          "name": "Habile / Skilled",
+          "description": "Quand vous effectuez une ATC ou ATD avec une javeline, vous ajoutez votre 1d6 par tranche de 2 de HAB aux DM.\n\nWhen you make a melee or ranged attack with a javelin, you add 1d6 per 2 HAB to the DM.",
+          "learned": false
+        },
+        {
+          "name": "Grand lancer / Long Throw",
+          "description": "La portée de lancer est de 36 m.\n\nThrowing range becomes 36 m.",
+          "learned": false
+        },
+        {
+          "name": "À découvert / Exposed",
+          "description": "Quand vous effectuez une ATC avec une javeline, vous annulez le bonus de DEF du bouclier de la cible.\n\nWhen you make a melee attack with a javelin, you cancel the target's shield DEF bonus.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.javelin",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Arc court / Shortbow",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Quand vous effectuez une ATD avec un arc court, vous obtenez un bonus de +1 en attaque.\n\nWhen you make a ranged attack with a shortbow, you gain a +1 attack bonus.",
+      "equipped": false,
+      "weight": 1,
+      "base": "shortbow",
+      "category": "wooden",
+      "range": "melee",
+      "damage": "PER/2 d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo"
+      ],
+      "skills": [
+        {
+          "name": "Précision / Precision",
+          "description": "Quand vous effectuez une ATD avec un arc court, vous obtenez un bonus de +1 en attaque.\n\nWhen you make a ranged attack with a shortbow, you gain a +1 attack bonus.",
+          "learned": false
+        },
+        {
+          "name": "Courte portée / Short Range",
+          "description": "Quand vous effectuez une ATD avec un arc court et que vous ciblez une créature à la moitié de sa portée maximale, vous obtenez un bonus de 2d6 au DM.\n\nWhen you make a ranged attack with a shortbow against a creature within half its maximum range, you gain +2d6 DM.",
+          "learned": false
+        },
+        {
+          "name": "Dans le mille / Bullseye",
+          "description": "Vous n’êtes pas affecté par le malus pour une action Attaquer à distance dans la mêlée quand vous effectuez une ATD avec un arc court.\n\nYou are not affected by the penalty for making a ranged attack in melee when using a shortbow.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.shortbow",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Arc long / Longbow",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Quand vous effectuez une ATD avec un arc long, vous obtenez un bonus de +3 en attaque.\n\nWhen you make a ranged attack with a longbow, you gain a +3 attack bonus.",
+      "equipped": false,
+      "weight": 2,
+      "base": "longbow",
+      "category": "wooden",
+      "range": "melee",
+      "damage": "PER/2 d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo"
+      ],
+      "skills": [
+        {
+          "name": "Précision / Precision",
+          "description": "Quand vous effectuez une ATD avec un arc long, vous obtenez un bonus de +3 en attaque.\n\nWhen you make a ranged attack with a longbow, you gain a +3 attack bonus.",
+          "learned": false
+        },
+        {
+          "name": "Tir lointain / Long Shot",
+          "description": "Vous n'êtes pas affecté par le malus quand vous effectuez une action Tir lointain avec un arc long.\n\nYou are not affected by the penalty when taking a Long Shot action with a longbow.",
+          "learned": false
+        },
+        {
+          "name": "Tir critique / Critical Shot",
+          "description": "Quand vous effectuez une ATD avec un arc long, les 6 infligent 2 DM au lieu d’un.\n\nWhen you make a ranged attack with a longbow, 6s deal 2 DM instead of 1.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.longbow",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Arc de Guerre / War Bow",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Quand vous effectuez une ATD avec un arc de guerre contre une créature volante, vous obtenez un bonus de 1d6 DM et si vous infligez au moins la moitié de sa ROB en DM, alors la créature effectue un test de Résistance (ROB) et perd sa vitesse de vol jusqu'à la fin de son tour.\n\nWhen you make a ranged attack with a war bow against a flying creature, you gain +1d6 DM, and if you deal at least half its ROB in DM, the creature must make a Resistance check (ROB) and loses its flying speed until the end of its turn.",
+      "equipped": false,
+      "weight": 2,
+      "base": "war_bow",
+      "category": "wooden",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo"
+      ],
+      "skills": [
+        {
+          "name": "Anti aérien / Anti-Air",
+          "description": "Quand vous effectuez une ATD avec un arc de guerre contre une créature volante, vous obtenez un bonus de 1d6 DM et si vous infligez au moins la moitié de sa ROB en DM, alors la créature effectue un test de Résistance (ROB) et perd sa vitesse de vol jusqu'à la fin de son tour.\n\nWhen you make a ranged attack with a war bow against a flying creature, you gain +1d6 DM, and if you deal at least half its ROB in DM, the creature must make a Resistance check (ROB) and loses its flying speed until the end of its turn.",
+          "learned": false
+        },
+        {
+          "name": "Percé / Piercing",
+          "description": "Quand vous effectuez une ATD avec un arc de guerre, vous empirez de 1 les sauvegarde de la créature pour cette attaque.\n\nWhen you make a ranged attack with a war bow, worsen the creature's saves by 1 for that attack.",
+          "learned": false
+        },
+        {
+          "name": "Surpuissant / Overwhelming",
+          "description": "Désormais vous infligez FOR d6 DM avec un arc de guerre.\n\nYou now deal STR d6 DM with a war bow.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.war_bow",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Baguette / Wand",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous obtenez un bonus de +3 en PRM avec une baguette.\n\nYou gain a +3 PRM bonus with a wand.",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "wand",
+      "category": "wooden",
+      "range": "melee",
+      "damage": "MAG/2 d6",
+      "damageType": "magic",
+      "precisionBase": "PRM",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "light"
+      ],
+      "skills": [
+        {
+          "name": "Précision / Precision",
+          "description": "Vous obtenez un bonus de +3 en PRM avec une baguette.\n\nYou gain a +3 PRM bonus with a wand.",
+          "learned": false
+        },
+        {
+          "name": "Catalyseur / Catalyst",
+          "description": "Vous obtenez 1 de puissance pour lancer un sort avec un sceptre.\n\nYou gain 1 power when casting a spell with a scepter.",
+          "learned": false
+        },
+        {
+          "name": "Arme de mage / Mage Weapon",
+          "description": "Vos sorts infligent 1d6 DM supplémentaire avec une baguette.\n\nYour spells deal an extra 1d6 DM with a wand.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.wand",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Sarbacane / Blowgun",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "La portée de tir est de 24m.\n\nRange becomes 24 m.",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "blowgun",
+      "category": "wooden",
+      "range": "melee",
+      "damage": "3d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo"
+      ],
+      "skills": [
+        {
+          "name": "Portée / Range",
+          "description": "La portée de tir est de 24m.\n\nRange becomes 24 m.",
+          "learned": false
+        },
+        {
+          "name": "Courte portée / Short Range",
+          "description": "Quand vous effectuez une ATD avec une sarbacane et que vous ciblez une créature à la moitié de sa portée maximale, vous obtenez un bonus de 2d6 au DM.\n\nWhen you make a ranged attack with a blowgun against a creature within half its maximum range, you gain +2d6 DM.",
+          "learned": false
+        },
+        {
+          "name": "Dans le mille / Bullseye",
+          "description": "Vous n’êtes pas affecté par le malus pour une action Attaquer à distance dans la mêlée quand vous effectuez une ATD avec une sarbacane.\n\nYou are not affected by the penalty for making a ranged attack in melee when using a blowgun.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.blowgun",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Fronde / Sling",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous obtenez un bonus de 1 dé supplémentaire quand vous effectuez une Frappe non léthal avec une fronde.\n\nYou gain 1 extra die when you make a non-lethal strike with a sling.",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "sling",
+      "category": "wooden",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "range",
+        "ammo",
+        "temporary"
+      ],
+      "skills": [
+        {
+          "name": "Assommeur / Stunner",
+          "description": "Vous obtenez un bonus de 1 dé supplémentaire quand vous effectuez une Frappe non léthal avec une fronde.\n\nYou gain 1 extra die when you make a non-lethal strike with a sling.",
+          "learned": false
+        },
+        {
+          "name": "Portée / Range",
+          "description": "La portée de tir est de 30m.\n\nRange becomes 30 m.",
+          "learned": false
+        },
+        {
+          "name": "Courbe / Curve",
+          "description": "Quand vous effectuez une ATD avec une fronde, vous pouvez donner un effet de courbe à votre tir.\n\nWhen you make a ranged attack with a sling, you may give your shot a curved trajectory.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.sling",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Boomerang",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous obtenez un bonus de 1 dé supplémentaire quand vous effectuez une Frappe non léthal avec un boomerang.\n\nYou gain 1 extra die when you make a non-lethal strike with a boomerang.",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "boomerang",
+      "category": "wooden",
+      "range": "melee",
+      "damage": "FOR/2 d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "throw",
+        "temporary",
+        "boomerang"
+      ],
+      "skills": [
+        {
+          "name": "Assommeur / Stunner",
+          "description": "Vous obtenez un bonus de 1 dé supplémentaire quand vous effectuez une Frappe non léthal avec un boomerang.\n\nYou gain 1 extra die when you make a non-lethal strike with a boomerang.",
+          "learned": false
+        },
+        {
+          "name": "Double touche / Double Hit",
+          "description": "Quand vous effectuez une ATD avec un boomerang, vous pouvez toucher une seconde cible qui est dans la trajectoire du boomerang.\n\nWhen you make a ranged attack with a boomerang, you may hit a second target that lies in the boomerang's path.",
+          "learned": false
+        },
+        {
+          "name": "Retour / Return",
+          "description": "Quand vous effectuez une ATD avec un Boomerang, vous pouvez relancer jusqu'à 2 dés.\n\nWhen you make a ranged attack with a boomerang, you may reroll up to 2 dice.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.boomerang",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Arbalète de poing / Hand Crossbow",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous utilisez une action gratuite pour recharger une arbalète de poing.\n\nYou use a free action to reload a hand crossbow.",
+      "equipped": false,
+      "weight": 1,
+      "base": "hand_crossbow",
+      "category": "mechanical",
+      "range": "melee",
+      "damage": "3d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "range",
+        "light",
+        "ammo",
+        "reload"
+      ],
+      "skills": [
+        {
+          "name": "Recharge rapide / Quick Reload",
+          "description": "Vous utilisez une action gratuite pour recharger une arbalète de poing.\n\nYou use a free action to reload a hand crossbow.",
+          "learned": false
+        },
+        {
+          "name": "Ambidextre / Ambidextrous",
+          "description": "Vous pouvez effectuer une attaque ambidextre avec une arbalète de poing sans malus.\n\nYou can make an off-hand attack with a hand crossbow without penalty.",
+          "learned": false
+        },
+        {
+          "name": "Contre-attaque / Counterattack",
+          "description": "Quand vous utilisez une sauvegarde d’esquive, vous pouvez effectuer une ATD sur l’attaquant en action gratuite.\n\nWhen you use a dodge save, you may make a ranged attack against the attacker as a free action.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.hand_crossbow",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Arbalète légère / Light Crossbow",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous utilisez une action ou l’action utiliser un objet pour recharger une arbalète légère.\n\nYou use an action or the Use an Object action to reload a light crossbow.",
+      "equipped": false,
+      "weight": 2,
+      "base": "light_crossbow",
+      "category": "mechanical",
+      "range": "melee",
+      "damage": "5d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo",
+        "reload"
+      ],
+      "skills": [
+        {
+          "name": "Recharge rapide / Quick Reload",
+          "description": "Vous utilisez une action ou l’action utiliser un objet pour recharger une arbalète légère.\n\nYou use an action or the Use an Object action to reload a light crossbow.",
+          "learned": false
+        },
+        {
+          "name": "Tir Critique / Critical Shot",
+          "description": "Quand vous effectuez une ATD avec une arbalète légère, les 6 inflige 2 DM au lieu d’un.\n\nWhen you make a ranged attack with a light crossbow, 6s deal 2 DM instead of 1.",
+          "learned": false
+        },
+        {
+          "name": "Précision / Precision",
+          "description": "Vous obtenez un bonus de +2 en ATD avec une arbalète légère.\n\nYou gain a +2 bonus to ranged attacks with a light crossbow.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.light_crossbow",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Arbalète lourde / Heavy Crossbow",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous utilisez une action ou l’action utiliser un objet pour recharger une arbalète lourde.\n\nYou use an action or the Use an Object action to reload a heavy crossbow.",
+      "equipped": false,
+      "weight": 2,
+      "base": "heavy_crossbow",
+      "category": "mechanical",
+      "range": "melee",
+      "damage": "6d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo",
+        "reload"
+      ],
+      "skills": [
+        {
+          "name": "Recharge rapide / Quick Reload",
+          "description": "Vous utilisez une action ou l’action utiliser un objet pour recharger une arbalète lourde.\n\nYou use an action or the Use an Object action to reload a heavy crossbow.",
+          "learned": false
+        },
+        {
+          "name": "Impact",
+          "description": "Quand vous effectuez une ATD avec une arbalète lourde et que vous infligez au moins la moitié de sa ROB en DM, alors la créature doit effectuer un test de Résistance (ROB) ou être poussée de 3m.\n\nWhen you make a ranged attack with a heavy crossbow and deal at least half the target's ROB in DM, the creature must make a Resistance check (ROB) or be pushed 3 m.",
+          "learned": false
+        },
+        {
+          "name": "Anti-aérien / Anti-Air",
+          "description": "Quand vous effectuez une ATD avec une arbalète lourde contre une créature volante, vous obtenez un bonus de 3d6 DM et si vous infligez au moins la moitié de sa ROB en DM, alors la créature effectue un test de Résistance (ROB) et perd sa vitesse de vol jusqu'à la fin de son tour.\n\nWhen you make a ranged attack with a heavy crossbow against a flying creature, you gain +3d6 DM, and if you deal at least half its ROB in DM, the creature must make a Resistance check (ROB) and loses its flying speed until the end of its turn.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.heavy_crossbow",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Pétoire / Pistol",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous utilisez l’action utiliser un objet pour recharger une pétoire. De plus, vous ne lancez plus de jet de poudre pour utiliser cette arme.\n\nYou use the Use an Object action to reload a pistol. In addition, you no longer make a powder check to use this weapon.",
+      "equipped": false,
+      "weight": 1,
+      "base": "pistol",
+      "category": "mechanical",
+      "range": "melee",
+      "damage": "4d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "range",
+        "light",
+        "powder",
+        "ammo",
+        "reload"
+      ],
+      "skills": [
+        {
+          "name": "Maîtrise technique / Technical Mastery",
+          "description": "Vous utilisez l’action utiliser un objet pour recharger une pétoire. De plus, vous ne lancez plus de jet de poudre pour utiliser cette arme.\n\nYou use the Use an Object action to reload a pistol. In addition, you no longer make a powder check to use this weapon.",
+          "learned": false
+        },
+        {
+          "name": "Ambidextre / Ambidextrous",
+          "description": "Vous pouvez effectuer une attaque ambidextre avec une pétoire sans malus.\n\nYou can make an off-hand attack with a pistol without penalty.",
+          "learned": false
+        },
+        {
+          "name": "Contact / Point Blank",
+          "description": "Vous n’avez plus de malus pour effectuer une action Attaquer à distance dans la mêlée avec une pétoire.\n\nYou no longer take a penalty for making a ranged attack in melee with a pistol.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.pistol",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Arquebuse / Arquebus",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous utilisez une action pour recharger une arquebuse. De plus, vous ne lancez plus de jet de poudre pour utiliser cette arme.\n\nYou use an action to reload an arquebus. In addition, you no longer make a powder check to use this weapon.",
+      "equipped": false,
+      "weight": 2,
+      "base": "arquebus",
+      "category": "mechanical",
+      "range": "melee",
+      "damage": "8d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo",
+        "powder",
+        "reload"
+      ],
+      "skills": [
+        {
+          "name": "Maîtrise technique / Technical Mastery",
+          "description": "Vous utilisez une action pour recharger une arquebuse. De plus, vous ne lancez plus de jet de poudre pour utiliser cette arme.\n\nYou use an action to reload an arquebus. In addition, you no longer make a powder check to use this weapon.",
+          "learned": false
+        },
+        {
+          "name": "Tir lointain / Long Shot",
+          "description": "Vous n'êtes pas affecté par le malus de Tir lointain quand vous effectuez une ATD avec une arquebuse.\n\nYou are not affected by the Long Shot penalty when making a ranged attack with an arquebus.",
+          "learned": false
+        },
+        {
+          "name": "Tir perçant / Piercing Shot",
+          "description": "Quand vous effectuez une ATD avec une arquebuse, les  6 ignore la sauvegarde d’armure et de parade de la cible.\n\nWhen you make a ranged attack with an arquebus, 6s ignore the target's armor and parry saves.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.arquebus",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Couleuvrine (C) / Culverin (C)",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous ne lancez plus de jet de poudre pour utiliser une couleuvrine.\n\nYou no longer make a powder check to use a culverin.",
+      "equipped": false,
+      "weight": 2,
+      "base": "culverin_c",
+      "category": "mechanical",
+      "range": "melee",
+      "damage": "12d6",
+      "damageType": "fire",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo",
+        "powder",
+        "reload"
+      ],
+      "skills": [
+        {
+          "name": "Maîtrise technique / Technical Mastery",
+          "description": "Vous ne lancez plus de jet de poudre pour utiliser une couleuvrine.\n\nYou no longer make a powder check to use a culverin.",
+          "learned": false
+        },
+        {
+          "name": "Mortier / Mortar",
+          "description": "Quand vous effectuez une ATD avec une couleuvrine contre une Structures, doublez des DM infligés.\n\nWhen you make a ranged attack with a culverin against a structure, double the DM dealt.",
+          "learned": false
+        },
+        {
+          "name": "Impact",
+          "description": "Quand vous effectuez une ATD avec une couleuvrine et que vous infligez au moins la moitié de sa ROB en DM, alors la créature doit effectuer un test de Résistance (ROB) ou être poussée de 3m et subir l’état renversé.\n\nWhen you make a ranged attack with a culverin and deal at least half the target's ROB in DM, the creature must make a Resistance check (ROB) or be pushed 3 m and suffer the prone state.",
+          "learned": false
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.culverin_c",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Armure matelassée / Padded Armor",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1,
+      "base": "padded_armor",
+      "category": "light",
+      "defFormula": "2 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 1,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.padded_armor",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Armure de cuir / Leather Armor",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1,
+      "base": "leather_armor",
+      "category": "light",
+      "defFormula": "3 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 2,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.leather_armor",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Armure de cuir clouté / Studded Leather Armor",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2,
+      "base": "studded_leather_armor",
+      "category": "light",
+      "defFormula": "3 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 3,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.studded_leather_armor",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Armure de plume / Feather Armor",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2,
+      "base": "feather_armor",
+      "category": "light",
+      "defFormula": "1 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 2,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 0,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.feather_armor",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Armure de peau / Hide Armor",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "1 dé supplémentaire pour tous les tests de caractéristique ROB liée aux températures froides.\n\nGain 1 extra die on ROB attribute tests related to cold temperatures.",
+      "equipped": false,
+      "weight": 1,
+      "base": "hide_armor",
+      "category": "medium",
+      "defFormula": "3 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 3,
+        "fire": 0,
+        "ice": 3,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.hide_armor",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Chemise de maille / Mail Shirt",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2,
+      "base": "mail_shirt",
+      "category": "medium",
+      "defFormula": "4 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 4,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.mail_shirt",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Armure d’écaille / Scale Armor",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous pouvez nager avec cette armure.\nVous ne subissez aucun malus en combat aquatique.\n\nYou can swim while wearing this armor.\nYou suffer no penalties in underwater combat.",
+      "equipped": false,
+      "weight": 2,
+      "base": "scale_armor",
+      "category": "medium",
+      "defFormula": "4 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 4,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.scale_armor",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Armure de carapace / Shell Armor",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "1 dé supplémentaire pour vos tests de caractéristique AUR.\n\nGain 1 extra die on AUR attribute tests.",
+      "equipped": false,
+      "weight": 2,
+      "base": "shell_armor",
+      "category": "medium",
+      "defFormula": "4 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 4,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.shell_armor",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Armure demi-plate / Half-Plate Armor",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2,
+      "base": "half_plate_armor",
+      "category": "medium",
+      "defFormula": "5 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 5,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.half_plate_armor",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Haubert fourré / Furred Hauberk",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "2 dé supplémentaire pour tous les tests de caractéristique ROB liée aux températures froides.\n\nGain 2 extra dice on ROB attribute tests related to cold temperatures.",
+      "equipped": false,
+      "weight": 2,
+      "base": "furred_hauberk",
+      "category": "heavy",
+      "defFormula": "7",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 5,
+        "fire": 0,
+        "ice": 5,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.furred_hauberk",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Cotte de maille / Chainmail",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2,
+      "base": "chainmail",
+      "category": "heavy",
+      "defFormula": "8",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 6,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.chainmail",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Harnois / Full Plate",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2,
+      "base": "full_plate",
+      "category": "heavy",
+      "defFormula": "10",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 7,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.full_plate",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Plumes / Feathers",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0,
+      "base": "feathers",
+      "category": "natural",
+      "defFormula": "1 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 2,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 0,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.feathers",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Écailles / Scales",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous ignorez tous les malus liés au combat aquatique.\n\nIgnore all penalties related to underwater combat.",
+      "equipped": false,
+      "weight": 0,
+      "base": "scales",
+      "category": "natural",
+      "defFormula": "4 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 5,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.scales",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Peaux et Fourrures / Hides and Furs",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "1 dé supplémentaire pour tous les tests de caractéristique ROB liée aux températures froides.\n\nGain 1 extra die on ROB attribute tests related to cold temperatures.",
+      "equipped": false,
+      "weight": 0,
+      "base": "hides_and_furs",
+      "category": "natural",
+      "defFormula": "2 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 3,
+        "fire": 0,
+        "ice": 5,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.hides_and_furs",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Carapace",
+    "type": "armor",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0,
+      "base": "carapace",
+      "category": "natural",
+      "defFormula": "4 + AGI/2",
+      "defBonus": 0,
+      "saves": {
+        "dodge": 0,
+        "parry": 0,
+        "pain": 0,
+        "cover": 0,
+        "armor": 5,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "",
+        "description": ""
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "armor.carapace",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Petit bouclier / Buckler",
+    "type": "shield",
+    "img": "icons/equipment/shield/buckler-wooden-boss-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Si vous équipez le petit bouclier avec des sangles, vous pourrez manier une arme à deux mains et profiter de ses bonus.\n\nIf you equip the buckler with straps, you can wield a two-handed weapon and still benefit from its bonuses.",
+      "equipped": false,
+      "weight": 2,
+      "base": "buckler",
+      "category": "light",
+      "defBonus": 1,
+      "defense": 1,
+      "saves": {
+        "dodge": 0,
+        "parry": 1,
+        "pain": 0,
+        "cover": 0,
+        "armor": 0,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "Maîtrise des armures légères / Light Armor Mastery",
+        "description": "Lorsque vous êtes équipé d’une armure légère et que vous utilisez une sauvegarde d’esquive, vous pouvez effectuer une action de dégagement suivit d’un sprint en utilisant votre réaction.\nDe plus, vous n’êtes pas affecté par le malus d’armure quand vous effectuez une action, lancer un sort.\n\nWhile wearing light armor and using a dodge save, you may take a disengage action followed by a sprint using your reaction.\nIn addition, you are not affected by armor penalties when taking an action or casting a spell."
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "shield.buckler",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Grand bouclier / Large Shield",
+    "type": "shield",
+    "img": "icons/equipment/shield/buckler-wooden-boss-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Vous pouvez accrochez votre grand bouclier dans votre dos, dans ce cas vous bénéficier de son bonus de DEF uniquement si vous êtes attaqué dans le dos.\n\nYou can strap your large shield to your back; in that case, you benefit from its DEF bonus only when attacked from behind.",
+      "equipped": false,
+      "weight": 2,
+      "base": "large_shield",
+      "category": "medium",
+      "defBonus": 2,
+      "defense": 2,
+      "saves": {
+        "dodge": 0,
+        "parry": 2,
+        "pain": 0,
+        "cover": 0,
+        "armor": 0,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "Maîtrise des armures intermédiaires / Medium Armor Mastery",
+        "description": "Lorsque vous êtes équipé d’une armure intermédiaire, vous n’êtes pas affecté par le malus d’armure quand vous effectuez une action, lancer un sort et votre Vitesse de déplacement n'est plus réduite.\n\nWhile wearing medium armor, you are not affected by armor penalties when taking an action or casting a spell, and your movement speed is no longer reduced."
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "shield.large_shield",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Pavois / Pavise",
+    "type": "shield",
+    "img": "icons/equipment/shield/buckler-wooden-boss-brown.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Si vous êtes équipé d’un pavois et que vous êtes en position défensive, vous obtenez un couvert moyen pour toutes les attaques qui vous font face.\n\nIf you are equipped with a pavise and are in a defensive stance, you gain medium cover against all attacks coming from the front.",
+      "equipped": false,
+      "weight": 2,
+      "base": "pavise",
+      "category": "heavy",
+      "defBonus": 3,
+      "defense": 3,
+      "saves": {
+        "dodge": 0,
+        "parry": 3,
+        "pain": 0,
+        "cover": 0,
+        "armor": 0,
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0,
+        "earth": 0,
+        "wind": 0,
+        "mental": 0,
+        "acid": 0,
+        "magic": 0
+      },
+      "skill": {
+        "name": "Maîtrise des armures lourdes / Heavy Armor Mastery",
+        "description": "Lorsque vous êtes équipé d’une armure lourde, vous ne subissez plus les malus pour une action Lancer un sort.\n\nWhile wearing heavy armor, you no longer suffer penalties when taking a Cast a Spell action."
+      }
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "shield.pavise",
+        "catalogRevision": 1
+      }
+    }
+  }
+]

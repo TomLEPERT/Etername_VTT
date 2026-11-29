@@ -1,0 +1,338 @@
+[
+  {
+    "name": "Briquet à silex",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un petit dispositif mécanique équipé d'un silex et d'une roue en acier, permettant de créer des étincelles pour allumer des feux rapidement et efficacement.",
+      "weight": 0.3,
+      "price": {
+        "pc": 5
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.briquet-a-silex",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Corde",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Une corde en fibres robustes, d'une longueur de trois mètres, essentielle pour diverses activités comme l'escalade, le ligotage, ou la création de pièges.",
+      "weight": 0.3,
+      "price": {
+        "pc": 2
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.corde",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Lanterne à huile",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Une lanterne métallique contenant une source d'huile et une mèche. Elle offre une source de lumière stable et durable, idéale pour les explorations nocturnes. Elle éclaire à 9 m et à 9 m en lumière faible en consommant 1 litre d’huile toutes les 8 heures.",
+      "weight": 1.0,
+      "price": {
+        "pa": 8
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.lanterne-a-huile",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Reserve de poudre",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un petit contenant étanche renfermant une réserve de poudre, souvent utilisé pour alimenter des armes à feu ou des explosifs.",
+      "weight": 0.3,
+      "price": {
+        "pa": 10
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.reserve-de-poudre",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Sac d’herboriste",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un contenant qui permet de préserver les plantes alchimiques.",
+      "weight": 1.0,
+      "price": {
+        "pa": 10
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.sac-dherboriste",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Cadenas",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un dispositif de verrouillage métallique utilisé pour sécuriser des portes, des coffres, ou d'autres objets précieux. Pour le crocheter il réussit un test de caractéristique HAB difficulté normale.",
+      "weight": 0.3,
+      "price": {
+        "pc": 6
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.cadenas",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Échelle de corde",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Une échelle légère et compacte constituée de cordes robustes, facilitant l'escalade de murs ou de structures verticales.",
+      "weight": 1.0,
+      "price": {
+        "pa": 3
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.echelle-de-corde",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Étui à cartes ou parchemins",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un étui en cuir ou en tissu conçu pour protéger des cartes, des parchemins ou d'autres documents importants des éléments et de l'usure.",
+      "weight": 0.3,
+      "price": {
+        "pa": 3
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.etui-a-cartes-ou-parchemins",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Menotte",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "weight": 0.3,
+      "price": {
+        "pa": 4
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.menotte",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Sceau",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un récipient hermétique, souvent en métal ou en bois, pouvant contenir environ 1 litre de liquide.",
+      "weight": 0.3,
+      "price": {
+        "pc": 10
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.sceau",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Sifflet",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un petit instrument sonore utilisé pour émettre des signaux clairs et audibles sur de longues distances.",
+      "weight": 0.3,
+      "price": {
+        "pa": 1
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.sifflet",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Vêtements, communs",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un ensemble basique de vêtements, adapté à une utilisation quotidienne.",
+      "weight": 1.0,
+      "price": {
+        "pa": 2
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.vetements-communs",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Vêtements, costume",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Des vêtements de qualité supérieure, souvent conçus avec des matériaux élégants et des détails soignés.",
+      "weight": 1.0,
+      "price": {
+        "pa": 8
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.vetements-costume",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Vêtements, fins",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Des vêtements de haute couture, souvent réservés à des occasions spéciales ou des événements formels.",
+      "weight": 1.0,
+      "price": {
+        "pa": 12
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.vetements-fins",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Vêtements, voyage",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Des vêtements légers, confortables et résistants, conçus pour les déplacements fréquents.",
+      "weight": 1.0,
+      "price": {
+        "pa": 5
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.vetements-voyage",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Vêtements, chauds",
+    "type": "object",
+    "img": "systems/etername/assets/icons/equipment/object.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Des vêtements épais et isolants, adaptés pour affronter des conditions climatiques froides.",
+      "weight": 1.0,
+      "price": {
+        "pa": 7
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "objects.vetements-chauds",
+        "catalogRevision": 1
+      }
+    }
+  }
+]

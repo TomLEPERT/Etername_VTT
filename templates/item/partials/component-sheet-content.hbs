@@ -1,0 +1,59 @@
+<header class="sheet-header item-sheet-header-card et-linked-header">
+  <img class="profile-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" height="72" width="72"/>
+  <div class="header-fields item-header-fields">
+    <span class="et-linked-eyebrow">{{localize 'ETERN.LINKED.COMPONENT'}}</span>
+    <h1 class="charname"><input name="name" value="{{item.name}}" placeholder="{{localize 'ETERN.LINKED.NAME'}}"/></h1>
+  </div>
+</header>
+<nav class="sheet-tabs tabs item-sheet-tabs" data-group="primary">
+  <a class="item" data-tab="general">{{localize 'ETERN.PROFESSION.TABS.GENERAL'}}</a>
+</nav>
+<section class="sheet-body et-linked-parchment">
+  <section class="tab" data-group="primary" data-tab="general">
+    <div class="et-linked-row et-linked-row--single">
+      <label>{{localize 'ETERN.LINKED.XP_COST'}}
+        <input type="number" name="system.xpCost" value="{{system.xpCost}}" step="1"/>
+      </label>
+    </div>
+    {{#if (eq item.type 'condition')}}
+      <label class="et-linked-wide">{{localize 'ETERN.TECH_REWORK.EXTRA_SLOTS'}}
+        <input type="number" name="system.extraStatisticSlots" value="{{system.extraStatisticSlots}}" min="0" step="1"/>
+      </label>
+    {{else if (eq item.type 'mechanic')}}
+      <label class="et-linked-wide">{{localize 'ETERN.TECH_REWORK.EXTRA_SLOTS'}}
+        <input type="number" name="system.extraStatisticSlots" value="{{system.extraStatisticSlots}}" min="0" step="1"/>
+      </label>
+    {{/if}}
+    <label class="et-linked-wide">{{localize 'ETERN.LINKED.DESCRIPTION'}}
+      <textarea name="system.description" rows="10">{{system.description}}</textarea>
+    </label>
+    {{#if (eq item.type 'passive')}}
+      <section class="et-linked-section et-component-bonuses">
+        <h3>{{localize 'ETERN.LINKED.BONUSES'}}
+          {{#if editable}}<button type="button" data-component-bonus-action="add" title="{{localize 'ETERN.LINKED.ADD_BONUS'}}"><i class="fas fa-plus"></i></button>{{/if}}
+        </h3>
+        {{#each componentBonusRows as |row|}}
+          <div class="et-linked-row et-component-bonus-row">
+            <label>{{localize 'ETERN.LINKED.BONUS_TARGET'}}
+              <select data-component-bonus-field="target" data-index="{{row.index}}">
+                {{#each row.choices as |option|}}<option value="{{option.value}}" {{#if option.selected}}selected{{/if}}>{{option.label}}</option>{{/each}}
+              </select>
+            </label>
+            <label>{{localize 'ETERN.LINKED.BONUS_VALUE'}}
+              <input type="number" data-component-bonus-field="value" data-index="{{row.index}}" value="{{row.value}}" step="1"/>
+            </label>
+            {{#if ../editable}}<button type="button" data-component-bonus-action="remove" data-index="{{row.index}}" title="{{localize 'ETERN.LINKED.REMOVE_BONUS'}}"><i class="fas fa-trash"></i></button>{{/if}}
+          </div>
+        {{else}}
+          <p class="et-linked-empty">{{localize 'ETERN.LINKED.EMPTY_BONUSES'}}</p>
+        {{/each}}
+      </section>
+    {{/if}}
+    <details class="et-linked-source"><summary>{{localize 'ETERN.LINKED.ADVANCED'}}</summary>
+      <label>{{localize 'ETERN.LINKED.SOURCE_REF'}}<input type="text" name="system.sourceReference" value="{{system.sourceReference}}"/></label>
+    </details>
+    <label class="et-linked-wide">{{localize 'ETERN.LINKED.NOTES'}}
+      <textarea name="system.notes" rows="3">{{system.notes}}</textarea>
+    </label>
+  </section>
+</section>

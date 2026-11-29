@@ -1,0 +1,110 @@
+<section class="et-techniques-workspace" aria-label="{{localize 'ETERN.TAB.TECHNIQUES'}}">
+  <header class="et-techniques-heading">
+    <div>
+      <span class="et-techniques-eyebrow">ETERN’ÂME</span>
+      <h2>{{localize 'ETERN.TECH_REWORK.WORKSHOP'}}</h2>
+    </div>
+    {{#if isOwner}}
+      <button type="button" class="et-technique-new et-technique-invoke" data-action="create-invocation-technique"><i class="fas fa-dragon" aria-hidden="true"></i> {{localize 'ETERN.INVOCATION.ACTION.CREATE_TECHNIQUE'}}</button>
+      <button type="button" class="et-technique-new" data-action="create-technique-item">
+        <i class="fas fa-plus" aria-hidden="true"></i> {{localize 'ETERN.TECH_REWORK.CREATE'}}
+      </button>
+    {{/if}}
+  </header>
+
+  <div class="et-techniques-top-grid">
+    <section class="et-tech-panel">
+      <div class="et-tech-panel-heading">
+        <h3>{{localize 'ETERN.TECH_REWORK.HERITAGES'}}</h3>
+      </div>
+      <div class="et-heritage-choices">
+      {{#each heritageSelections as |choice|}}
+        {{#if choice.secondary}}
+          <details class="et-heritage-half">
+            <summary>{{choice.label}}</summary>
+        {{/if}}
+        <div class="et-heritage-choice {{#if choice.secondary}}et-heritage-choice--half{{/if}}">
+          <label for="et-heritage-{{choice.slot}}">{{choice.label}}</label>
+          <div class="et-heritage-select-row">
+            <select id="et-heritage-{{choice.slot}}" data-heritage-slot="{{choice.slot}}" {{#unless @root.isOwner}}disabled{{/unless}}>
+              {{#each choice.options as |option|}}
+                <option value="{{option.uuid}}" {{#if option.selected}}selected{{/if}}>{{option.name}}</option>
+              {{/each}}
+            </select>
+            {{#if choice.selected}}
+              <button type="button" class="et-heritage-open" data-open-heritage="{{choice.selected.id}}" title="{{localize 'ETERN.TECH_REWORK.OPEN'}}"><i class="fas fa-book-open"></i></button>
+            {{/if}}
+          </div>
+          {{#if choice.selected}}
+            <p class="et-heritage-description">{{choice.selected.system.description}}</p>
+          {{/if}}
+        </div>
+        {{#if choice.secondary}}
+          <p class="et-heritage-note">{{localize 'ETERN.TECH_REWORK.HALF_NOTE'}}</p>
+          </details>
+        {{/if}}
+      {{/each}}
+      </div>
+    </section>
+    <section class="et-tech-panel">
+      <div class="et-tech-panel-heading"><h3>{{localize 'ETERN.TECH_REWORK.RULES'}}</h3></div>
+      <div class="et-tech-rules">
+        <div><strong>3</strong><span>{{localize 'ETERN.TECH_REWORK.STATS_FREE'}}</span></div>
+        <div><strong>2</strong><span>{{localize 'ETERN.TECHNIQUE.SECTION.CONDITIONS'}}</span></div>
+        <div><strong>3</strong><span>{{localize 'ETERN.TECHNIQUE.SECTION.MECHANICS'}}</span></div>
+        <div><strong>10</strong><span>{{localize 'ETERN.TECHNIQUE.POWER.LEVEL'}}</span></div>
+      </div>
+      <p class="et-tech-rules-note">{{localize 'ETERN.TECH_REWORK.RULES_HELP'}}</p>
+    </section>
+  </div>
+
+  <section class="et-tech-panel et-tech-catalogue">
+    <div class="et-tech-panel-heading"><h3>{{localize 'ETERN.TECH_REWORK.MY_TECHNIQUES'}}</h3></div>
+    {{#if characterTechniqueCards.length}}
+      <div class="et-tech-cards">
+      {{#each characterTechniqueCards as |technique|}}
+        <article class="et-tech-card">
+          <img src="{{technique.img}}" alt="" />
+          <div class="et-tech-card-description">
+            <strong>{{technique.name}}</strong>
+            <span>{{localize 'ETERN.TECHNIQUE.POWER.LEVEL'}} {{technique.power}} · {{technique.xp}} XP</span>
+          </div>
+          <div class="et-tech-card-actions">
+            {{#if technique.invocationProfileId}}
+              <button type="button" class="et-tech-action-use" data-action="open-technique-item" data-item-id="{{technique.invocationProfileId}}" title="{{localize 'ETERN.REFONTE038.OPEN_PROFILE'}}" aria-label="{{localize 'ETERN.REFONTE038.OPEN_PROFILE'}}"><i class="fas fa-dragon" aria-hidden="true"></i></button>
+            {{else}}
+              <button type="button" class="et-tech-action-use" data-action="use-technique-item" data-item-id="{{technique.id}}" title="{{localize 'ETERN.TECHNIQUE.ACTION.USE'}}" aria-label="{{localize 'ETERN.TECHNIQUE.ACTION.USE'}}"><i class="fas fa-dice-d20" aria-hidden="true"></i></button>
+            {{/if}}
+            <button type="button" data-action="open-technique-item" data-item-id="{{technique.id}}" title="{{localize 'ETERN.TECH_REWORK.OPEN'}}" aria-label="{{localize 'ETERN.TECH_REWORK.OPEN'}}"><i class="fas fa-pen"></i></button>
+            {{#if @root.isOwner}}<button type="button" class="et-tech-action-delete" data-action="delete-technique-item" data-item-id="{{technique.id}}" title="{{localize 'ETERN.UI.DELETE'}}" aria-label="{{localize 'ETERN.UI.DELETE'}}"><i class="fas fa-trash"></i></button>{{/if}}
+          </div>
+        </article>
+      {{/each}}
+      </div>
+    {{else}}
+      <p class="et-tech-empty">{{localize 'ETERN.TECH_REWORK.EMPTY_MESSAGE'}}</p>
+    {{/if}}
+  </section>
+  {{#if techniques.invocations.length}}
+  <section class="et-tech-panel et-tech-catalogue et-invocations-catalogue">
+    <div class="et-tech-panel-heading"><h3>{{localize 'ETERN.INVOCATION.LIST_TITLE'}}</h3></div>
+    <div class="et-tech-cards">
+    {{#each techniques.invocations as |invocation|}}
+      <article class="et-tech-card">
+        <div class="et-tech-card-description"><strong>{{invocation.name}}</strong><span>{{invocation.sizeLabel}} · {{invocation.pointsLabel}}</span></div>
+        <div class="et-tech-card-actions">
+          <button type="button" data-action="open-technique-item" data-item-id="{{invocation.id}}" title="{{localize 'ETERN.TECH_REWORK.OPEN'}}"><i class="fas fa-pen"></i></button>
+          {{#if invocation.linkedTechniqueId}}<button type="button" data-action="open-technique-item" data-item-id="{{invocation.linkedTechniqueId}}" title="{{localize 'ETERN.REFONTE038.OPEN_INVOCATION_TECHNIQUE'}}" aria-label="{{localize 'ETERN.REFONTE038.OPEN_INVOCATION_TECHNIQUE'}}"><i class="fas fa-wand-magic-sparkles"></i></button>{{/if}}
+          {{#if @root.isOwner}}<button type="button" class="et-tech-action-delete" data-action="delete-invocation-item" data-item-id="{{invocation.id}}" title="{{localize 'ETERN.UI.DELETE'}}" aria-label="{{localize 'ETERN.UI.DELETE'}}"><i class="fas fa-trash"></i></button>{{/if}}
+          {{#if invocation.hasLinkedActor}}
+          <button type="button" data-action="open-invocation-actor" data-item-id="{{invocation.id}}" title="{{localize 'ETERN.INVOCATION.ACTOR.OPEN'}}"><i class="fas fa-user"></i></button>
+          {{else if @root.isOwner}}
+          <button type="button" data-action="create-invocation-actor" data-item-id="{{invocation.id}}" title="{{localize 'ETERN.INVOCATION.ACTOR.CREATE'}}"><i class="fas fa-plus"></i></button>
+          {{/if}}
+        </div>
+      </article>
+    {{/each}}
+    </div>
+  </section>
+  {{/if}}
+</section>

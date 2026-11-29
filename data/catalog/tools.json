@@ -1,0 +1,338 @@
+[
+  {
+    "name": "Balance de marchand",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un instrument de précision utilisé par les marchands pour peser et mesurer divers biens commerciaux. Son cadran finement calibré permet des transactions équitables. Sans elle vous subissez un désavantage à tous vos tests liés au marchandage face à une personne qui l’utilise.",
+      "weight": 1.0,
+      "price": {
+        "pa": 8
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.balance-de-marchand",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Bélier portable",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un dispositif mécanique compact utilisé pour enfoncer des portes ou des obstacles. Il est souvent employé par les aventuriers pour forcer l'entrée de zones verrouillées. Son utilisation vous octroie un bonus de 2 dés supplémentaires au test de caractéristique FOR pour enfoncer une structure.",
+      "weight": 2.0,
+      "price": {
+        "pa": 12
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.belier-portable",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Boulier",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Le Boulier est un instrument destiné à simplifier les opérations mathématiques. Grâce à ses mécanismes de calcul intégrés, il confère un avantage significatif à ceux qui se lancent dans des tâches nécessitant des calculs précis. Vous obtenez un avantage pour effectuer des calculs arithmétiques.",
+      "weight": 0.3,
+      "price": {
+        "pa": 5
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.boulier",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Matériel d’écriture",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "weight": 1.0,
+      "price": {
+        "pa": 3
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.materiel-decriture",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Outils de crochetage",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un ensemble de crochets, pics et clés destiné à ouvrir des serrures. Ces outils sont utilisés par les voleurs, mais aussi par les aventuriers confrontés à des portes verrouillées. Sans lui, vous subissez un désavantage à tous vos tests liés au crochetage de serrure.",
+      "weight": 0.3,
+      "price": {
+        "pa": 10
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.outils-de-crochetage",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Outils d’artisanat",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "weight": 2.0,
+      "price": {
+        "pa": 15
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.outils-dartisanat",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Matériel de pêche",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Une canne à pêche, des hameçons et du fil pour la pêche. Idéal pour obtenir de la nourriture pendant les voyages près de l'eau. Sans lui, vous subissez un désavantage à tous vos tests liés à la pêche.",
+      "weight": 1.0,
+      "price": {
+        "pa": 6
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.materiel-de-peche",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Pelle",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un instrument robuste utilisé pour creuser des trous, que ce soit pour enfouir des objets, chercher des trésors ou même créer des abris temporaires.",
+      "weight": 1.0,
+      "price": {
+        "pa": 7
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.pelle",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Pied-de-biche",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un outil de levier solide, utile pour ouvrir des coffres, des caisses, ou pour soulever des objets lourds. Vous bénéficiez d'un avantage pour les tests de FOR quand vous avez la possibilité de l’utiliser. De plus, il peut être utilisé en tant qu’arme qui inflige 3d6 DM Contondant.",
+      "weight": 1.0,
+      "price": {
+        "pa": 9
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.pied-de-biche",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Pioche de mineur",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un outil conçu pour extraire des minéraux et des minerais des profondeurs de la terre. Indispensable pour les prospecteurs et mineurs. Sans lui, vous subissez un désavantage pour récupérer des minerais. De plus, il peut être utilisé en tant qu’arme qui inflige 2d6 DM Perçant.",
+      "weight": 2.0,
+      "price": {
+        "pa": 14
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.pioche-de-mineur",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Sablier",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un instrument de mesure du temps simple et portable, souvent utilisé pour des activités temporaires telles que les tours de garde ou la préparation de potions.",
+      "weight": 0.3,
+      "price": {
+        "pa": 4
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.sablier",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Catalyseur alchimique portable",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un dispositif spécialisé utilisé par les alchimistes pour accélérer ou contrôler des réactions chimiques. Facilite la préparation de potions en déplacement. Sans lui, vous ne pouvez pas préparer des concoctions, cependant il inflige un désavantage à la préparation de concoctions.",
+      "weight": 2.0,
+      "price": {
+        "pa": 18
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.catalyseur-alchimique-portable",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Trousse de soin",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Un ensemble de bandages, onguents, et autres fournitures médicales essentielles pour prodiguer les premiers soins sur le champ de bataille ou en situation d'urgence. Sans lui, vous ne pouvez pas effectuer un premier soin ou soigner les blessures graves.",
+      "weight": 1.0,
+      "price": {
+        "pa": 20
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.trousse-de-soin",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Instrument de musique",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Les instruments de musique sont des outils utilisés pour créer des mélodies et des harmonies, que ce soit pour le plaisir, les rituels magiques ou les performances artistiques. Chaque instrument a sa propre sonorité distinctive et peut être maîtrisé par ceux qui ont un talent musical.",
+      "weight": 1.0,
+      "price": {
+        "pa": 10
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.instrument-de-musique",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Outils d’escalade",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "weight": 1.0,
+      "price": {
+        "pa": 11
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.outils-descalade",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Guide de l’alchimiste tome 1",
+    "type": "tool",
+    "img": "systems/etername/assets/icons/equipment/tool.svg",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "Premier tome d’une série de livre qui regroupe toute les recettes et technique alchimique.&#x20;",
+      "weight": 1.0,
+      "price": {
+        "pa": 26
+      },
+      "equipped": false
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "tools.guide-de-lalchimiste-tome-1",
+        "catalogRevision": 1
+      }
+    }
+  }
+]

@@ -1,0 +1,69 @@
+/** Feuilles armes Etern’Âme : DA parchemin et encadrements sombres de la fiche personnage. */
+.etername-item-sheet .etern-weapon-header {display:grid;grid-template-columns:94px minmax(0,1fr) auto;gap:15px;align-items:center;padding:15px;border:2px solid var(--etern-color-border-strong);border-radius:12px;background:rgba(242,239,230,.86);color:var(--etern-color-ink)}
+.etername-item-sheet .etern-weapon-header .profile-img{width:90px;height:90px;object-fit:cover;border:2px solid #3a332a;border-radius:8px}
+.etername-item-sheet .etern-weapon-overline{font-family:var(--etern-font-title);text-transform:uppercase;letter-spacing:.14em;font-size:.86rem}
+.etername-item-sheet .etern-weapon-identity{display:grid;gap:8px;min-width:0}
+.etername-item-sheet .etern-weapon-identity label{display:grid;gap:3px;font-size:.8rem;font-weight:700}
+.etername-item-sheet .etern-weapon-name{width:100%;font-family:var(--etern-font-title);font-size:1.75rem;font-weight:700}
+.etername-item-sheet .etern-weapon-equip{display:flex;align-items:center;gap:8px;padding:10px;border:1px solid var(--etern-color-border-strong);border-radius:8px;font-weight:800}
+.etername-item-sheet .etern-weapon-body{color:var(--etern-color-ink);padding-top:12px}
+.etername-item-sheet .etern-weapon-panel,.etername-item-sheet .etern-weapon-skill{border:2px solid var(--etern-color-border-strong);border-radius:11px;background:rgba(246,243,235,.88);padding:15px 18px;margin-bottom:12px;color:var(--etern-color-ink)}
+.etername-item-sheet .etern-weapon-panel h2{margin:0 0 13px;font-family:var(--etern-font-title);font-size:1.35rem;border-bottom:1px solid #b8aa97;padding-bottom:6px;color:#32291e}
+.etername-item-sheet .etern-weapon-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.etername-item-sheet .etern-weapon-fields label{display:grid;align-content:start;gap:5px;font-size:.84rem;font-weight:800;color:#3a3128;min-width:0}
+.etername-item-sheet .etern-weapon-fields input,.etername-item-sheet .etern-weapon-fields textarea,.etername-item-sheet .etern-weapon-fields select,.etername-item-sheet .etern-weapon-panel textarea{border:1px solid #a5998b;background:#fefdfa;color:#2d2925;border-radius:6px;padding:6px 8px;width:100%;min-width:0;min-height:35px}
+.etername-item-sheet .etern-weapon-wide{grid-column:span 2}
+.etername-item-sheet .etern-weapon-skills{display:grid;gap:12px}
+.etername-item-sheet .etern-weapon-skill-header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid #b4a796;padding-bottom:10px}
+.etername-item-sheet .etern-weapon-skill-number{font-family:var(--etern-font-title);font-size:1.15rem;background:#3f3830;color:#fff9ea;border-radius:50%;width:28px;height:28px;display:grid;place-items:center}
+.etername-item-sheet .etern-weapon-skill h3{margin:0;flex:1;font-family:var(--etern-font-title);font-size:1.25rem}
+.etername-item-sheet .etern-weapon-skill-header label{display:flex;align-items:center;gap:6px;font-size:.8rem;font-weight:700}
+.etername-item-sheet .etern-weapon-skill-description{margin:12px 0;line-height:1.5;white-space:pre-wrap;color:#514334}
+.etername-item-sheet .etern-weapon-skill-edit{padding-top:9px;border-top:1px dashed #b4a796}
+.etername-item-sheet .etern-weapon-skill-edit summary{cursor:pointer;font-weight:750}
+.etername-item-sheet .etern-weapon-fields--skill{grid-template-columns:repeat(2,minmax(0,1fr));padding-top:12px}
+.etername-sheet .etern-bonus-manager{margin:15px 0;border:2px solid var(--etern-color-border-strong);border-radius:12px;padding:13px 15px;background:rgba(255,255,255,.32)}
+.etername-sheet .etern-panel-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #aca395;padding-bottom:10px;margin-bottom:12px}
+.etername-sheet .etern-panel-heading h3{font-family:var(--etern-font-title);font-size:1.4rem;margin:0}
+.etername-sheet .etern-panel-heading button{max-width:175px;font-weight:bold}
+.etername-sheet .etern-bonus-list{display:grid;gap:7px}
+.etername-sheet .etern-bonus-line{display:grid;grid-template-columns:26px minmax(110px,1fr) minmax(180px,1.6fr) 75px 34px;gap:8px;align-items:center;padding:8px;background:rgba(254,253,249,.67);border:1px solid #c5bcac;border-radius:7px}
+.etername-sheet .etern-bonus-line input,.etername-sheet .etern-bonus-line select{min-width:0;width:100%;background:#fffdfa;border:1px solid #afa598;border-radius:5px;color:#312b27}
+.etername-sheet .etern-bonus-line input[type=checkbox]{width:auto}
+.etername-sheet .etern-bonus-line input[type=number]{text-align:center}
+.etername-sheet .etern-bonus-line--item{background:#e9eee2}
+.etername-sheet .etern-bonus-lock,.etername-sheet .etern-bonus-status{text-align:center}
+.etername-sheet .etern-muted{opacity:.75;margin:4px}
+@media(max-width:750px){.etername-item-sheet .etern-weapon-header{grid-template-columns:80px 1fr}.etername-item-sheet .etern-weapon-equip{grid-column:1/-1}.etername-item-sheet .etern-weapon-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.etername-sheet .etern-bonus-line{grid-template-columns:25px 1fr 1fr 65px 30px}}
+
+/* Les intitulés des compétences doivent rester lisibles sur le fond parchemin. */
+.etername-item-sheet .etern-weapon-skill .etern-weapon-skill-header h3 {
+  color: #302820;
+  text-shadow: none;
+  opacity: 1;
+}
+
+
+/* Armures et boucliers : mêmes panneaux parchemin que les armes. */
+.etername-item-sheet .etern-defense-saves {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 15px;
+}
+.etername-item-sheet .etern-defense-save {
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:8px 12px;background:#fffcf5;border:1px solid #c0b5a4;border-radius:7px;
+  color:#342d26;font-weight:700;
+}
+.etername-item-sheet .etern-defense-save input {
+  width:78px;text-align:center;flex-shrink:0;background:#fffdfa;color:#2d2925;
+  border:1px solid #a5998b;border-radius:6px;min-height:32px;
+}
+.etername-item-sheet .etern-defense-skill-fields {display:grid;gap:14px}
+.etername-item-sheet .etern-defense-skill-fields label {
+  display:grid;gap:7px;color:#342d26;font-weight:800;
+}
+.etername-item-sheet .etern-defense-skill-fields input,
+.etername-item-sheet .etern-defense-skill-fields textarea {
+  width:100%;background:#fffdfa;border:1px solid #a5998b;
+  border-radius:6px;padding:8px 10px;color:#2d2925;
+}
+@media(max-width:680px){.etername-item-sheet .etern-defense-saves{grid-template-columns:1fr}}

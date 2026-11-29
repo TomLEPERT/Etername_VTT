@@ -1,0 +1,517 @@
+[
+  {
+    "name": "Arbalète de poing",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1.0,
+      "base": "hand_crossbow",
+      "category": "mechanical",
+      "range": "24m",
+      "damage": "3d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "range",
+        "light",
+        "ammo",
+        "reload"
+      ],
+      "tagDetails": "1 main, portée (24m), légère, munition, rechargement",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Recharge rapide",
+          "nameEn": "Quick Reload",
+          "description": "Vous utilisez une action gratuite pour recharger une arbalète de poing.",
+          "descriptionEn": "You use a free action to reload a hand crossbow.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Ambidextre",
+          "nameEn": "Ambidextrous",
+          "description": "Vous pouvez effectuer une attaque ambidextre avec une arbalète de poing sans malus.",
+          "descriptionEn": "You can make an off-hand attack with a hand crossbow without penalty.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Contre-attaque",
+          "nameEn": "Counterattack",
+          "description": "Quand vous utilisez une sauvegarde d’esquive, vous pouvez effectuer une ATD sur l’attaquant en action gratuite.",
+          "descriptionEn": "When you use a dodge save, you may make a ranged attack against the attacker as a free action.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 16,
+        "pc": 0
+      },
+      "nameEn": "Hand Crossbow"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.hand_crossbow",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Arbalète légère",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "light_crossbow",
+      "category": "mechanical",
+      "range": "36m",
+      "damage": "5d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo",
+        "reload"
+      ],
+      "tagDetails": "2 mains, portée (36m), munition, rechargement",
+      "requirements": "2 RAI",
+      "skills": [
+        {
+          "name": "Recharge rapide",
+          "nameEn": "Quick Reload",
+          "description": "Vous utilisez une action ou l’action utiliser un objet pour recharger une arbalète légère.",
+          "descriptionEn": "You use an action or the Use an Object action to reload a light crossbow.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Tir critique",
+          "nameEn": "Critical Shot",
+          "description": "Quand vous effectuez une ATD avec une arbalète légère, les 6 inflige 2 DM au lieu d’un.",
+          "descriptionEn": "When you make a ranged attack with a light crossbow, 6s deal 2 DM instead of 1.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Précision",
+          "nameEn": "Precision",
+          "description": "Vous obtenez un bonus de +2 en PRD avec une arbalète légère.",
+          "descriptionEn": "You gain a +2 bonus to ranged attacks with a light crossbow.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 32,
+        "pc": 0
+      },
+      "nameEn": "Light Crossbow"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.light_crossbow",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Arbalète lourde",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "heavy_crossbow",
+      "category": "mechanical",
+      "range": "45m",
+      "damage": "6d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo",
+        "reload"
+      ],
+      "tagDetails": "2 mains, portée (45m), munition, rechargement",
+      "requirements": "2 RAI",
+      "skills": [
+        {
+          "name": "Recharge rapide",
+          "nameEn": "Quick Reload",
+          "description": "Vous utilisez une action ou l’action utiliser un objet pour recharger une arbalète lourde.",
+          "descriptionEn": "You use an action or the Use an Object action to reload a heavy crossbow.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Impact",
+          "nameEn": "Impact",
+          "description": "Quand vous effectuez une ATD avec une arbalète lourde et que vous infligez au moins la moitié de sa ROB en DM, alors la créature est repoussée de 3m.",
+          "descriptionEn": "When you make a ranged attack with a heavy crossbow and deal at least half the target’s ROB in damage, push it back 3 meters.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Anti-aérien",
+          "nameEn": "Anti-Air",
+          "description": "Quand vous effectuez une ATD avec une arbalète lourde contre une créature volante, vous obtenez un bonus de 3d6 DM et si vous infligez au moins la moitié de sa ROB en DM, alors la créature perd sa vitesse de vol jusqu'à la fin de son tour.",
+          "descriptionEn": "When you make a ranged attack with a heavy crossbow against a flying creature, you gain +3d6 DM, and if you deal at least half its ROB in DM, the creature must make a Resistance check (ROB) and loses its flying speed until the end of its turn.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 32,
+        "pc": 0
+      },
+      "nameEn": "Heavy Crossbow"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.heavy_crossbow",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Pétoire",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1.0,
+      "base": "pistol",
+      "category": "mechanical",
+      "range": "36m",
+      "damage": "4d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "range",
+        "light",
+        "powder",
+        "ammo",
+        "reload"
+      ],
+      "tagDetails": "1 main, portée (36m), légère, poudre, munition, rechargement",
+      "requirements": "4 RAI",
+      "skills": [
+        {
+          "name": "Maîtrise technique",
+          "nameEn": "Technical Mastery",
+          "description": "Vous utilisez l’action utiliser un objet pour recharger une pétoire. De plus, vous ne lancez plus de jet de poudre pour utiliser cette arme.",
+          "descriptionEn": "You use the Use an Object action to reload a pistol. In addition, you no longer make a powder check to use this weapon.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Ambidextre",
+          "nameEn": "Ambidextrous",
+          "description": "Vous pouvez effectuer une attaque ambidextre avec une pétoire sans malus.",
+          "descriptionEn": "You can make an off-hand attack with a pistol without penalty.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Contact",
+          "nameEn": "Point Blank",
+          "description": "Vous n’avez plus de malus pour effectuer une action Attaquer à distance dans la mêlée avec une pétoire.",
+          "descriptionEn": "You no longer take a penalty for making a ranged attack in melee with a pistol.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 16,
+        "pc": 0
+      },
+      "nameEn": "Pistol"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.pistol",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Arquebuse",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "arquebus",
+      "category": "mechanical",
+      "range": "45m",
+      "damage": "8d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo",
+        "powder",
+        "reload"
+      ],
+      "tagDetails": "2 mains, portée (45m), munition, poudre, rechargement",
+      "requirements": "4 RAI",
+      "skills": [
+        {
+          "name": "Maîtrise technique",
+          "nameEn": "Technical Mastery",
+          "description": "Vous utilisez une action pour recharger une arquebuse. De plus, vous ne lancez plus de jet de poudre pour utiliser cette arme.",
+          "descriptionEn": "You use an action to reload an arquebus. In addition, you no longer make a powder check to use this weapon.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Tir lointain",
+          "nameEn": "Long Shot",
+          "description": "Vous n'êtes pas affecté par le malus de Tir lointain quand vous effectuez une ATD avec une arquebuse.",
+          "descriptionEn": "You are not affected by the Long Shot penalty when making a ranged attack with an arquebus.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Tir perçant",
+          "nameEn": "Piercing Shot",
+          "description": "Les arquebuses obtiennent le tag puissant.",
+          "descriptionEn": "Arquebuses gain the Powerful tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 32,
+        "pc": 0
+      },
+      "nameEn": "Arquebus"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.arquebus",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Couleuvrine (C)",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "culverin_c",
+      "category": "mechanical",
+      "range": "60m",
+      "damage": "12d6",
+      "damageType": "fire",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo",
+        "powder",
+        "reload"
+      ],
+      "tagDetails": "2 mains, portée (60m), munition, poudre, rechargement",
+      "requirements": "6 RAI",
+      "skills": [
+        {
+          "name": "Maîtrise technique",
+          "nameEn": "Technical Mastery",
+          "description": "Vous ne lancez plus de jet de poudre pour utiliser une couleuvrine.",
+          "descriptionEn": "You no longer make a powder check to use a culverin.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Mortier",
+          "nameEn": "Mortar",
+          "description": "Quand vous effectuez une ATD avec une couleuvrine contre une Structures, doublez des DM infligés.",
+          "descriptionEn": "When you make a ranged attack with a culverin against a structure, double the DM dealt.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Impact",
+          "nameEn": "Impact",
+          "description": "Quand vous effectuez une ATD avec une couleuvrine et que vous infligez au moins la moitié de sa ROB en DM, alors la créature est repoussée de 3m et subit l’état renversé.",
+          "descriptionEn": "When you make a ranged attack with a culverin and deal at least half the target’s ROB in damage, the creature is pushed back 3 meters and suffers Knocked Down.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 32,
+        "pc": 0
+      },
+      "nameEn": "Culverin (C)"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.culverin_c",
+        "catalogRevision": 2
+      }
+    }
+  }
+]

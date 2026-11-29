@@ -1,0 +1,51 @@
+<form class="etername-item-sheet {{sheetCssClass}}" autocomplete="off" data-scrollable="true">
+  {{#if (eq sheetVariant "weapon")}}
+    {{> "systems/etername/templates/item/partials/weapon-sheet-content.hbs"}}
+  {{else}}
+    {{#if (eq sheetVariant "armor")}}
+      {{> "systems/etername/templates/item/partials/defense-sheet-content.hbs"}}
+    {{else}}
+      {{#if (eq sheetVariant "shield")}}
+        {{> "systems/etername/templates/item/partials/defense-sheet-content.hbs"}}
+      {{else}}
+        {{#if (eq sheetVariant "material")}}
+          {{> "systems/etername/templates/item/partials/material-sheet-content.hbs"}}
+        {{else}}
+          {{#if (eq sheetVariant "consumable")}}
+            {{> "systems/etername/templates/item/partials/consumable-sheet-content.hbs"}}
+          {{else}}
+            {{#if (eq sheetVariant "bag")}}
+              {{> "systems/etername/templates/item/partials/bag-sheet-content.hbs"}}
+            {{else}}
+              {{#if (eq sheetVariant "component")}}
+                {{> "systems/etername/templates/item/partials/component-sheet-content.hbs"}}
+              {{else}}
+              {{#if (eq sheetVariant "profession")}}
+                {{> "systems/etername/templates/item/partials/profession-sheet-content.hbs"}}
+              {{else}}
+                {{#if (eq sheetVariant "technique")}}
+                  {{> "systems/etername/templates/item/partials/technique-sheet-content.hbs"}}
+                {{else}}
+                  {{#if (eq sheetVariant "invocation")}}
+                    {{> "systems/etername/templates/item/partials/invocation-sheet-content.hbs"}}
+                  {{else}}
+                    {{#if (eq sheetVariant "species")}}
+                    {{> "systems/etername/templates/item/partials/species-sheet-content.hbs"}}
+                  {{else}}
+                  {{#if (eq sheetVariant "heritage")}}
+                      {{> "systems/etername/templates/item/partials/heritage-sheet-content.hbs"}}
+                    {{else}}
+                      {{> "systems/etername/templates/item/partials/item-sheet-content.hbs"}}
+                    {{/if}}
+                  {{/if}}
+                {{/if}}
+              {{/if}}
+            {{/if}}
+          {{/if}}
+        {{/if}}
+      {{/if}}
+    {{/if}}
+  {{/if}}
+  {{/if}}
+  {{/if}}
+</form>

@@ -1,0 +1,76 @@
+<header class="etern-weapon-header">
+  <img class="profile-img" src="{{item.img}}" data-edit="img" title="{{weaponEditor.name}}" width="90" height="90" />
+  <div class="etern-weapon-identity">
+    <span class="etern-weapon-overline">{{localize 'ETERN.WEAPON_UI.WEAPON'}}</span>
+    <input class="etern-weapon-name" name="{{weaponEditor.nameField}}" value="{{weaponEditor.name}}" placeholder="{{localize 'ETERN.WEAPON.NAME'}}" />
+  </div>
+  <label class="etern-weapon-equip"><input type="checkbox" name="system.equipped" {{checked system.equipped}} />
+    <span>{{localize 'ETERN.WEAPON.EQUIPPED'}}</span></label>
+</header>
+<nav class="sheet-tabs tabs item-sheet-tabs" data-group="primary">
+  <a class="item" data-tab="general">{{localize 'ETERN.WEAPON.TABS.GENERAL'}}</a>
+  <a class="item" data-tab="skills">{{localize 'ETERN.WEAPON.TABS.SKILLS'}}</a>
+  <a class="item" data-tab="enchantment">{{localize 'ETERN.WEAPON.TABS.ENCHANTMENT'}}</a>
+</nav>
+<div class="sheet-body etern-weapon-body">
+  <section class="tab" data-group="primary" data-tab="general">
+    <section class="etern-weapon-panel">
+      <h2>{{localize 'ETERN.WEAPON_UI.IDENTITY'}}</h2>
+      <div class="etern-weapon-fields">
+        <label>{{localize 'ETERN.WEAPON.CATEGORY.LABEL'}}
+          <select name="system.category">{{#each weaponEditor.categories as |choice|}}<option value="{{choice.value}}" {{#if choice.selected}}selected{{/if}}>{{choice.label}}</option>{{/each}}</select>
+        </label>
+        <label>{{localize 'ETERN.WEAPON_UI.REQUIREMENTS'}}
+          <input type="text" name="system.requirements" value="{{system.requirements}}" placeholder="—" />
+        </label>
+        <label>{{localize 'ETERN.WEAPON.WEIGHT'}}<input type="number" name="system.weight" step="0.1" min="0" value="{{system.weight}}" /></label>
+        <label>{{localize 'ETERN.WEAPON_UI.PRICE_PA'}}<input type="number" name="system.price.pa" step="1" min="0" value="{{weaponEditor.pricePa}}" /></label>
+      </div>
+    </section>
+    <section class="etern-weapon-panel">
+      <h2>{{localize 'ETERN.UI.CORE_STATS'}}</h2>
+      <div class="etern-weapon-fields">
+        <label>{{localize 'ETERN.WEAPON.DAMAGE'}}<input name="system.damage" value="{{system.damage}}" /></label>
+        <label>{{localize 'ETERN.WEAPON.DAMAGE_TYPE'}}<input name="system.damageType" value="{{system.damageType}}" /></label>
+        <label>{{localize 'ETERN.WEAPON.RANGE'}}<input name="system.range" value="{{system.range}}" /></label>
+        <label>{{localize 'ETERN.WEAPON.PRECISION_BASE'}}<select name="system.precisionBase">
+          {{#each precisionChoices}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{value}}</option>{{/each}}
+        </select></label>
+        <label>{{localize 'ETERN.WEAPON.PRECISION_BONUS'}}<input type="number" name="system.precisionBonus" value="{{system.precisionBonus}}" step="1" /></label>
+        <label class="etern-weapon-wide">{{localize 'ETERN.WEAPON.TAGS.LABEL'}}<input name="system.tagDetails" value="{{system.tagDetails}}" /></label>
+      </div>
+    </section>
+    <section class="etern-weapon-panel"><h2>{{localize 'ETERN.WEAPON.DESCRIPTION'}}</h2>
+      <textarea name="system.description" rows="6">{{system.description}}</textarea>
+    </section>
+  </section>
+  <section class="tab" data-group="primary" data-tab="skills">
+    <div class="etern-weapon-skills">
+      {{#each weaponEditor.skills as |skill|}}
+      <article class="etern-weapon-skill">
+        <header class="etern-weapon-skill-header">
+          <div class="etern-weapon-skill-number">{{skill.index}}</div>
+          <h3>{{#if skill.hasName}}{{skill.name}}{{else}}{{localize 'ETERN.WEAPON_UI.NEW_SKILL'}} {{skill.number}}{{/if}}</h3>
+          <label><input type="checkbox" name="system.skills.{{skill.index}}.learned" {{checked skill.learned}} />{{localize 'ETERN.WEAPON.SKILL.LEARNED'}}</label>
+          <label><input type="checkbox" name="system.skills.{{skill.index}}.active" {{checked skill.active}} />{{localize 'ETERN.BONUS_ENTRIES.ACTIVE'}}</label>
+        </header>
+        {{#if skill.hasDescription}}<p class="etern-weapon-skill-description">{{skill.description}}</p>{{/if}}
+        <details class="etern-weapon-skill-edit">
+          <summary>{{localize 'ETERN.WEAPON_UI.EDIT_SKILL'}}</summary>
+          <div class="etern-weapon-fields etern-weapon-fields--skill">
+            <label>{{localize 'ETERN.WEAPON.SKILL.NAME'}}<input name="{{skill.nameField}}" value="{{skill.name}}" /></label>
+            <label>{{localize 'ETERN.WEAPON.SKILL.DESCRIPTION'}}<textarea name="{{skill.descriptionField}}" rows="3">{{skill.description}}</textarea></label>
+            <label>{{localize 'ETERN.WEAPON_UI.BONUS_TARGET'}}<select name="system.skills.{{skill.index}}.effects.0.target">
+              {{#each skill.targetChoices as |choice|}}<option value="{{choice.value}}" {{#if choice.selected}}selected{{/if}}>{{choice.label}}</option>{{/each}}
+            </select></label>
+            <label>{{localize 'ETERN.WEAPON_UI.BONUS_VALUE'}}<input type="number" name="system.skills.{{skill.index}}.effects.0.value" step="1" value="{{skill.bonusValue}}" /></label>
+          </div>
+        </details>
+      </article>
+      {{/each}}
+    </div>
+  </section>
+  <section class="tab" data-group="primary" data-tab="enchantment">
+    {{> "systems/etername/templates/item/partials/enchantment-panel.hbs"}}
+  </section>
+</div>

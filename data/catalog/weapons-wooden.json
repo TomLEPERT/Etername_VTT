@@ -1,0 +1,840 @@
+[
+  {
+    "name": "Bâton",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1.0,
+      "base": "staff",
+      "category": "wooden",
+      "range": "melee",
+      "damage": "FOR/2d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRC",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "temporary"
+      ],
+      "tagDetails": "1 main, temporaire",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Polyvalent",
+          "nameEn": "Versatile",
+          "description": "Les bâtons que vous maniés obtiennent le tag polyvalent (2d6)",
+          "descriptionEn": "The staves you wield gain the Versatile (2d6) tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Position défensive",
+          "nameEn": "Defensive Stance",
+          "description": "Quand vous maniez un bâton et que vous êtes en Position défensive (C), vous obtenez un bonus de +2 en DEF supplémentaire.",
+          "descriptionEn": "While wielding a staff and in Defensive Stance (C), you gain an additional +2 DEF bonus.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Arme de réaction",
+          "nameEn": "Reactive Weapon",
+          "description": "Quand vous maniez un bâton, votre sauvegarde de parade est améliorée de 2.",
+          "descriptionEn": "While wielding a staff, your parry save is improved by 2.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "saves.parry",
+              "value": 2
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 12,
+        "pc": 0
+      },
+      "nameEn": "Staff"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.staff",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Bâton de mage",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1.0,
+      "base": "mage_staff",
+      "category": "wooden",
+      "range": "melee",
+      "damage": "FOR/2d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRM",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "temporary"
+      ],
+      "tagDetails": "1 main, temporaire",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Auto-défense",
+          "nameEn": "Self-Defense",
+          "description": "Vous obtenez un bonus de +3 en DEF quand vous combattez avec un bâton de mage.",
+          "descriptionEn": "You gain a +3 DEF bonus while fighting with a mage staff.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "combat.def",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "Arme de mage",
+          "nameEn": "Mage Weapon",
+          "description": "Vos sorts infligent 2d6 DM supplémentaire avec un bâton de mage.",
+          "descriptionEn": "Your spells deal 2 additional d6 damage while using a mage staff.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Arme de réaction",
+          "nameEn": "Reactive Weapon",
+          "description": "Quand vous maniez un bâton de mage, votre sauvegarde de parade est améliorée de 2.",
+          "descriptionEn": "While wielding a staff, your parry save is improved by 2.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "saves.parry",
+              "value": 2
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 31,
+        "pc": 0
+      },
+      "nameEn": "Mage Staff"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.mage_staff",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Javeline",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1.0,
+      "base": "javelin",
+      "category": "wooden",
+      "range": "18m",
+      "damage": "FOR/2d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "throw"
+      ],
+      "tagDetails": "1 main, lancer (18m)",
+      "requirements": "2 HAB",
+      "skills": [
+        {
+          "name": "Habile",
+          "nameEn": "Skilled",
+          "description": "Quand vous effectuez une ATC ou ATD avec une javeline, vous ajoutez HAB/2 d6 aux DM.",
+          "descriptionEn": "When you make a melee or ranged attack with a javelin, add HAB/2 d6 to the damage.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Grand lancer",
+          "nameEn": "Long Throw",
+          "description": "La portée de lancer est de 36 m.",
+          "descriptionEn": "Throwing range becomes 36 m.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "À découvert",
+          "nameEn": "Exposed",
+          "description": "Quand vous effectuez une ATC avec une javeline, vous annulez le bonus de DEF du bouclier de la cible.",
+          "descriptionEn": "When you make a melee attack with a javelin, you cancel the target's shield DEF bonus.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 6,
+        "pc": 0
+      },
+      "nameEn": "Javelin"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.javelin",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Arc court",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 1.0,
+      "base": "shortbow",
+      "category": "wooden",
+      "range": "24m",
+      "damage": "PER/2d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo"
+      ],
+      "tagDetails": "2 mains, portée (24m), munition",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Précision",
+          "nameEn": "Precision",
+          "description": "Quand vous effectuez une ATD avec un arc court, vous obtenez un bonus de +1 en PRD.",
+          "descriptionEn": "When you make a ranged attack with a shortbow, you gain a +1 attack bonus.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Courte portée",
+          "nameEn": "Short Range",
+          "description": "Quand vous effectuez une ATD avec un arc court et que vous ciblez une créature à la moitié de sa portée maximale, vous obtenez un bonus de 2d6 au DM.",
+          "descriptionEn": "When you make a ranged attack with a shortbow against a creature within half its maximum range, you gain +2d6 DM.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Dans le mille",
+          "nameEn": "Bullseye",
+          "description": "Vous n’êtes pas affecté par le malus pour une action Attaquer à distance dans la mêlée quand vous effectuez une ATD avec un arc court.",
+          "descriptionEn": "You are not affected by the penalty for making a ranged attack in melee when using a shortbow.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 72,
+        "pc": 0
+      },
+      "nameEn": "Shortbow"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.shortbow",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Arc long",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "longbow",
+      "category": "wooden",
+      "range": "36m",
+      "damage": "PER/2d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo"
+      ],
+      "tagDetails": "2 mains, portée (36m), munition",
+      "requirements": "3 FOR",
+      "skills": [
+        {
+          "name": "Précision",
+          "nameEn": "Precision",
+          "description": "Quand vous effectuez une ATD avec un arc long, vous obtenez un bonus de +3 en PRD.",
+          "descriptionEn": "When you make a ranged attack with a longbow, you gain a +3 attack bonus.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Tir lointain",
+          "nameEn": "Long Shot",
+          "description": "Vous n'êtes pas affecté par le malus quand vous effectuez une action Tir lointain avec un arc long.",
+          "descriptionEn": "You are not affected by the penalty when taking a Long Shot action with a longbow.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Tir critique",
+          "nameEn": "Critical Shot",
+          "description": "Quand vous effectuez une ATD avec un arc long, les 6 infligent 2 DM au lieu d’un.",
+          "descriptionEn": "When you make a ranged attack with a longbow, 6s deal 2 DM instead of 1.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 72,
+        "pc": 0
+      },
+      "nameEn": "Longbow"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.longbow",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Baguette",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "wand",
+      "category": "wooden",
+      "range": "melee",
+      "damage": "MAG/2d6",
+      "damageType": "magic",
+      "precisionBase": "PRM",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "light"
+      ],
+      "tagDetails": "1 mains, légère",
+      "requirements": "1 MAG",
+      "skills": [
+        {
+          "name": "Précision",
+          "nameEn": "Precision",
+          "description": "Vous obtenez un bonus de +3 en PRM avec une baguette.",
+          "descriptionEn": "You gain a +3 PRM bonus with a wand.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Catalyseur",
+          "nameEn": "Catalyst",
+          "description": "Vous obtenez 1 de puissance pour lancer un sort avec une baguette.",
+          "descriptionEn": "You gain 1 Power when casting a spell with a wand.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Arme de mage",
+          "nameEn": "Mage Weapon",
+          "description": "Vos sorts infligent 1d6 DM supplémentaire avec une baguette.",
+          "descriptionEn": "Your spells deal an extra 1d6 DM with a wand.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 31,
+        "pc": 0
+      },
+      "nameEn": "Wand"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.wand",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Arc de Guerre",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 2.0,
+      "base": "war_bow",
+      "category": "wooden",
+      "range": "45m",
+      "damage": "FOR/2d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo"
+      ],
+      "tagDetails": "2 mains, portée (45m), munition",
+      "requirements": "4 FOR",
+      "skills": [
+        {
+          "name": "Anti-aérien",
+          "nameEn": "Anti-Air",
+          "description": "Quand vous effectuez une ATD avec un arc de guerre contre une créature volante, vous obtenez un bonus de 1d6 DM et si vous infligez au moins la moitié de sa ROB en DM, alors la créature perd sa vitesse de vol jusqu'à la fin de son tour.",
+          "descriptionEn": "When you make a ranged attack with a war bow against a flying creature, you gain +1d6 DM, and if you deal at least half its ROB in DM, the creature must make a Resistance check (ROB) and loses its flying speed until the end of its turn.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Percé",
+          "nameEn": "Piercing",
+          "description": "Les arcs de guerre, obtienne le tag puissant.",
+          "descriptionEn": "War bows gain the Powerful tag.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Surpuissant",
+          "nameEn": "Overwhelming",
+          "description": "Désormais vous infligez FOR d6 DM avec un arc de guerre.",
+          "descriptionEn": "You now deal STR d6 DM with a war bow.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 72,
+        "pc": 0
+      },
+      "nameEn": "War Bow"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.war_bow",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Sarbacane",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "blowgun",
+      "category": "wooden",
+      "range": "18m",
+      "damage": "3d6",
+      "damageType": "piercing",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "twoHands",
+        "range",
+        "ammo"
+      ],
+      "tagDetails": "2 mains, portée (18m), munition",
+      "requirements": "3 ROB",
+      "skills": [
+        {
+          "name": "Portée",
+          "nameEn": "Range",
+          "description": "La portée de tir est de 24m.",
+          "descriptionEn": "Range becomes 24 m.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Courte portée",
+          "nameEn": "Short Range",
+          "description": "Quand vous effectuez une ATD avec une sarbacane et que vous ciblez une créature à la moitié de sa portée maximale, vous obtenez un bonus de 2d6 au DM.",
+          "descriptionEn": "When you make a ranged attack with a blowgun against a creature within half its maximum range, you gain +2d6 DM.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Dans le mille",
+          "nameEn": "Bullseye",
+          "description": "Vous n’êtes pas affecté par le malus pour une action Attaquer à distance dans la mêlée quand vous effectuez une ATD avec une sarbacane.",
+          "descriptionEn": "You are not affected by the penalty for making a ranged attack in melee when using a blowgun.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 12,
+        "pc": 0
+      },
+      "nameEn": "Blowgun"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.blowgun",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Fronde",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "sling",
+      "category": "wooden",
+      "range": "24m",
+      "damage": "FOR/2d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "range",
+        "ammo",
+        "temporary"
+      ],
+      "tagDetails": "1 main, portée (24m), munition, temporaire",
+      "requirements": "",
+      "skills": [
+        {
+          "name": "Assommeur",
+          "nameEn": "Stunner",
+          "description": "Vous obtenez un bonus de 1 dé supplémentaire quand vous effectuez une Frappe non léthal avec une fronde.",
+          "descriptionEn": "You gain 1 extra die when you make a non-lethal strike with a sling.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Portée",
+          "nameEn": "Range",
+          "description": "La portée de tir est de 30m.",
+          "descriptionEn": "Range becomes 30 m.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Courbe",
+          "nameEn": "Curve",
+          "description": "Quand vous effectuez une ATD avec une fronde, vous pouvez donner un effet de courbe à votre tir.",
+          "descriptionEn": "When you make a ranged attack with a sling, you may give your shot a curved trajectory.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 6,
+        "pc": 0
+      },
+      "nameEn": "Sling"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.sling",
+        "catalogRevision": 2
+      }
+    }
+  },
+  {
+    "name": "Boomerang",
+    "type": "weapon",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "system": {
+      "quantity": 1,
+      "location": "backpack",
+      "description": "",
+      "equipped": false,
+      "weight": 0.3,
+      "base": "boomerang",
+      "category": "wooden",
+      "range": "36m",
+      "damage": "FOR/2d6",
+      "damageType": "bludgeoning",
+      "precisionBase": "PRD",
+      "precisionBonus": 0,
+      "tags": [
+        "oneHand",
+        "throw",
+        "temporary",
+        "boomerang"
+      ],
+      "tagDetails": "1 main, lancer (36m), temporaire, boomerang",
+      "requirements": "3 AGI",
+      "skills": [
+        {
+          "name": "Assommeur",
+          "nameEn": "Stunner",
+          "description": "Vous obtenez un bonus de 1 dé supplémentaire quand vous effectuez une Frappe non léthal avec un boomerang.",
+          "descriptionEn": "You gain 1 extra die when you make a non-lethal strike with a boomerang.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Double touche",
+          "nameEn": "Double Hit",
+          "description": "Quand vous effectuez une ATD avec un boomerang, vous pouvez toucher une seconde cible qui est dans la trajectoire du boomerang.",
+          "descriptionEn": "When you make a ranged attack with a boomerang, you may hit a second target that lies in the boomerang's path.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "Retour",
+          "nameEn": "Return",
+          "description": "Quand vous effectuez une ATD avec un Boomerang, vous pouvez relancer jusqu'à 2 dés.",
+          "descriptionEn": "When you make a ranged attack with a boomerang, you may reroll up to 2 dice.",
+          "learned": false,
+          "active": false,
+          "effects": [
+            {
+              "target": "",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "pp": 0,
+        "rc": 0,
+        "po": 0,
+        "pa": 6,
+        "pc": 0
+      },
+      "nameEn": "Boomerang"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "weapon.boomerang",
+        "catalogRevision": 2
+      }
+    }
+  }
+]

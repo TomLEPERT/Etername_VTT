@@ -1,0 +1,1910 @@
+[
+  {
+    "_id": "fccd2463b52df542",
+    "name": "Esquive",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Votre sauvegarde d’esquive est améliorée de 1",
+      "xpCost": 0,
+      "sourceReference": "guerrier:duelliste:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:duelliste:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": "Dodge"
+      }
+    }
+  },
+  {
+    "_id": "f68695abaab86303",
+    "name": "Ambidextre",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Les attaques ambidextres ne sont plus des actions complexes (C).\nAttaques ambidextres (C)\nAttaquer avec une arme dans chaque main est une action complexe (C), chacune des attaques inflige des DM normaux. Vous devez manier une arme légère dans votre main faible. Les attaques se font avec un désavantage et un malus de -3 en précision.",
+      "xpCost": 0,
+      "sourceReference": "guerrier:duelliste:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:duelliste:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": "Ambidextrous"
+      }
+    }
+  },
+  {
+    "_id": "de3c800289fc317a",
+    "name": "Signature de maître",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez vous créer un nom reconnu (exemple : La lame de minuit). Un PNJ informé peut réagir différemment : crainte, admiration, défi. Un rival peut même apparaitre au cours de votre aventure.\nBrandir votre titre vous octroi un dé supplémentaire pour les tests de caractéristique AUR et BAG, liée au social.",
+      "xpCost": 0,
+      "sourceReference": "guerrier:duelliste:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:duelliste:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "c53777bde8c3d34a",
+    "name": "Brutalité",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Quand vous effectuez une ATC, la créature coche la case supérieure si elle utilise une sauvegarde.",
+      "xpCost": 0,
+      "sourceReference": "guerrier:brute:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:brute:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "8e1a4fc537659998",
+    "name": "Ininterrompu",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "À chaque fois que vous réduisez un adversaire à 0 PV avec une ATC, vous bénéficiez d’une action d’attaque gratuite sur un autre adversaire dans votre zone de contrôle.",
+      "xpCost": 0,
+      "sourceReference": "guerrier:brute:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:brute:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "7cefba495e47bf32",
+    "name": "Présence",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Ce passif utilise une piste de progression d’une difficulté égale à 3 + AUR/2. Au début du combat, tous les adversaires qui vous ont à portée de vue effectue un test de caractéristique INS. Vous obtenez un emplacement de statistique face aux créatures qui n’ont pas atteint l’objectif de la piste de progression.\nA chaque tour, ils peuvent utiliser leurs actions pour faire progresser cette piste en effectuant un test de caractéristique RAI.\nDans les scènes narrative votre présence donne un avantage pour intimider à vous et vos allier à proximité. Inversement, tenter de convaincre pacifiquement devient plus difficile : les gens vous craignent et vous infligez un désavantage pour tous les tests liés.\nAmélioration :\n4 XP : choisissez une des option suivante (non cumulable)\nChaque créature vous voit comme une menace bien plus grande que les autres, et vont chercher à vous attaquer en priorité tant que cela leur est possible.\nChaque créature vous voit comme un danger mortel qu’il leur faut absolument éviter, et vont chercher à vous éviter voir à vous fuir.\nChaque créature qui échoue ce test est tétanisée et incapable d’agir sauf pour faire progresser la piste de progression.",
+      "xpCost": 0,
+      "sourceReference": "guerrier:brute:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:brute:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "8ed04ac4dc14fb87",
+    "name": "Rage",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous êtes de nature colérique, plus le temps passe, plus vous devenez enragé. Cette furie modéliser par une piste de progression de difficulté 1, 3, 5, 7 et 9 qui représente les 5 paliers de rage.\nVous obtenez des bonus à partir du palier 1.\nPalier\nPalier 0\tProgression 0\tCalme\nPalier 1\tProgression 1\tRogne\nPalier 2\tProgression 3\tColère\nPalier 3\tProgression 5\tRage\nPalier 4\tProgression 7\tFureur\nPalier 5\tProgression 9\tFolie sanguinaire\n\nÀ la fin de votre tour de jeu, effectuez un test de caractéristique INS. Votre palier de rage correspond à l’objectif le plus haute atteint.\nVous obtenez 1 de puissance supplémentaire par palier atteint.\nSi vous atteignez au moins le palier Fureur, vous devenez fou de rage et attaquer la créature la plus proche.",
+      "xpCost": 0,
+      "sourceReference": "guerrier:berserker:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:berserker:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": "Rage"
+      }
+    }
+  },
+  {
+    "_id": "f4ddb2743ef4efab",
+    "name": "Résistance naturelle",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Votre sauvegarde insensible à la douleur est améliorée de 1.",
+      "xpCost": 0,
+      "sourceReference": "guerrier:berserker:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:berserker:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "985c1e148fc41128",
+    "name": "Maniement lourd",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez désormais porter des armes à 2 mains avec une seule main, cependant leur prérequis est doublé.\nAmélioration :\n6 XP : Si vous avez au moins le double du prérequis d’une arme à 2 mains et que vous la maniez à 2 mains, alors vous obtenez cette caractéristique divisée par 2, 1d6 DM supplémentaire.\n6 XP : Si vous avez au moins le double du prérequis d’une arme à 1 main, vous obtenez un bonus de cette caractéristique divisé par 2 en PRC.",
+      "xpCost": 0,
+      "sourceReference": "guerrier:berserker:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:berserker:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "cb026c31739b49ce",
+    "name": "Garder l’avantage",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Lorsque vous réussissez une technique avec la clé opposition, vous vous soignez de 1 PV.\nAmélioration :\n3 XP : vous soignez 1 PV supplémentaire.",
+      "xpCost": 0,
+      "sourceReference": "guerrier:combattant:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:combattant:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "71fac72272658ea1",
+    "name": "Prévisible",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Lorsque vous subissez une action complexe (C) que vous avez déjà subi pendant le combat, vous pouvez décochez une case dans une fourchette de 1 de la sauvegarde choisie.\nAmélioration :\n3 XP : augmentez de 1 la fourchette.\n2 XP : choisissez la sauvegarde affectée par Prévisible. (Non cumulable).",
+      "xpCost": 0,
+      "sourceReference": "guerrier:combattant:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:combattant:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d1622ab376314829",
+    "name": "Parade risquée",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Après avoir eu connaissance du résultat d’une attaque subie, vous pouvez effectuer un test en opposition (Carac d’attaque vs Carac d’attaque). Si le test est réussi, l'attaque est annulée, et si le porteur de l’attaque se trouve dans votre zone de contrôle, vous pouvez effectuer une attaque d’opportunité sur l'attaquant.\nSi la parade échoue, vous subissez le double des DM que vous auriez dû subir et ce passif n’est plus utilisable jusqu'à la fin du combat.",
+      "xpCost": 0,
+      "sourceReference": "guerrier:combattant:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:combattant:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "e3bd6e8a0a1615f7",
+    "name": "Combat monté",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous n’avez plus de malus pour attaquer ou lancer un sort sur une monture. De plus monter ou descendre d'une monture est une action gratuite.",
+      "xpCost": 0,
+      "sourceReference": "guerrier:cavalier:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:cavalier:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "18dc9aabd7f11332",
+    "name": "Choc de cavalerie",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si c’est votre première attaque du tour, elle bénéficie d’un bonus de +2 en PRC et +2D6 DM.",
+      "xpCost": 0,
+      "sourceReference": "guerrier:cavalier:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:cavalier:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "3de03d8ee51ab350",
+    "name": "Maîtrise équestre",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez tenter un test de caractéristique HAB difficulté 2 pour le réduire d’un tour la durée des états subit par votre monture.\nAmélioration :\n3 XP : Vous pouvez ignorer les malus de terrain difficile tant que vous êtes sur votre montures.",
+      "xpCost": 0,
+      "sourceReference": "guerrier:cavalier:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:guerrier:cavalier:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "c4e72d505c32f6e1",
+    "name": "Travail d'équipe",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Quand vous effectuez un test en coopération, vous n’êtes pas désavantagé.",
+      "xpCost": 0,
+      "sourceReference": "appuis:soldat:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:appuis:soldat:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "40ce5075bac23287",
+    "name": "Sacrifiable",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous vous relevez immédiatement lorsque vous avez cochez la dernière case de vos PV, vous effectuez votre test de caractéristique ROB pour les blessures graves.  Seule une mort définitive peut vous stopper pour de bon.",
+      "xpCost": 0,
+      "sourceReference": "appuis:soldat:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:appuis:soldat:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "932402ce3bf0b9c4",
+    "name": "Rituel de camp",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Avant de dormir, vous effectuez un petit rituel (nettoyer arme, chanter une phrase). Vos compagnons y voient un signe de sérieux et réconfortant. Vous et vos compagnons récupère décochez une case de PV au choix.",
+      "xpCost": 0,
+      "sourceReference": "appuis:soldat:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:appuis:soldat:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "573226160b4d8ce5",
+    "name": "Gardien",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "À la fin de votre tour, vous pouvez choisir une créature dans votre zone de contrôle pour lui appliquer une garde. Vous pouvez utiliser votre action de réaction pour lui octroyer votre sauvegarde de parade.",
+      "xpCost": 0,
+      "sourceReference": "appuis:protecteur:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:appuis:protecteur:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "c0a1214f4fd61289",
+    "name": "Incassable",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous doublez la DEF de base (sans compter les enchantements) octroyée par votre armure. De plus, vous ignorez l’état douleur.",
+      "xpCost": 0,
+      "sourceReference": "appuis:protecteur:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:appuis:protecteur:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "15b743e6df46b001",
+    "name": "Langage hermétique",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous parlez en termes savants, ce qui peut impressionner, rebuter ou attirer des disciples.\nVous pouvez utiliser votre SAV au lieu de votre BAG pour un test de caractéristique liée au social.",
+      "xpCost": 0,
+      "sourceReference": "appuis:academique:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:appuis:academique:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "a3a0e4fe94c5b53d",
+    "name": "Réserve magique",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "1 fois par repos long, vous pouvez lancer un sort sans utiliser de source d'énergie (PM ou emplacement de sort). Les améliorations de sort coûtent toujours des PM ou des emplacements de sort.\nAmélioration :\n3 XP : augmenter de 1 la limite de sort gratuit par long repos.",
+      "xpCost": 0,
+      "sourceReference": "appuis:academique:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:appuis:academique:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "c11be324974aab69",
+    "name": "Bouclier de mana",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Quand vous lancez un sort de rituel, vous obtenez un bouclier de mana qui absorbe les DM d’une valeur égale au nombre de réussite du test.",
+      "xpCost": 0,
+      "sourceReference": "appuis:academique:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:appuis:academique:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "64dc2e9cd549b765",
+    "name": "Maître du destin",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Lors d’un combat, vous obtenez un Point de Commandement au début de chaque tour de jeu pour un maximum de 1. Vous pouvez consommer un Point de Commandement pour octroyer un emplacement de statistique à une créature.\nAmélioration :\n3 XP : augmentez de 1 le nombre maximum de points de commandement.",
+      "xpCost": 0,
+      "sourceReference": "appuis:stratege:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:appuis:stratege:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "43729e79d8e41409",
+    "name": "Pilier du groupe",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Tant que vous n’êtes pas tombé inconscient durant ce combat, vos alliés obtiennent 2 emplacements de statistique.",
+      "xpCost": 0,
+      "sourceReference": "appuis:stratege:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:appuis:stratege:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "82d5bd2bbfc4949c",
+    "name": "Vision d’échiquier",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer un plan, plus ou moins censé que vous exposez à votre groupe et au MJ. Tant que vous ou vos alliées suivent le plan vous obtenez un avantage sur tous vos tests. Cependant si un imprévu survient alors vous subissez un désavantage sur tous les tests liés à cet imprévu.",
+      "xpCost": 0,
+      "sourceReference": "appuis:stratege:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:appuis:stratege:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "28ff0d594a9546c6",
+    "name": "Notes",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Au début de votre tour, si vous jouez une Hymne, vous pouvez dépenser 3 PM pour créer jusqu'à 1D3 notes de musiques qui viennent flotter autour de vous. Vous pouvez effectuer un ATM pour une action de réaction et envoyer ces notes de musique sur une cible à 9m. La créature subit 1d6 DM Magique par note accumulée.",
+      "xpCost": 0,
+      "sourceReference": "appuis:barde:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:appuis:barde:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "15516c745460b958",
+    "name": "Danse et chanson",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Tant que vous jouez une Hymne, vos ATC obtiennent un bonus de AUR/2 d6 DM et vous obtenez AUR/2 en DEF.",
+      "xpCost": 0,
+      "sourceReference": "appuis:barde:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:appuis:barde:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "387c4605d2611a36",
+    "name": "Druide",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Une fois par jour, vous pouvez effectuer une communion avec la nature de 10 min. Vous récupérez INS d6 PS. Vous ne pouvez effectuer cette communion que dans un lieu où la végétation est majoritaire.\nEffectuer une action qui nuirait à la nature entraînera une perte de PS plus ou moins importante selon la gravité de l’acte. Cela peut aller jusqu'à la perte temporaire, voire permanente, de vos pouvoirs.",
+      "xpCost": 0,
+      "sourceReference": "disciple:druide:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:druide:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": "Druid"
+      }
+    }
+  },
+  {
+    "_id": "c266fd1e757b0d53",
+    "name": "Tatouage druidique",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous possédez un tatouage. À chaque fois que vous effectuez un sort qui inflige des DM ou qui soigne une créature, le tatouage s'étend et vous obtenez une charge druidique. À la fin de chaque combat, le tatouage revient à son état d’origine et vous perdez toutes vos charges. Vous obtenez un bonus de +1d6 DM et 1 PV soigné par charge.",
+      "xpCost": 0,
+      "sourceReference": "disciple:druide:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:druide:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "57af1af308d13713",
+    "name": "Transformation animale",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser une action complexe pour vous transformez en une créature de l'archétype bête proposé. Vous perdez toutes vos techniques pendant la durée de la transformation. Vous devez utiliser une action pour reprendre votre forme originelle.",
+      "xpCost": 0,
+      "sourceReference": "disciple:druide:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:druide:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "30eed7c2a36c0169",
+    "name": "Occultiste",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous récupérez SAV D6 PS après chaque repos long.\nEffectuer une action qui nuirait au pacte fait avec l’entité entraînera une perte de PS plus ou moins importante selon la gravité de l’acte. Cela peut aller jusqu'à la perte temporaire, voire permanente, de vos pouvoirs.",
+      "xpCost": 0,
+      "sourceReference": "disciple:occultiste:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:occultiste:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": "Occultist"
+      }
+    }
+  },
+  {
+    "_id": "c06105f1ec7a1dab",
+    "name": "Connaissance impie",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous connaissez les malédictions et pouvez les identifiés afin de trouver d’y mettre fin.",
+      "xpCost": 0,
+      "sourceReference": "disciple:occultiste:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:occultiste:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d2041fe690a575e7",
+    "name": "Entité supérieure",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous avez passé un pacte avec une entité supérieure, c'est cette entité qui vous octroie vos pouvoirs et défini vos condition, mécanique et états disponibles.",
+      "xpCost": 0,
+      "sourceReference": "disciple:occultiste:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:occultiste:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "c31ab52cff5e6f9b",
+    "name": "Cristal de sang",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Quand vous achevez une créature avec cette arme, le rubis de sang se remplit d’une énergie écarlate. Vous obtenez une charge de mort. Vous pouvez stocker jusqu'à 1 charges maximum.\nPour une action de réaction, vous pouvez consommer une charge et soignez 1 PV.\nAmélioration :\n4 XP : augmentez de 1 le maximum de charge disponible.\n3 XP : Soignez 1 PV supplémentaire",
+      "xpCost": 0,
+      "sourceReference": "disciple:necrorubis-lame-de-l-abime:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:necrorubis-lame-de-l-abime:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "7443795a032af7f6",
+    "name": "Cœur d’abîme",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Tant que vous portez Nécrorubis, vous êtes immunisé aux états mentaux (peur, folie, charmer).",
+      "xpCost": 0,
+      "sourceReference": "disciple:necrorubis-lame-de-l-abime:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:necrorubis-lame-de-l-abime:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "6d9f078ebc2a9774",
+    "name": "Modification corporelle",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez choisir une modification corporelle et obtenir ses bonus.\nTentacule : un tentacule pousse sur votre dos, il possède son action à part entière.\nBranchies : vous pouvez respirer sous l’eau.\nMembres palmés : vous obtenez une vitesse de nage de 18m.\nMutation génétique : vous soignez 2 PV au début de votre tour et l’état saignement s'arrête après une itération.\nSerres perforantes : vous obtenez des serres, la cible coche la case supérieure si elle utilise une sauvegarde lorsque vous attaquez avec.\nPince broyeuse : une de vos mains est remplacée par une pince colossale qui inflige le double des DM au structure et qui réduit de 1 la DEF octroyé par les armures, cumulable.\nPeau écailleuse : vous obtenez une armure naturelle d’écaille.\nAmélioration :\n6 XP : vous pouvez choisir une nouvelle modification corporelle.",
+      "xpCost": 0,
+      "sourceReference": "disciple:zhalis-titan-des-profondeurs:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:zhalis-titan-des-profondeurs:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "eaa11802d9b48c5c",
+    "name": "Sceau de Vrarrag",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous effectuez un test de caractéristique MAG difficulté 1 sur un objet magique, un livre de connaissance ou une créature que Vrarrag trouve intéressante. L’objet ou la créature se retrouve envoyé dans l’antre de Vrarrag pour être ajouté à son immense collection. Dans le cas d’une créature, elle doit être vaincue et vivante.",
+      "xpCost": 0,
+      "sourceReference": "disciple:vrarrag:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:vrarrag:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "41d43f04fe203f68",
+    "name": "Regard du Collectionneur",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Lorsque vous observez une créature durant un tour complet, vous apprenez automatiquement l'une des informations suivantes :\n•\tUn point faible\n•\tUn point fort\n•\tUn pouvoir particulier\n•\tSa valeur aux yeux de Vrarrag\nLe MJ choisit l'information révélée.",
+      "xpCost": 0,
+      "sourceReference": "disciple:vrarrag:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:vrarrag:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "9d1e7d054850d7da",
+    "name": "Chasseur de tête",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Lorsque vous tuez une créature possédant au moins une technique ou un passif remarquable, vous pouvez lui arracher le crâne et l'accrocher à votre ceinture.\nChaque crâne conserve le souvenir d'un unique pouvoir.\nÀ tout moment, vous pouvez briser un crâne pour utiliser immédiatement cette technique ou ce passif.\nLes techniques utilisent votre MAG à la place de leur caractéristique habituelle.\nLes passifs nécessitent une action ainsi qu'un test de MAG pour être éveillés et restent actifs pendant 3 tours.\nAprès utilisation, le crâne se réduit en cendres.\nVous pouvez conserver 1 crâne.\nAmélioration :\n6 XP : augmentez de 1 le nombre maximum de crânes conservés.",
+      "xpCost": 0,
+      "sourceReference": "disciple:raakareldej:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:raakareldej:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "ce98cbae0cc9dfe1",
+    "name": "Prêtre",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez effectuer une fois par jour, une prière à votre dieu afin de récupérer INS d6 PS.\nEffectuer une action qui nuirait au principe de la divinité entraînera une perte de PS plus ou moins importante selon la gravité de l’acte. Cela peut aller jusqu'à la perte temporaire, voire permanente, de vos pouvoirs. Au contraire, réaliser une action qui va dans le sens de ses principes en fait gagner.",
+      "xpCost": 0,
+      "sourceReference": "disciple:pretre:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:pretre:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": "Priest"
+      }
+    }
+  },
+  {
+    "_id": "3f7301cbb573142e",
+    "name": "Vœux",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Choisissez un Vœu lorsque vous concluez votre foi. (Vœu de Silence, Vœu de Charité, Vœu de Pauvreté, Vœu de Chasteté, Vœu de Vérité, Vœu de Miséricorde, Vœu de Justice)\nTant que votre Vœu est respecté, vous êtes Inspiré.\nLorsque vous lancez un Rituel utilisant la Magie par Serment alors que vous êtes Inspiré vous obtenez 1 dé supplémentaire pour le test.\nSi vous brisez votre Vœu, vous perdez immédiatement cet état et vous obtenez un désavantage sur toutes vos techniques utilisant la Magie par Serment.\nSeul un acte de repentance adapté à votre religion permet de retrouver la faveur de votre dieu.",
+      "xpCost": 0,
+      "sourceReference": "disciple:pretre:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:pretre:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "520f17aff271904a",
+    "name": "Divinité",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous êtes un fervent croyant au service de votre divinité. C'est cette divinité qui définit les mécaniques, conditions et états disponibles.",
+      "xpCost": 0,
+      "sourceReference": "disciple:pretre:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:pretre:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "644db6abd82c0b3d",
+    "name": "Bénédiction de Méléora",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Les soins que vous appliquez une bénédiction qui soigne 3 PV au début du tour de votre tour pendant 3 tours. De plus, les créatures sous bénédiction sont immunisées à l’état nécrose.",
+      "xpCost": 0,
+      "sourceReference": "disciple:meleora:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:meleora:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "65ff113600f34261",
+    "name": "Nomade",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous obtenez un bonus de 1 m de vitesse de déplacement.\nAprès deux semaines passées au même endroit sans raison importante, vous cessez d'être considéré comme Nomade jusqu'à reprendre la route.\nAmélioration :\n6 XP : +1 m de vitesse de déplacement",
+      "xpCost": 0,
+      "sourceReference": "disciple:faestarn:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:faestarn:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "613c24c942d3e209",
+    "name": "Artiste",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous obtenez un bonus de 1 dé supplémentaire pour tous les tests de caractéristique liée à l’art.\nChaque fois que vous créez une œuvre (chant, danse, dessin, sculpture, poème...), vous pouvez utiliser 1d6 PS pour lui infuser un effets mineur (Résiste au temps, flotte dans les aires, produit une faible lumière, attire naturellement l’attention etc.)",
+      "xpCost": 0,
+      "sourceReference": "disciple:faestarn:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:faestarn:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "836312df3b908466",
+    "name": "Joueur invétéré",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez faire un pari avant de lancer une technique (Test de caractéristique CHA en opposition à la CHA de la cible).",
+      "xpCost": 0,
+      "sourceReference": "disciple:exdalis:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:exdalis:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "a216cb9509969e46",
+    "name": "Hors la loi",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Une créature est considérée comme Hors-la-loi lorsqu'elle a volontairement enfreint les lois de la société dans laquelle vous vous trouvez ou qu'elle est recherchée pour un crime grave.",
+      "xpCost": 0,
+      "sourceReference": "disciple:veritania:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:veritania:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "b2db700bc21d20fd",
+    "name": "Loi de Véritania",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous connaissez instinctivement les lois, coutumes et interdits de la société dans laquelle vous évoluez.\nSi vous vous apprêtez à enfreindre une règle importante, votre divinité vous en avertit avant que l'acte ne soit commis.",
+      "xpCost": 0,
+      "sourceReference": "disciple:veritania:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:disciple:veritania:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "26a0b6012c0f00a2",
+    "name": "Flammes dansantes",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez réduire la puissance d’un sort qui inflige des DM de feu de 3 pour épargner une cible de ce sort.\nAmélioration :\n4 XP : la réduction de puissance est désormais de 2, puis 1, puis 0 si vous reprenez cette amélioration.",
+      "xpCost": 0,
+      "sourceReference": "elementaliste:pyromancien:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:elementaliste:pyromancien:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "bd0647a63fb9634f",
+    "name": "Flammes persistantes",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Chaque fois qu'une de vos techniques inflige des dégâts de Feu, une source de flamme apparaît au centre de la zone affectée.\nUne source de flamme dure 1 tour.\nLorsque vous lancez un nouveau sort de Feu, vous pouvez absorber une source de flamme (ou retirer l'état Brûlure d'une créature) à 6 m pour obtenir +1 PRM jusqu'à la fin du tour.\nAmélioration :\n2 XP : augmentez de 1 la durée des sources de flamme.\n3 XP : augmentez de 6m la portée à laquelle vous pouvez absorber une source de flamme.\n4 XP : augmentez de 1 le nombre de sources de flamme que vous pouvez absorber.",
+      "xpCost": 0,
+      "sourceReference": "elementaliste:pyromancien:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:elementaliste:pyromancien:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d74e371ce72c5e4a",
+    "name": "Enfant des glaces",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous doublez votre vitesse de déplacement sur les surfaces gelées et vous n’êtes plus affecté par les basses températures.",
+      "xpCost": 0,
+      "sourceReference": "elementaliste:hydromancien:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:elementaliste:hydromancien:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "a1b7c2da1b03ef4c",
+    "name": "Armure de glace",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous êtes immunisé à l’état gelée.\nChaque fois que vous appliquez Gelée, vous obtenez 1 couche d'Armure de glace.\nChaque couche absorbe 1 DM.\nLes couches restent jusqu'à la fin du combat ou jusqu'à leurs destructions.\nAmélioration :\n6 XP : Chaque couche absorbe désormais 1 DM supplémentaire.",
+      "xpCost": 0,
+      "sourceReference": "elementaliste:hydromancien:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:elementaliste:hydromancien:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "266a540828706bf1",
+    "name": "Concentration",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser votre SAV ou AUR au lieu de votre ROB pour les tests de caractéristique pour maintenir votre canalisation si vous subissez des DM. De plus, vous pouvez désormais vous déplacer lors d’une canalisation et vos techniques obtiennent un bonus de +1 en PRM par tour de canalisation.",
+      "xpCost": 0,
+      "sourceReference": "elementaliste:electromancien:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:elementaliste:electromancien:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "9e664680d1803202",
+    "name": "Aimantation",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Une créature sous Choc portant une armure métallique ou un objet métallique devient Chargée.\nSi deux créatures Chargées se trouvent à 3 m ou moins l'une de l'autre, elles sont violemment attirées.\nElles tombent Renversée et tous les tests physiques, y compris les attaques sont empirées de 1.\nL'effet prend fin lorsque Choc disparaît.",
+      "xpCost": 0,
+      "sourceReference": "elementaliste:electromancien:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:elementaliste:electromancien:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "30aa1e97df6c87cf",
+    "name": "Robe de pierre",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous vous entourez d’une fine couche de pierre et obtenez une sauvegarde d’armure de 1.\nAmélioration :\n5 XP : améliorez de 1 la sauvegarde d’armure.",
+      "xpCost": 0,
+      "sourceReference": "elementaliste:geomancien:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:elementaliste:geomancien:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "6a6762e93414907e",
+    "name": "Sensation terrestre",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous êtes connecté à la terre et ressentez chaque vibration dans un rayon de 3m autour de vous. Vous êtes capable de percevoir la position de toute créature en contact avec le sol et vous ne pouvez pas être surpris par une créature dans ce périmètre.\nAmélioration :\n4 XP : augmentez le rayon d’action de 3m.",
+      "xpCost": 0,
+      "sourceReference": "elementaliste:geomancien:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:elementaliste:geomancien:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "066b983f98378faa",
+    "name": "Tempête déchaînée",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Quand vous effectuez une attaque qui n’est pas réduite par une sauvegarde, les DM de cette attaque deviennent sans limite.\nSans limite\nLes jets sans limites permettent de lancer des dés additionnels pour chaque dé affichant la valeur maximum. Si le jet additionnel est aussi un jet maximum, alors relancez-le dès une nouvelle fois !",
+      "xpCost": 0,
+      "sourceReference": "elementaliste:aeromancien:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:elementaliste:aeromancien:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "e8e02e771f6a3491",
+    "name": "Contrôle parfait",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous contrôlez parfaitement le vent que vous dégagez, ainsi quand vous utilisez un sort qui pousse une créature, vous pouvez décider dans quelle direction elle est déplacée et du nombre de mètres parcouru dans la limite maximum du jet effectué. (si vous pouvez pousser de 4m, vous pourrez choisir que la créature est poussée de 1, 2, 3 ou 4 m).",
+      "xpCost": 0,
+      "sourceReference": "elementaliste:aeromancien:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:elementaliste:aeromancien:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "c2caecb3cb57438d",
+    "name": "Mauvaise pioche",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "À chaque fois qu’une créature entre en contact avec une de vos Illusions, vous pouvez effectuer une ATM qui déclenche une décharge d’énergie qui inflige 1d6 DM magique à la créature.\nAmélioration :\n2 XP : augmentez de 1d6 les DM.",
+      "xpCost": 0,
+      "sourceReference": "magicien:illusionniste:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:magicien:illusionniste:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "b9a830c06797e8da",
+    "name": "Couleurs d’ambiance",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Quand vous créez de la lumière, vous donnez une teinte particulière à votre lumière, donnant des effets bénéfiques supplémentaires en fonction de la couleur pour toute créature entièrement baignée dans celle-ci.\n-\tBleu : +1 dé supplémentaire pour les tests de caractéristique.\n-\tRouge : +1d6 DM supplémentaire\n-\tViolet : +2 en PRC, PRD et PRM.\n-\tOrange : +1 dé supplémentaire pour les tests de résistances.\n-\tVert : +3 m pour les actions sprinter.",
+      "xpCost": 0,
+      "sourceReference": "magicien:illusionniste:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:magicien:illusionniste:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "c6afa39253a86efd",
+    "name": "Ritualiste",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez vous mettre en posture de rituel si vous ne vous êtes pas déplacés à ce tour. Dans cette position, après avoir effectué une action lancer un sort, vous pouvez lancer un sort complexe supplémentaire en action gratuite avec un malus de -3 en PRM.\nCette posture prend fin si vous utilisez une réaction, vous vous déplacez, êtes déplacé ou subissez un état qui vous êtes incapacité.",
+      "xpCost": 0,
+      "sourceReference": "magicien:arcaniste:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:magicien:arcaniste:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "36ff9d6822d940cc",
+    "name": "Marque curative",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Lorsque vous ciblé une créature avec un sort qui possède la clé « rituel », vous pouvez le marquer pour la durée de la technique, pour un maximum de 1 marque maximum. Lorsque vous infligez des DM avec un sort, toutes les créatures marquées sont soigné de 1 PV.\nAmélioration :\n5 XP : augmentez de 1 le maximum de marque.\n3 XP : augmentez de 1 le nombre de PV récupéré.",
+      "xpCost": 0,
+      "sourceReference": "magicien:arcaniste:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:magicien:arcaniste:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "718e52966fda78ad",
+    "name": "Lien",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Pour une action, vous effectuez un test de caractéristique MAG de difficulté égale à la perception passive d’une cible à 18m. En cas de réussite, vous tissez un lien invisible avec elle. Le lien persiste tant que vous restez conscient, et possède une portée de 1 kilomètre. Ce lien permet d’affecter individuellement ou en groupe toutes les créatures liées avec vos sorts affectant l’esprit. Ce lien à une barre de progression difficulté 3 + MAG/2.\nLa créature peut tenter de s’y opposer chaque tour avec un test de caractéristique INS, uniquement si elle n’est pas déjà sous un autre effet de manipulation mentale. Le lien est rompu une fois l’objectif de la piste de progression atteint.",
+      "xpCost": 0,
+      "sourceReference": "magicien:envouteur:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:magicien:envouteur:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "0492a817a0326f4d",
+    "name": "Télékinésie",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez exercer votre volonté sur 1 groupe de créatures ou d’objets dans un rayon de 30 m.\nUn groupe correspond à des cibles espacées d’au moins 30 cm, dans un rayon de 9 m, pour un poids total maximal de 25 kg.\nEn réussissant un test de caractéristique MAG vous permet d’ajouter un groupe supplémentaire à votre contrôle.\nPour une action vous pouvez :\nDéplacer un groupe d'objet ou de créature de 6m. Une créature peut réaliser un test en opposition (FOR VS MAG) à chaque tour pour résister à l’effet ou vous empêcher de lui arracher un objet.\nVous pouvez manipuler et attaquer avec une arme jusqu'à 6m (ATM) ou lancer un objet à 18m (ATM et 1d6 DM par tranche de 50KG). Vous utilisez votre modificateur de MAG pour les prérequis et le modificateur d'attaque et de DM de l'arme.\nAmélioration :\n8 XP : augmentez de 1 le nombre de groupes d'objets que vous pouvez manipuler simultanément. (Maximum 3)\n4 XP : augmentez de 6m la portée de manipulation et d’attaque des objets. (Maximum 24m)\n2 XP : augmentez de 25 KG le total maximum de poids que vous pouvez porter.",
+      "xpCost": 0,
+      "sourceReference": "magicien:envouteur:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:magicien:envouteur:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": "Telekinesis"
+      }
+    }
+  },
+  {
+    "_id": "6a80130021efd6b3",
+    "name": "Nécromancien",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez manipuler jusqu'à 1 cadavre en même temps. Une créature animée prend un emplacement de cadavre par rapport à sa taille.\n-\tTrès petit, Petit, Moyenne : 1 cadavre\n-\tGrand : 2 cadavres\n-\tTrès grand : 4 cadavres\n-\tColossale : 6 cadavres\nAmélioration :\n4 XP : augmente de 1 le nombre maximum de cadavres manipulables en même temps.",
+      "xpCost": 0,
+      "sourceReference": "magicien:necromancien:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:magicien:necromancien:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": "Necromancer"
+      }
+    }
+  },
+  {
+    "_id": "71aadcd6226d9f81",
+    "name": "Résistance à la mort",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Lorsque vous êtes sensé sombrer dans l’inconscience, vous pouvez continuer à agir. Une nouvelle attaque réussie infligeant au moins 1 DM finira par vous achever.",
+      "xpCost": 0,
+      "sourceReference": "magicien:necromancien:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:magicien:necromancien:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "7f9e12d3ccb86fde",
+    "name": "Sans vie",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous êtes considéré comme étant sans vie. Vous n’avez plus besoin de vous sustenter ou de respirer. Votre sauvegarde insensible à la douleur améliorée de 2.\nLes soins vous infligent des DM à la place (la valeur maximale possible), Vous ne récupérez pas de PV naturellement en vous reposant, les morts-vivants vous considère comme l’un des leurs et ne vous attaque pas naturellement.",
+      "xpCost": 0,
+      "sourceReference": "magicien:necromancien:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:magicien:necromancien:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "05fda789d418b9c8",
+    "name": "Invocateur expert",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Toutes vos invocations obtiennent un bonus de +1 puissance. (Ce bonus augmente seulement la puissance de leurs techniques).\nAmélioration :\n6 XP : augmentez le bonus de puissance de 1.",
+      "xpCost": 0,
+      "sourceReference": "magicien:invocateur:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:magicien:invocateur:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "034629fd65e19a68",
+    "name": "Versatile",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser les clés, mécaniques, conditions et états des autres métier pour créer les techniques de vos invocations cependant, si vous ne la connaissez pas elle coute 2 fois plus d’XP.",
+      "xpCost": 0,
+      "sourceReference": "magicien:invocateur:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:magicien:invocateur:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "366133a3cbb8540e",
+    "name": "Invocateur",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez invoquer 1 seule invocation à la fois, quand une invocation meurt, elle ne peut être rappelée avant 24 heures. Si une invocation s’éloigne à plus de 100m, elle est automatiquement congédiée. Toutes invocations ne peuvent être invoquées que dans votre zone de contrôle. Congédiée une invocation est une action de réaction.\nAmélioration :\n18 XP : augmentez de 1 le nombre d’invocation maximum.",
+      "xpCost": 0,
+      "sourceReference": "magicien:invocateur:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:magicien:invocateur:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": "Summoner"
+      }
+    }
+  },
+  {
+    "_id": "2b3b4daf96ad4158",
+    "name": "Invention",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez créer des inventions. Ce processus est détaillé dans le chapitre 4 équipements, l’ingénierie.\nA la création de votre personnage vous pouvez créer votre première invention sans avoir à dépenser 1 matériaux d'ingénierie complexe.",
+      "xpCost": 0,
+      "sourceReference": "ingenieur:ingenieur:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:ingenieur:ingenieur:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "acc649515b3b975e",
+    "name": "Raffinage",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous savez fabriquer votre propre poudre à canon et raffinée de l’huile. Ce passif utilise une piste de progression de difficulté 4.\nVous pouvez effectuer un test de caractéristique SAV pour faire progresser la piste. Chaque test correspond à 1 heure de travail. A chaque fois que vous atteignez l’objectif vous fabriquer 1 dose de poudre à canon ou 1 litre d’huile.\nVous devez ranger votre poudre dans une sacoche spéciale appelée réserve de poudre sinon la poudre est inutilisable après 24h.\nVous pouvez utiliser une unité de poudre à canon quand vous effectuez une ATD avec une arme à poudre pour obtenir un bonus de 1d6 DM.\nAmélioration :\n2 XP : augmentez de 1 la quantité de poudre et d’huile créer chaque jour.",
+      "xpCost": 0,
+      "sourceReference": "ingenieur:ingenieur:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:ingenieur:ingenieur:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "bd1631a43bb8bfe8",
+    "name": "Gadget",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Ce passif utilise une piste de progression de difficulté égale à 4 + 2 par gadget déjà créer. Vous devez effectuer un test de caractéristique RAI pour fabriquer un gadget. Chaque test correspond à 4 heures de travail.\nIl faut dépenser 2 XP et 2 matériaux d'ingénierie intermédiaire pour débuter la fabrication du gadget.\nUn gadget possède une fonction et consomme 1 litre d'huile par jour pour être utilisé.",
+      "xpCost": 0,
+      "sourceReference": "ingenieur:ingenieur:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:ingenieur:ingenieur:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d7e585264071cae6",
+    "name": "Explosif",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "En réussissant un test de caractéristique RAI difficulté 1, vous créez un explosif. Un explosif inflige 2d6 DM de feu par dose de poudre utilisée pour sa fabrication. Vous pouvez y ajouter un seul effet supplémentaire en dépensant 6 matériaux d'ingénierie de base.\nLancer un explosif est une ATD avec une portée de 2 * HAB en mètre.",
+      "xpCost": 0,
+      "sourceReference": "ingenieur:ingenieur:passive:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:ingenieur:ingenieur:passive:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "0a26578d6dd48346",
+    "name": "Esquive",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Votre sauvegarde d’esquive est améliorée de 1.",
+      "xpCost": 0,
+      "sourceReference": "rodeur:tireur:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:rodeur:tireur:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": "Dodge"
+      }
+    }
+  },
+  {
+    "_id": "f90c894d22550094",
+    "name": "Sentinelle",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous ne vous êtes pas encore déplacé ce tour, vous pouvez vous mettre en position de sentinelle. Vous gardez cette position tant que vous ne vous déplacez pas. Pendant cette période, vous agissez en dehors de l’initiative. Vos actions deviennent des actions de réaction et vous pouvez les utiliser pour effectuer des ATD.",
+      "xpCost": 0,
+      "sourceReference": "rodeur:tireur:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:rodeur:tireur:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "203a1ee8134e371a",
+    "name": "Acquisition de cible",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Si vous avez déjà attaqué une créature, vous pouvez garder le même jet d’attaque avec un bonus de +1 en PRD cumulable, si vous l’attaquer à nouveau. Ce bonus disparaît si vous attaquez une autre créature ou que vous vous déplacez.",
+      "xpCost": 0,
+      "sourceReference": "rodeur:tireur:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:rodeur:tireur:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "a5e1ca316564bec8",
+    "name": "Proie",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Au début du combat, vous choisissez une cible. Jusqu'à ce que la cible soit vaincue, vous obtenez un bonus de +1 en précision.\nQuand la cible est vaincue, vous pouvez choisir une nouvelle cible.\nAmélioration :\n4 XP : augmentez de 1 le bonus de précision.",
+      "xpCost": 0,
+      "sourceReference": "rodeur:chasseur:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:rodeur:chasseur:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "111f93af89f48f48",
+    "name": "Isolée",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous obtenez un bonus de +2d6 DM contre les créatures isolées. Quand aucune créature se trouve à 3m autour d’une créature, elle est considérée isolée.",
+      "xpCost": 0,
+      "sourceReference": "rodeur:chasseur:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:rodeur:chasseur:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "cc752475d4e955ca",
+    "name": "Point faible",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous obtenez un bonus de DM dans les conditions suivantes :\n+1d6 DM pour attaque surprise\n+1d6 DM pour une cible isolée\n+1d6 DM pour une cible est la proie\n+1d6 DM pour une cible avec moins d’initiative\n+1d6 DM pour une cible de dos\nLe bonus maximum est de 1d6 DM.\nAmélioration :\n2 XP : augmentez de 1d6 le bonus maximum de DM (maximum 5d6).",
+      "xpCost": 0,
+      "sourceReference": "rodeur:chasseur:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:rodeur:chasseur:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "47ad750cd37f6e5d",
+    "name": "Voyageur",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous obtenez 6 Points de fatigue maximum supplémentaires et vous êtes avantagé pour les tests de voyage.\nAmélioration :\n4 XP : augmentez de 6 les points de fatigue obtenue.",
+      "xpCost": 0,
+      "sourceReference": "rodeur:scout:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:rodeur:scout:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "895254fe4a5fd463",
+    "name": "Éclaireur",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Au début d'un combat, vous pouvez immédiatement effectuer une action sprinter en action gratuite.",
+      "xpCost": 0,
+      "sourceReference": "rodeur:scout:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:rodeur:scout:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "619e5a9a082cf6c4",
+    "name": "Entraînement",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez entraîner votre compagnon animal. Vous pouvez utiliser votre XP pour créer des techniques pour vos compagnons.\nVous pouvez dépenser de XP pour augmenter la valeur des caractéristiques de vos compagnons. La valeur XP augmente plus le compagnon à une haute valeur dans cette caractéristique.\n1-2 : 3 XP\n3-5 : 5 XP\n6-10 : 7 XP\n11-15 : 9 XP\n16-18 : 11 XP",
+      "xpCost": 0,
+      "sourceReference": "rodeur:dompteur:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:rodeur:dompteur:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "9ab3048eb7920a1b",
+    "name": "Dompteur",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez posséder 1 compagnon animal.\nAmélioration :\n8 XP : augmente de 1 le maximum de compagnons disponibles.",
+      "xpCost": 0,
+      "sourceReference": "rodeur:dompteur:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:rodeur:dompteur:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": "Beastmaster"
+      }
+    }
+  },
+  {
+    "_id": "e9c6db9c18b544b0",
+    "name": "Position de combat",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Au début de votre tour, vous pouvez donner une position de combat à votre compagnon qui lui octroie un bonus :\n-\tAttaque : +2 en précision\n-\tDéfense :  +2 en DEF\n-\tRapide : +3 initiatives",
+      "xpCost": 0,
+      "sourceReference": "rodeur:dompteur:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:rodeur:dompteur:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "7c24739d42acaf55",
+    "name": "Doigt de fée",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez utiliser votre HAB plutôt que votre MAG pour désamorcer un piège magique.",
+      "xpCost": 0,
+      "sourceReference": "roublard:voleur:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:roublard:voleur:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "3f4de6ee7e11c679",
+    "name": "Habile",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous obtenez 2 dés supplémentaires au test de caractéristique HAB ou AGI pour effectuer un larcin ou être discret.",
+      "xpCost": 0,
+      "sourceReference": "roublard:voleur:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:roublard:voleur:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "f597c4ab2c389b52",
+    "name": "Opportuniste",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Effectuer une attaque d’opportunité est une action gratuite.",
+      "xpCost": 0,
+      "sourceReference": "roublard:voleur:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:roublard:voleur:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "608a30c18992c14a",
+    "name": "Code des roublards",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous connaissez le langage codé, utilisé par tous les roublards. Vous pourrez ainsi transmettre des informations via un mélange de dialectes et gestuelles que seuls les initiés pourront comprendre.",
+      "xpCost": 0,
+      "sourceReference": "roublard:voleur:passive:003"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:roublard:voleur:passive:003",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d2201bbe8a3e2fae",
+    "name": "Marque de l’ombre",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vos attaques marquent l’ombre d’une cible pendant 3 tours. Tant que la cible est marquée, vous savez où elle se trouve et vous infligez 1d6 DM supplémentaire sur vos ATC et ATD. La marque ne s'efface qu'à la fin de la durée ou quand vous vous êtes éloignée de 72m. Il ne peut y avoir qu’une seule créature marquée par “Marque de l’Ombre” à la fois.\nAmélioration :\n3 XP : augmente de 1d6 les DM infligés.",
+      "xpCost": 0,
+      "sourceReference": "roublard:ombre:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:roublard:ombre:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "9a3b54f00a738513",
+    "name": "Ombre étendu",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Votre zone de contrôle est augmentée de 1.5m.",
+      "xpCost": 0,
+      "sourceReference": "roublard:ombre:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:roublard:ombre:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "eeea0b8b27463389",
+    "name": "Instinct de survie",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Les attaques qui sont sensé vous achever, inflige la moitié des DM qu’elles devraient infliger.",
+      "xpCost": 0,
+      "sourceReference": "roublard:ombre:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:roublard:ombre:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "16a9596945f90d64",
+    "name": "Esquive",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Votre sauvegarde d’esquive est améliorée de 1.",
+      "xpCost": 0,
+      "sourceReference": "roublard:assassin:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:roublard:assassin:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": "Dodge"
+      }
+    }
+  },
+  {
+    "_id": "0601a84805ac91de",
+    "name": "Vulnérable",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Quand une créature devient :\n•\tRenversé,\n•\tAveuglé,\n•\tSurprise,\n•\tImmobilisé,\n•\tQu’elle ne vous voit pas\nElle est considérée vulnérable pendant cette durée.",
+      "xpCost": 0,
+      "sourceReference": "roublard:assassin:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:roublard:assassin:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d5a97e9f10bbe75a",
+    "name": "Tueur né",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Lorsque vous effectuez une attaque surprise, vous infligez toujours au moins HAB/2 DM.",
+      "xpCost": 0,
+      "sourceReference": "roublard:assassin:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:roublard:assassin:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "363f94fd6cfd98e4",
+    "name": "Danse périlleuse",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Ce passif utilise une piste de progression sans objectif.\nQuand vous effectuez une ATC et pouvez effectuer un test de caractéristique AGI qui progresser la piste. Vous vous propulsez dans les aires d’une hauteur en mètre égal a la valeur la plus élever de la case cocher sur votre piste.\nAu début du tour suivant, en atterrissant, vous pouvez vous déplacer dans les airs d’une distance égale à la hauteur à laquelle vous êtes. Vous pouvez effectuer une ATC en atterrissant pour vous repropulser dans les airs. Dans ce cas, vous êtes considéré comme étant resté dans les airs et ne subissez aucun DM de chute. La piste se réinitialise quand vous touchez le sol.\nLimitation : vous ne pouvez pas vous propulser en l’air si vous portez une armure intermédiaire ou une armure lourde.\nPropulser dans les airs : quand vous êtes dans les airs, au début de votre tour, vous chutez et subissez les DM de chute correspondant à la distance de chute, sauf si vous réussissez un test de caractéristique AGI de difficulté égale 1 * tranche de 3m de chute.\nPropulsion et engagement : quand vous vous propulsez en l’air, si vous êtes dans la zone de contrôle d’une créature, elle peut utiliser une Action de réaction et effectuer un test en opposition (FOR VS AGI) pour vous maintenir au sol.",
+      "xpCost": 0,
+      "sourceReference": "moine:ecole-du-poing-volant:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:moine:ecole-du-poing-volant:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "262b4cfaa7d5d55b",
+    "name": "Artiste acrobatique",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous sautez deux fois plus loin. Dans les airs, votre sauvegarde d’esquive est améliorée de 1.\nAmélioration :\n6 XP : améliorez de 1 la sauvegarde d’esquive.",
+      "xpCost": 0,
+      "sourceReference": "moine:ecole-du-poing-volant:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:moine:ecole-du-poing-volant:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "e815f8847e75dfb9",
+    "name": "Artiste martial",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous pouvez effectuer 2 actions complexes par tour (Cela ne vous octroie pas une action supplémentaire).\nAmélioration :\n8 XP : vous obtenez une action supplémentaire (non cumulable).",
+      "xpCost": 0,
+      "sourceReference": "moine:ecole-du-poing-volant:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:moine:ecole-du-poing-volant:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "407a98a7d9f03ce7",
+    "name": "Tatouage élémentaire",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous possédez un tatouage en lien avec les éléments.\nAu début du combat et à chaque début de tour vous choisissez un élément.\nFeu : Vos ATC infligent INS/2 DM supplémentaires et applique l’état brulure.\nGlace : Vous obtenez un bonus de +3 en DEF et vous infligez l’état gelée quand vous utilisez votre sauvegarde de parade à une créature qui effectue une ATC contre vous.\nTerre : Votre sauvegarde d’armure est améliorée de 1 et vous êtes immunisé à état renversé et déstabilisé.\nVent : Vous obtenez un bonus de +3m à votre vitesse de marche et votre esquive est amélioré de 1.\nFoudre : Vous obtenez un bonus de +3 en initiative. Vos ATC obtiennent un bonus de +3 en PRC et infligent l’état choc.",
+      "xpCost": 0,
+      "sourceReference": "moine:ecole-des-elements:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:moine:ecole-des-elements:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "629ce75f3d635b8c",
+    "name": "Tatouage évolutif",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Votre tatouage change de style selon votre concentration. Pour une action vous pouvez le faire passer d’une phase supérieure ou inférieure.\nPhase 1 : Votre tatouage brille et applique ces effets indiqués par « Tatouage élémentaire »\nPhase 2 : Il quitte légèrement votre peau et vous octroi une arme naturelle au choix. Vous devrais repasser en phase 1 pour perdre l’arme naturelle et en choisir une nouvelle.\nPhase 3 : Le tatouage tourne autour de votre corps et peux effectuer une ATC en action gratuite une fois par tour.\nPhase 4 :  Votre tatouage se détache de votre corps est devient une créature à part entière. Mais vous perdez tous les bonus liés à celui-ci.\nAu début du combat vous commencé phase 1.\n\n\nNom\tTatouage\tXP\nPV \t\tArchétype\tAnomalie\nTaille\tMoyenne\nVitesse\tInitiative\tDEF\tMagie\n12m\tAGI + INS \t1+ AGI /2\t-\nFOR\tROB\tHAB\tAGI\nVotre FOR/2\tVotre ROB/2\tVotre HAB/2\tVotre AGI/2\nPER\tINS\tRAI\tSAV\nVotre PER/2\tVotre INS/2\tVotre RAI/2\tVotre SAV/2\nAUR\tBAG\tMAG\tCHA\nVotre AUR/2\t_\tVotre MAG/2\tVotre CHA/2\nPRC\tPRD\tPRM\nFOR/2\tHAB/2\tMAG/2\nAction\t1\tRéaction\t1\nSauvegardes\nInsensible\nParade\nCouvert\nEsquive\nMagique\nNom\tPrécision\tPortée\tDM\nGriffe\tPRC\tCAC\tHAB/2 d6\nFrappe\tPRC\tCAC\tFOR/2 d6\nNom\tDescription\nTatouage vivant\tAu début de chaque tour vous choisissez un élément et obtenez le bonus lié a « Tatouage élémentaire »",
+      "xpCost": 0,
+      "sourceReference": "moine:ecole-des-elements:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:moine:ecole-des-elements:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "5a22916872c09d49",
+    "name": "KI",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Chaque souffle et chaque attaque encaissée nourrit votre Ki, que vous libérez ensuite pour accomplir des exploits dépassant les limites du corps humain.\nVous gagnez 1 KI quand :\n•\tVous perdez des PV\n•\tVous esquiver complément une attaque avec uniquement votre sauvegarde d’esquive.\n•\tVous parez complément une attaque avec uniquement votre sauvegarde de parade.\n•\tVous Absorbez complément un sort avec uniquement votre sauvegarde magique.\nCe KI vous permet de supprimer les limites de votre corps, pour une action de réaction vous pouvez consommer votre KI pour obtenir un des bonus suivants pendant 1 tours.\n1 KI : Vous ignorez les DM de chutes.\n2 KI : Vous ignorez les attaques d’opportunité.\n3 KI : Vous êtes immunisé aux états physiques.\n4 KI : Vous vous soignez d’une blessure grave.\n5 KI : Vous continuez à combattre malgré l’inconscience.",
+      "xpCost": 0,
+      "sourceReference": "moine:ecole-du-ki:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:moine:ecole-du-ki:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "d8e5bdb4b69f32f1",
+    "name": "Absorption",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Vous obtenez une sauvegarde magique de 2.\nAmélioration :\n8 XP : Améliorez votre sauvegarde magique de 1.\nQuand vous annulez tout les DM d’un « sort » avec uniquement votre sauvegarde magique ont dit que vous l’avez « absorbé ».",
+      "xpCost": 0,
+      "sourceReference": "moine:ecole-du-ki:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:moine:ecole-du-ki:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "28fbc9d467ab5b40",
+    "name": "Corps parfait",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Votre corps est une arme.\nVos attaques à mains nues infligent des DM magique si vous avez consommée du KI à ce tour.",
+      "xpCost": 0,
+      "sourceReference": "moine:ecole-du-ki:passive:002"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:moine:ecole-du-ki:passive:002",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "8168cfa30e6c98ba",
+    "name": "Technique de l’homme saoul",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "Le maître de l'homme saoul ne distingue plus le vrai du faux. Tantôt réellement ivre, tantôt simplement imprévisible, vous alternez entre ces deux états pour désorienter vos adversaires.\nVous pouvez être dans 3 états.\nSobre : Aucun bonus\nÉbriété lucide : Pour une action, vous adoptez volontairement une démarche titubante. Vous paraissez ivre sans l'être et vous ne subissez aucun malus.\nDans cette état les gens vous prennent moins au sérieux se qui peut vous octroyer un avantage en BAG ou au contraire un désavantage selon la situation.\nVous êtes considéré comme étant en Ébriété lucide.\nÉbriété : Lorsque vous buvez une dose d'alcool alors que vous êtes en Ébriété lucide, vous devenez réellement ivre pendant une heure.\nVous obtenez une action supplémentaire mais vous subissez les malus liés à ébriété.\nLorsque cette durée prend fin, vous retournez automatiquement en Ébriété lucide.\nÉbriété\nVous subissez un malus de -3 en précision et DEF, et vous subissez un désavantage en AGI et PER.",
+      "xpCost": 0,
+      "sourceReference": "moine:ecole-de-l-homme-saoule:passive:000"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:moine:ecole-de-l-homme-saoule:passive:000",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  },
+  {
+    "_id": "1263ebb1eb8c1db2",
+    "name": "Combat sans armure",
+    "type": "passive",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "description": "En état d’ébriété lucide votre sauvegarde de parade et d’esquive est amélioré de 1.\nEn état d’ébriété vos ATC infligent 2D6 DM supplémentaires.",
+      "xpCost": 0,
+      "sourceReference": "moine:ecole-de-l-homme-saoule:passive:001"
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "profession-v1:passive:moine:ecole-de-l-homme-saoule:passive:001",
+        "origin": "guide-professions-v1",
+        "nameEn": ""
+      }
+    }
+  }
+]

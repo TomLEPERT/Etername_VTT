@@ -1,0 +1,47 @@
+/** Fiches parchemin : métiers et composants, alignées sur Etern’Âme. */
+.etername-item-sheet .et-linked-header {
+  background: #dedbd4;
+  border: 2px solid #3c3831;
+  border-radius: 12px;
+  color: #352f28;
+}
+.etername-item-sheet .et-linked-header .charname input { color: #2c2722; font-weight: 800; }
+.etername-item-sheet .et-linked-eyebrow { color: #584739; font-size: .77rem; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; }
+.etername-item-sheet .et-linked-subtitle { color: #584739; font-weight: 650; }
+.etername-item-sheet .et-linked-parchment { color: #312c27; }
+.etername-item-sheet .et-linked-parchment .tab { padding: 8px 2px; }
+.etername-item-sheet .et-linked-drop {
+  display: flex; flex-direction: column; gap: 5px;
+  text-align: center; color: #46392d; padding: 18px;
+  margin-bottom: 16px; border: 2px dashed #948673;
+  background: #e4dfd5; border-radius: 10px;
+}
+.etername-item-sheet .et-linked-drop--over .et-linked-drop { border-color: #bb762b; background: #f0e4cb; }
+.etername-item-sheet .et-linked-section { background: #ddd9d1; border: 2px solid #49423a; border-radius: 12px; padding: 12px; margin: 0 0 15px; }
+.etername-item-sheet .et-linked-section h3 { color: #372f29; display: flex; align-items: center; gap: 9px; font-weight: 800; margin: 0 0 10px; border-bottom: 1px solid #9e9282; padding-bottom: 9px; }
+.etername-item-sheet .et-linked-section h3 small { color: #fff; background: #4d4236; border-radius: 100px; min-width: 26px; padding: 4px 7px; text-align: center; }
+.etername-item-sheet .et-linked-entry { background: #f4f0e8; color: #2f2922; border: 1px solid #b9aea0; border-radius: 9px; padding: 10px 12px; margin: 8px 0; }
+.etername-item-sheet .et-linked-entry-head { display: flex; gap: 8px; align-items: center; }
+.etername-item-sheet .et-linked-entry-head strong { flex: 1; color: #34291e; font-size: 1.01rem; }
+.etername-item-sheet .et-linked-entry-head span { white-space: nowrap; font-weight: 800; color: #68482c; }
+.etername-item-sheet .et-linked-entry-head button { width: 30px; height: 30px; min-height: 30px; color: #40352b; background: #e0d6c6; border: 1px solid #ab9a84; border-radius: 6px; }
+.etername-item-sheet .et-linked-entry p { white-space: pre-line; margin: 6px 0 0; color: #463d34; line-height: 1.4; }
+.etername-item-sheet .et-linked-empty,.etername-item-sheet .et-linked-note { color: #6c6054; }
+.etername-item-sheet .et-linked-missing { color: #8c3333; }
+.etername-item-sheet .et-linked-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.etername-item-sheet .et-linked-wide { display: block; margin: 14px 0; }
+.etername-item-sheet .et-linked-parchment label { color: #382e25; font-weight: 750; }
+.etername-item-sheet .et-linked-parchment input,.etername-item-sheet .et-linked-parchment textarea { color: #2f2924; border: 1px solid #b1a391; border-radius: 6px; background: #f8f5ef; width: 100%; margin-top: 5px; padding: 8px; }
+.etername-item-sheet .et-linked-source { margin: 15px 0; background: #e1dbd0; padding: 13px; border-radius: 9px; }
+.etername-item-sheet .et-linked-source pre { max-height: 450px; overflow: auto; white-space: pre-wrap; font: inherit; color: #403831; }
+
+.etername-item-sheet .et-linked-section .et-linked-create { margin-left: auto; width: 31px; height: 31px; min-height: 31px; border: 1px solid #aa987f; border-radius: 7px; background: #e6d9c7; color: #403629; }
+
+.etername-item-sheet .et-linked-row--single { grid-template-columns: minmax(150px, 260px); }
+.etername-item-sheet .et-linked-parchment select { background: #f8f5ef; color: #2e2923; border: 1px solid #b1a391; border-radius: 6px; padding: 7px; min-width: 0; width: 100%; }
+
+/* Multi-bonus : même palette parchemin que les autres composants. */
+.etername-item-sheet .et-component-bonuses { margin-top: 14px; }
+.etername-item-sheet .et-component-bonuses h3 > button { margin-left: auto; width: 32px; min-height: 30px; background: #e6d9c7; border: 1px solid #aa987f; color: #403629; border-radius: 7px; }
+.etername-item-sheet .et-component-bonus-row { grid-template-columns: minmax(170px, 1fr) 125px 36px; align-items: end; margin: 9px 0; }
+.etername-item-sheet .et-component-bonus-row > button { margin-bottom: 1px; min-height: 37px; background: #e4d6c5; border: 1px solid #ab9a84; border-radius: 6px; color: #40352b; }

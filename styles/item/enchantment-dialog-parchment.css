@@ -1,0 +1,99 @@
+/**
+ * Dialogue des catalyseurs : même langage visuel parchemin que les fiches Etern’Âme.
+ * Ne gère ni les tirages ni l'application des effets d'enchantement.
+ */
+.enchantment-dialog-app .window-content { background: #e8e2d6; color: #332b23; }
+.etername-enchantment-dialog {
+  --en-dialog-ink: #332b23;
+  --en-dialog-border: #655646;
+  min-width: 0;
+  padding: 8px;
+  color: var(--en-dialog-ink);
+  gap: 12px;
+}
+.etername-enchantment-dialog__main {
+  display: grid;
+  gap: 18px;
+  padding: 20px;
+  border: 2px solid var(--en-dialog-border);
+  border-radius: 12px;
+  background: #f0ebe2;
+  color: var(--en-dialog-ink);
+  box-shadow: none;
+}
+.etername-enchantment-dialog__header { border-bottom: 1px solid #baad9b; padding-bottom: 12px; }
+.etername-enchantment-dialog__header h2 {
+  color: var(--en-dialog-ink);
+  font-size: 1.5rem;
+  font-family: var(--etern-font-title, Georgia, serif);
+  text-shadow: none;
+}
+.etername-enchantment-dialog__eyebrow {
+  color: #765a39;
+  font-family: var(--etern-font-title, Georgia, serif);
+  font-size: .91rem;
+  letter-spacing: .05em;
+}
+.etername-enchantment-dialog__header p,
+.etername-enchantment-dialog__preview { color: #655848; opacity: 1; }
+.etername-enchantment-dialog__field span,
+.etername-enchantment-dialog__check span { color: #382f26; font-size: .88rem; }
+.etername-enchantment-dialog select,
+.etername-enchantment-dialog input[type="text"],
+.etername-enchantment-dialog input[type="number"] {
+  background: #fffdfa;
+  color: #302820;
+  border: 1px solid #ae9c88;
+  border-radius: 7px;
+  min-height: 36px;
+  box-shadow: none;
+}
+.etername-enchantment-dialog__check {
+  border: 1px solid #c4b6a4;
+  background: #faf7f0;
+  border-radius: 7px;
+}
+.etername-enchantment-dialog__catalyst-options { max-height: 310px; gap: 9px; }
+.etername-enchantment-dialog__catalyst-option-body {
+  padding: 12px;
+  border: 1px solid #b9a791;
+  border-radius: 8px;
+  background: #fffaf1;
+  color: #342b23;
+  box-shadow: none;
+}
+.etername-enchantment-dialog__catalyst-option input[type="radio"]:checked + .etername-enchantment-dialog__catalyst-option-body {
+  background: #e6d8c5;
+  border-color: #74563a;
+  box-shadow: inset 0 0 0 1px #74563a;
+}
+.etername-enchantment-dialog__catalyst-option input[type="radio"]:focus-visible + .etername-enchantment-dialog__catalyst-option-body {
+  outline: 2px solid #74563a;
+  outline-offset: 2px;
+}
+.etername-enchantment-dialog__catalyst-option-head strong { color: #342b23; font-size: .98rem; }
+.etername-enchantment-dialog__catalyst-option-head em {
+  color: #57402e;
+  background: #e9dece;
+  border: 1px solid #cab8a0;
+}
+.etername-enchantment-dialog__catalyst-option input[type="radio"]:checked + .etername-enchantment-dialog__catalyst-option-body .etername-enchantment-dialog__catalyst-option-description {
+  color: #514438;
+}
+.etername-enchantment-dialog__catalyst-option-details span {
+  background: #f9f4ec;
+  border: 1px solid #c8b8a5;
+  color: #51402e;
+}
+.etername-enchantment-dialog__preview {
+  padding: 11px;
+  min-height: 40px;
+  background: #f9f5ec;
+  border: 1px solid #c0b2a0;
+  border-radius: 8px;
+  font-size: .9rem;
+}
+@media (max-width: 720px) {
+  .etername-enchantment-dialog__main { padding: 12px; }
+  .etername-enchantment-dialog__grid { grid-template-columns: 1fr; }
+}

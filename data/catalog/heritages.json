@@ -1,0 +1,794 @@
+[
+  {
+    "name": "Héritage ancestral — Humain",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Résilient\nClés : passif\nVous obtenez 2 PV supplémentaire.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage ancestral",
+          "description": "Résilient\nClés : passif\nVous obtenez 2 PV supplémentaire.",
+          "isActive": true,
+          "hasActorBonuses": true,
+          "actorBonuses": [
+            {
+              "id": "b0",
+              "notes": "",
+              "targetKey": "hpMax",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.human.ancestral",
+        "catalogRevision": 1,
+        "speciesKey": "human",
+        "heritageVariant": "ancestral",
+        "displayNameEn": "Ancestral heritage — Human"
+      }
+    }
+  },
+  {
+    "name": "Héritage culturel — Humain",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "cultural",
+      "featureType": "passive",
+      "active": false,
+      "description": "Adaptable\nClés : passif\nVous obtenez 1 dé supplémentaire pour les tests lié à une caractéristique au choix.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage culturel",
+          "description": "Adaptable\nClés : passif\nVous obtenez 1 dé supplémentaire pour les tests lié à une caractéristique au choix.",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.human.cultural",
+        "catalogRevision": 1,
+        "speciesKey": "human",
+        "heritageVariant": "cultural",
+        "displayNameEn": "Cultural heritage — Human"
+      }
+    }
+  },
+  {
+    "name": "Héritage Demi — Humain",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Résilient (demi)\nClés : passif\nVous obtenez 1 PV supplémentaire.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage Demi",
+          "description": "Résilient (demi)\nClés : passif\nVous obtenez 1 PV supplémentaire.",
+          "isActive": true,
+          "hasActorBonuses": true,
+          "actorBonuses": [
+            {
+              "id": "b0",
+              "notes": "",
+              "targetKey": "hpMax",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.human.half",
+        "catalogRevision": 1,
+        "speciesKey": "human",
+        "heritageVariant": "half",
+        "displayNameEn": "Half heritage — Human"
+      }
+    }
+  },
+  {
+    "name": "Héritage ancestral — Affligé",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Attributs des Affligés\nClés : passif\nDes attributs animaux se manifestent chez l’Affligé tels des armes naturelles pour sa protection et sa survie. Les Affligés commencent avec 1 attribut et sont libres de choisir un attribut supplémentaire en dépensant 9 XP.\nVous pouvez choisir votre Attribut d’Affligé à la page suivante. Vos attributs se manifesteront seulement lors d’une émotion forte liée à la colère ou à votre émotion dominante. \nRage Primale\nClés : passif\nCe passif utilise une piste de progression avec une difficulté égale à 3 + RAI/2.\nLorsque vous êtes dans une situation susceptible de vous énerver vous cochez la case égale au nombre d’attribut d’affligé que vous possédez. \nArrivez à la difficulté vous entrer dans une rage passagère. Vos attributs s’il était caché apparaisse.\nDans cet état, vous vous attaquez à la cause de cette crise de rage, s’il y en a une, puis à la personne la plus proche. Une fois une crise démarrée, celle-ci continue jusqu'à ce que vous obteniez une réussite sur un test de caractéristique d’INS de difficulté 2, re lançable à chaque tour.\nÉmotion dominante\nClés : passif\nLe premier attribut d’affligé choisie ajoute une émotion qui fait progresser la piste de la compétence Rage Primale. Une fois la difficulté atteinte la magie sauvage liée à la sous-table indiquée s’active au début de chaque tour. \nLes sorts d'attaque cible en priorité la cible de la rage, tandis que les rituels vous ciblent.\n\nColère : Pyromancien\nPeur : Envoûteur\nDétermination : Géomancien\nJoie : Aéromancien\nMéfiance : Illusionniste\nEnnui : Hydromancien\n\nAttributs des Affligés\nFélin\nEx : Chat, Lynx, Tigre, Panthère, Lion, Léopard\nAttribut\tDescription\tEmotion\nCroc\tArme naturelle\tColère\nGriffe\tArme naturelle\tColère\nYeux de félin\tVision nocturne 18m\tMéfiance\nOreille de félin \tAvantage au test de caractéristique ou test en opposition PER basé sur l’ouïe\tMéfiance\nQueue de félin\tAnnule les DM des 3 premier mètres de chute et vous pouvez vous déplacer d’un mètre tous les 3 m de chute\tPeur\nFourrure\tArmure naturelle\tDétermination\n\n\n\n\nCanidé\nEx : Chien, Loup, Renard, Coyote, Hyène\nAttribut\tDescription\tEmotion\nCroc\tArme naturelle\tColère\nGriffe\tArme naturelle\tColère\nYeux canins\tVision nocturne 18m\tMéfiance\nMuseau canin \tAvantage au test de caractéristique PER ou test en opposition basé sur l’odorat\tMéfiance\nFourrure\tArmure naturelle\tDétermination\n\nUrsidé\nEx : Ours brun, Ours noir, Ours polaire, Panda\nAttribut\tDescription\tEmotion\nCroc\tArme naturelle\tColère\nGriffe\tArme naturelle\tColère\nMuseau de puissance\tDésormais votre PRC est égal à votre FOR\tDétermination\nCorps massif\tAméliorez vos PV de 2\tDétermination\nFourrure\tArmure naturelle\tPeur\n\nMustélidé\nEx : Belette, Hermine, Fouine, Martre, Putois\nAttribut\tDescription\tEmotion\nCroc\tArme naturelle\tColère\nOdeur distinct\tVous empirez de 1 votre indice pour les tests d’AGI liée à la discrétion et l’indice d’attaque des créatures dans votre zone de contrôle\tMéfiance\nQueue\tVous améliorez votre sauvegarde d’esquive de 1.\tPeur\nFourrure\tArmure naturelle\tMéfiance\nPachyderme\nEx : Éléphant, Rhinocéros, Hippopotame\nAttribut\tDescription\tEmotion\nCroc\tArme naturelle\tColère\nCorne\tArme naturelle\tColère\nPeau renforcée\t+3 en DEF\tPeur\nPeau\tArmure naturelle\tPeur\n\nCervidé\nEx : Cerf, Chevreuil, Elan, Caribou\nAttribut\tDescription\tEmotion\nCorne\tArme naturelle\tColère\nMuseau allongé\tAvantage au test de caractéristique ou test en opposition PER basé sur l’odorat\tMéfiance\nJambes de cervidé\t+3m pour Sprinter\tPeur\nSabot \tSilencieux en forêt\tMéfiance\nFourrure\tArmure naturelle\tPeur\n\nÉquidé\nEx : Cheval, Poney, Âne, Zèbre\nAttribut\tDescription\tEmotion\nSabot\t1 dé supplémentaire pour les Frappe non létales au CAC\tColère\nMâchoire d’équidé\tVous pouvez vous nourrir d’herbe\tMéfiance\nCrinière d’endurance\tAvantage au test de caractéristique ou Test en opposition ROB\tDétermination\nJambes d’équidé\t+3m de vitesse de déplacement\tMéfiance\nPeau\tArmure naturelle\tPeur\n\nPrimate\nEx : Singe, Chimpanzé, Gorille, Orang-Outan\nAttribut\tDescription\tEmotion\nBras de primate\tVous obtenez 2 de puissance lorsque vous maniez une arme à poignet ou main nue\tColère\nCroc\tArme naturelle\tColère\nBouche de primate\tVous améliorez de 1 votre indice lors d'un test de caractéristique RAI\tJoie\nPieds de primate\tAvantage au test de caractéristique ou test en opposition HAB\tPeur\nPeau\tArmure naturelle\tMéfiance\n\n\n\nRongeur\nEx : Rat, Souris, Ecureuil, Castor\nAttribut\tDescription\tEmotion\nCroc\tArme naturelle\tColère\nMuseau d’immunité\tImmunisé aux maladies\tMéfiance\nGriffe de rongeur\tAvantage au test de caractéristique HAB\tPeur\nOreille de rongeur\tAvantage au test de caractéristique ou test en opposition PER pour éviter d’être surpris\tMéfiance\nFourrure\tArmure naturelle\tPeur\n\nAvien\nEx : Aigle, Faucon, Corbeau, Hibou\nAttribut\tDescription\tEmotion\nSerre\tArme naturelle\tColère\nYeux d’avien\tAvantage au test de caractéristique PER basé sur la vue\tMéfiance\nBras ailés\tVitesse de vol de 18m\tPeur\nPlumage chatoyant\tAvantage au test de caractéristique AUR\tEnnui\nPlume\tArmure naturelle\tPeur\n\nReptile\nEx : Lézard, Serpent, Crocodile, Tortue\nAttribut\tDescription\tEmotion\nCroc\tArme naturelle\tColère\nQueue\tArme naturelle\tColère\nPeau changeante\tVous améliorez de 1 votre indice pour les tests d’AGI liée à la discrétion\tPeur\nLangue de reptile\tAvantage au test de caractéristique ROB\tDétermination\nPattes de reptiles\tVitesse de nage de 18m\tMéfiance\nÉcaille\tArmure naturelle\tPeur",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage ancestral",
+          "description": "Attributs des Affligés\nClés : passif\nDes attributs animaux se manifestent chez l’Affligé tels des armes naturelles pour sa protection et sa survie. Les Affligés commencent avec 1 attribut et sont libres de choisir un attribut supplémentaire en dépensant 9 XP.\nVous pouvez choisir votre Attribut d’Affligé à la page suivante. Vos attributs se manifesteront seulement lors d’une émotion forte liée à la colère ou à votre émotion dominante. \nRage Primale\nClés : passif\nCe passif utilise une piste de progression avec une difficulté égale à 3 + RAI/2.\nLorsque vous êtes dans une situation susceptible de vous énerver vous cochez la case égale au nombre d’attribut d’affligé que vous possédez. \nArrivez à la difficulté vous entrer dans une rage passagère. Vos attributs s’il était caché apparaisse.\nDans cet état, vous vous attaquez à la cause de cette crise de rage, s’il y en a une, puis à la personne la plus proche. Une fois une crise démarrée, celle-ci continue jusqu'à ce que vous obteniez une réussite sur un test de caractéristique d’INS de difficulté 2, re lançable à chaque tour.\nÉmotion dominante\nClés : passif\nLe premier attribut d’affligé choisie ajoute une émotion qui fait progresser la piste de la compétence Rage Primale. Une fois la difficulté atteinte la magie sauvage liée à la sous-table indiquée s’active au début de chaque tour. \nLes sorts d'attaque cible en priorité la cible de la rage, tandis que les rituels vous ciblent.\n\nColère : Pyromancien\nPeur : Envoûteur\nDétermination : Géomancien\nJoie : Aéromancien\nMéfiance : Illusionniste\nEnnui : Hydromancien\n\nAttributs des Affligés\nFélin\nEx : Chat, Lynx, Tigre, Panthère, Lion, Léopard\nAttribut\tDescription\tEmotion\nCroc\tArme naturelle\tColère\nGriffe\tArme naturelle\tColère\nYeux de félin\tVision nocturne 18m\tMéfiance\nOreille de félin \tAvantage au test de caractéristique ou test en opposition PER basé sur l’ouïe\tMéfiance\nQueue de félin\tAnnule les DM des 3 premier mètres de chute et vous pouvez vous déplacer d’un mètre tous les 3 m de chute\tPeur\nFourrure\tArmure naturelle\tDétermination\n\n\n\n\nCanidé\nEx : Chien, Loup, Renard, Coyote, Hyène\nAttribut\tDescription\tEmotion\nCroc\tArme naturelle\tColère\nGriffe\tArme naturelle\tColère\nYeux canins\tVision nocturne 18m\tMéfiance\nMuseau canin \tAvantage au test de caractéristique PER ou test en opposition basé sur l’odorat\tMéfiance\nFourrure\tArmure naturelle\tDétermination\n\nUrsidé\nEx : Ours brun, Ours noir, Ours polaire, Panda\nAttribut\tDescription\tEmotion\nCroc\tArme naturelle\tColère\nGriffe\tArme naturelle\tColère\nMuseau de puissance\tDésormais votre PRC est égal à votre FOR\tDétermination\nCorps massif\tAméliorez vos PV de 2\tDétermination\nFourrure\tArmure naturelle\tPeur\n\nMustélidé\nEx : Belette, Hermine, Fouine, Martre, Putois\nAttribut\tDescription\tEmotion\nCroc\tArme naturelle\tColère\nOdeur distinct\tVous empirez de 1 votre indice pour les tests d’AGI liée à la discrétion et l’indice d’attaque des créatures dans votre zone de contrôle\tMéfiance\nQueue\tVous améliorez votre sauvegarde d’esquive de 1.\tPeur\nFourrure\tArmure naturelle\tMéfiance\nPachyderme\nEx : Éléphant, Rhinocéros, Hippopotame\nAttribut\tDescription\tEmotion\nCroc\tArme naturelle\tColère\nCorne\tArme naturelle\tColère\nPeau renforcée\t+3 en DEF\tPeur\nPeau\tArmure naturelle\tPeur\n\nCervidé\nEx : Cerf, Chevreuil, Elan, Caribou\nAttribut\tDescription\tEmotion\nCorne\tArme naturelle\tColère\nMuseau allongé\tAvantage au test de caractéristique ou test en opposition PER basé sur l’odorat\tMéfiance\nJambes de cervidé\t+3m pour Sprinter\tPeur\nSabot \tSilencieux en forêt\tMéfiance\nFourrure\tArmure naturelle\tPeur\n\nÉquidé\nEx : Cheval, Poney, Âne, Zèbre\nAttribut\tDescription\tEmotion\nSabot\t1 dé supplémentaire pour les Frappe non létales au CAC\tColère\nMâchoire d’équidé\tVous pouvez vous nourrir d’herbe\tMéfiance\nCrinière d’endurance\tAvantage au test de caractéristique ou Test en opposition ROB\tDétermination\nJambes d’équidé\t+3m de vitesse de déplacement\tMéfiance\nPeau\tArmure naturelle\tPeur\n\nPrimate\nEx : Singe, Chimpanzé, Gorille, Orang-Outan\nAttribut\tDescription\tEmotion\nBras de primate\tVous obtenez 2 de puissance lorsque vous maniez une arme à poignet ou main nue\tColère\nCroc\tArme naturelle\tColère\nBouche de primate\tVous améliorez de 1 votre indice lors d'un test de caractéristique RAI\tJoie\nPieds de primate\tAvantage au test de caractéristique ou test en opposition HAB\tPeur\nPeau\tArmure naturelle\tMéfiance\n\n\n\nRongeur\nEx : Rat, Souris, Ecureuil, Castor\nAttribut\tDescription\tEmotion\nCroc\tArme naturelle\tColère\nMuseau d’immunité\tImmunisé aux maladies\tMéfiance\nGriffe de rongeur\tAvantage au test de caractéristique HAB\tPeur\nOreille de rongeur\tAvantage au test de caractéristique ou test en opposition PER pour éviter d’être surpris\tMéfiance\nFourrure\tArmure naturelle\tPeur\n\nAvien\nEx : Aigle, Faucon, Corbeau, Hibou\nAttribut\tDescription\tEmotion\nSerre\tArme naturelle\tColère\nYeux d’avien\tAvantage au test de caractéristique PER basé sur la vue\tMéfiance\nBras ailés\tVitesse de vol de 18m\tPeur\nPlumage chatoyant\tAvantage au test de caractéristique AUR\tEnnui\nPlume\tArmure naturelle\tPeur\n\nReptile\nEx : Lézard, Serpent, Crocodile, Tortue\nAttribut\tDescription\tEmotion\nCroc\tArme naturelle\tColère\nQueue\tArme naturelle\tColère\nPeau changeante\tVous améliorez de 1 votre indice pour les tests d’AGI liée à la discrétion\tPeur\nLangue de reptile\tAvantage au test de caractéristique ROB\tDétermination\nPattes de reptiles\tVitesse de nage de 18m\tMéfiance\nÉcaille\tArmure naturelle\tPeur",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.afflicted.ancestral",
+        "catalogRevision": 1,
+        "speciesKey": "afflicted",
+        "heritageVariant": "ancestral",
+        "displayNameEn": "Ancestral heritage — Afflicted"
+      }
+    }
+  },
+  {
+    "name": "Héritage culturel — Affligé",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "cultural",
+      "featureType": "passive",
+      "active": false,
+      "description": "Contrôle émotionnel (C)\nClés : rituel\nEn réussissant un test de caractéristique INS difficulté 2 et en méditant pendant 1 heures. Vous pouvez faire disparaître vos Attributs d'affligés jusqu'à votre prochaine crise émotionnelle et ou décochez une case de votre piste de progression de la rage primale.\nPermis du MJ requis\nLes Affligés sont une espèce complexe à jouer. Leur nature instable, liée à la Rage Primale et aux émotions déchaînées, peut entraîner une dynamique de jeu centrée sur la violence, la perte de contrôle et les conséquences dramatiques et des risques réels pour l’équilibre du groupe.\nAvant de choisir cette espèce, le joueur doit demander l’accord du MJ et s’assurer que votre table est à l’aise avec les thèmes abordés.\nElle n’est pas recommandée aux débutants, ni dans les groupes où la gestion de conflits internes ou de comportements destructeurs n’est pas souhaitée. Le MJ doit être prêt à gérer les répercussions d’un personnage capable de déclencher des crises incontrôlées.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage culturel",
+          "description": "Contrôle émotionnel (C)\nClés : rituel\nEn réussissant un test de caractéristique INS difficulté 2 et en méditant pendant 1 heures. Vous pouvez faire disparaître vos Attributs d'affligés jusqu'à votre prochaine crise émotionnelle et ou décochez une case de votre piste de progression de la rage primale.\nPermis du MJ requis\nLes Affligés sont une espèce complexe à jouer. Leur nature instable, liée à la Rage Primale et aux émotions déchaînées, peut entraîner une dynamique de jeu centrée sur la violence, la perte de contrôle et les conséquences dramatiques et des risques réels pour l’équilibre du groupe.\nAvant de choisir cette espèce, le joueur doit demander l’accord du MJ et s’assurer que votre table est à l’aise avec les thèmes abordés.\nElle n’est pas recommandée aux débutants, ni dans les groupes où la gestion de conflits internes ou de comportements destructeurs n’est pas souhaitée. Le MJ doit être prêt à gérer les répercussions d’un personnage capable de déclencher des crises incontrôlées.",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.afflicted.cultural",
+        "catalogRevision": 1,
+        "speciesKey": "afflicted",
+        "heritageVariant": "cultural",
+        "displayNameEn": "Cultural heritage — Afflicted"
+      }
+    }
+  },
+  {
+    "name": "Héritage ancestral — Anima",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Attributs des Anima\nClés : passif\nLe choix de l’ancêtre animal de votre personnage Anima vous accorde l’apparence humanoïde de celui-ci et les caractéristiques décrites à la page Attributs des Anima.\n\nAttributs des Anima\nFélin\nEx : Chat, Lynx, Tigre, Panthère, Lion, Léopard\nAttribut\tDescription\nCrocs et griffes\tArmes naturelles\nYeux de félin\tVision nocturne à 18 m\nAgilité\tAnnule les DM des 3 premiers mètres de chute et vous pouvez vous déplacer d’un mètre tous les 3 m de chute\nFourrure\tArmure naturelle\nCanidé\nEx : Chien, Loup, Renard, Coyote, Hyène\nAttribut\tDescription\nCrocs et griffes\tArmes naturelles\nYeux de canin\tVision nocturne à 18 m\nMeute\tVous obtenez un bonus de +1 en précision lors d’une attaque coordonnée (voir test en coopération)\nFourrure\tArmure naturelle\nUrsidé\nEx : Ours brun, Ours noir, Ours polaire, Panda\nAttribut\tDescription\nCrocs et griffes\tArmes naturelles\nTénacité\tAméliore vos PV de 2\nSauvage\tDésormais votre PRC est égal à votre FOR\nFourrure\tArmure naturelle\nMustélidé\nEx : Belette, Hermine, Fouine, Martre, Putois\nAttribut\tDescription\nCrocs \tArme naturelle\nEsquive\tAméliorez de 1 votre sauvegarde d’esquive\nFourrure\tArmure naturelle\nCervidé\nEx : Cerf, Chevreuil, Élan, Caribou\nAttribut\tDescription\nCorne \tArme naturelle\nSprint\t+3 m pour sprinter\nFourrure\tArmure naturelle\n\n\n\nÉquidés\nEx : Cheval, Poney, Âne, Zèbre\nAttribut\tDescription\nFrappe \t1 dé supplémentaire pour les Frappe non létales au CAC\nGalop\t+3 m de vitesse de déplacement\nPeau\tArmure naturelle\nPrimate\nEx : Singe, Chimpanzé, Gorille, Orang-Outan\nAttribut\tDescription\nFrappe\tVous obtenez un bonus de 3 en puissance lorsque vus manier une arme à poignet ou main nue\nCroc\tArme naturelle\nSavant\tVous améliorez de 1 votre indice lors d'un Test de caractéristique RAI\nPeau\tArmure naturelle\nRongeur\nEx : Rat, Souris, Écureuil, Castor\nAttribut\tDescription\nCrocs \tArme naturelle\nImmunité\tImmunisé aux maladies\nFourrure\tArmure naturelle\nAvien\nEx : Aigle, Faucon, Cordeau, Hibou\nAttribut\tDescription\nSerres\tArme naturelle\nEnvol\tVitesse de vol de 18 m\nPlumes\tArmure naturelle\nReptile\nEx : Lézard, Serpent, Crocodile, Tortue\nAttribut\tDescription\nCrocs et queue\tArmes naturelles\nRésistance\tVous améliorez votre sauvegarde insensible à la douleur de 1\nNageur\tVitesse de nage de 18 m\nÉcaille\tArmure naturelle\nPachyderme\nEx : Éléphant, Rhinocéros, Hippopotame\nAttribut\tDescription\nCornes ou crocs\tArme naturelle\nDureté\t+4 en DEF\nPeau\tArmure naturelle",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage ancestral",
+          "description": "Attributs des Anima\nClés : passif\nLe choix de l’ancêtre animal de votre personnage Anima vous accorde l’apparence humanoïde de celui-ci et les caractéristiques décrites à la page Attributs des Anima.\n\nAttributs des Anima\nFélin\nEx : Chat, Lynx, Tigre, Panthère, Lion, Léopard\nAttribut\tDescription\nCrocs et griffes\tArmes naturelles\nYeux de félin\tVision nocturne à 18 m\nAgilité\tAnnule les DM des 3 premiers mètres de chute et vous pouvez vous déplacer d’un mètre tous les 3 m de chute\nFourrure\tArmure naturelle\nCanidé\nEx : Chien, Loup, Renard, Coyote, Hyène\nAttribut\tDescription\nCrocs et griffes\tArmes naturelles\nYeux de canin\tVision nocturne à 18 m\nMeute\tVous obtenez un bonus de +1 en précision lors d’une attaque coordonnée (voir test en coopération)\nFourrure\tArmure naturelle\nUrsidé\nEx : Ours brun, Ours noir, Ours polaire, Panda\nAttribut\tDescription\nCrocs et griffes\tArmes naturelles\nTénacité\tAméliore vos PV de 2\nSauvage\tDésormais votre PRC est égal à votre FOR\nFourrure\tArmure naturelle\nMustélidé\nEx : Belette, Hermine, Fouine, Martre, Putois\nAttribut\tDescription\nCrocs \tArme naturelle\nEsquive\tAméliorez de 1 votre sauvegarde d’esquive\nFourrure\tArmure naturelle\nCervidé\nEx : Cerf, Chevreuil, Élan, Caribou\nAttribut\tDescription\nCorne \tArme naturelle\nSprint\t+3 m pour sprinter\nFourrure\tArmure naturelle\n\n\n\nÉquidés\nEx : Cheval, Poney, Âne, Zèbre\nAttribut\tDescription\nFrappe \t1 dé supplémentaire pour les Frappe non létales au CAC\nGalop\t+3 m de vitesse de déplacement\nPeau\tArmure naturelle\nPrimate\nEx : Singe, Chimpanzé, Gorille, Orang-Outan\nAttribut\tDescription\nFrappe\tVous obtenez un bonus de 3 en puissance lorsque vus manier une arme à poignet ou main nue\nCroc\tArme naturelle\nSavant\tVous améliorez de 1 votre indice lors d'un Test de caractéristique RAI\nPeau\tArmure naturelle\nRongeur\nEx : Rat, Souris, Écureuil, Castor\nAttribut\tDescription\nCrocs \tArme naturelle\nImmunité\tImmunisé aux maladies\nFourrure\tArmure naturelle\nAvien\nEx : Aigle, Faucon, Cordeau, Hibou\nAttribut\tDescription\nSerres\tArme naturelle\nEnvol\tVitesse de vol de 18 m\nPlumes\tArmure naturelle\nReptile\nEx : Lézard, Serpent, Crocodile, Tortue\nAttribut\tDescription\nCrocs et queue\tArmes naturelles\nRésistance\tVous améliorez votre sauvegarde insensible à la douleur de 1\nNageur\tVitesse de nage de 18 m\nÉcaille\tArmure naturelle\nPachyderme\nEx : Éléphant, Rhinocéros, Hippopotame\nAttribut\tDescription\nCornes ou crocs\tArme naturelle\nDureté\t+4 en DEF\nPeau\tArmure naturelle",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.anima.ancestral",
+        "catalogRevision": 1,
+        "speciesKey": "anima",
+        "heritageVariant": "ancestral",
+        "displayNameEn": "Ancestral heritage — Anima"
+      }
+    }
+  },
+  {
+    "name": "Héritage culturel — Anima",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "cultural",
+      "featureType": "passive",
+      "active": false,
+      "description": "Astronomie\nClés : passif\nVous obtenez un bonus de 1 dé supplémentaire, pour tous les tests de caractéristique SAV liés à l’astronomie. De plus, tant que vous pouvez voir le ciel vous ne pouvez pas vous perdre.\nBatracien\nEx : Grenouille, Crapaud, Salamandre, Triton\nAttribut\tDescription\nLangue \tVous pouvez utilisez votre langue comme si c’était un tentacule\nNageur\tVitesse de nage de 18m\nPeau glissante\tAvantage pour une action se désengager \nPeau\tArmure naturelle\n\nChiroptères\nEx : Pipistrelle, Oreillard gris, Sérotine, Hématophage\nAttribut\tDescription\nGriffe\tArme naturelle\nUltrason\tAvantage au test de PER basé sur l’ouïe\nVolant\tVitesse de vol de 18m\nFourrure\tArmure naturelle",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage culturel",
+          "description": "Astronomie\nClés : passif\nVous obtenez un bonus de 1 dé supplémentaire, pour tous les tests de caractéristique SAV liés à l’astronomie. De plus, tant que vous pouvez voir le ciel vous ne pouvez pas vous perdre.\nBatracien\nEx : Grenouille, Crapaud, Salamandre, Triton\nAttribut\tDescription\nLangue \tVous pouvez utilisez votre langue comme si c’était un tentacule\nNageur\tVitesse de nage de 18m\nPeau glissante\tAvantage pour une action se désengager \nPeau\tArmure naturelle\n\nChiroptères\nEx : Pipistrelle, Oreillard gris, Sérotine, Hématophage\nAttribut\tDescription\nGriffe\tArme naturelle\nUltrason\tAvantage au test de PER basé sur l’ouïe\nVolant\tVitesse de vol de 18m\nFourrure\tArmure naturelle",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.anima.cultural",
+        "catalogRevision": 1,
+        "speciesKey": "anima",
+        "heritageVariant": "cultural",
+        "displayNameEn": "Cultural heritage — Anima"
+      }
+    }
+  },
+  {
+    "name": "Héritage ancestral — Följesjaggerkin",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Comme un roc \nClés : passif\nVotre sauvegarde insensible à la douleur est améliorée de 2.\nSinnesrel\nClés : rituel\nEn réussissant un test de caractéristique INS difficulté 1, vous pouvez créer des symboles lumineux sur votre corps qui éclaire à 6 m de rayon pendant 6 tours.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage ancestral",
+          "description": "Comme un roc \nClés : passif\nVotre sauvegarde insensible à la douleur est améliorée de 2.\nSinnesrel\nClés : rituel\nEn réussissant un test de caractéristique INS difficulté 1, vous pouvez créer des symboles lumineux sur votre corps qui éclaire à 6 m de rayon pendant 6 tours.",
+          "isActive": true,
+          "hasActorBonuses": true,
+          "actorBonuses": [
+            {
+              "id": "b0",
+              "notes": "",
+              "targetKey": "saves.pain",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.foljesjaggerkin.ancestral",
+        "catalogRevision": 1,
+        "speciesKey": "foljesjaggerkin",
+        "heritageVariant": "ancestral",
+        "displayNameEn": "Ancestral heritage — Följesjaggerkin"
+      }
+    }
+  },
+  {
+    "name": "Héritage culturel — Följesjaggerkin",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "cultural",
+      "featureType": "passive",
+      "active": false,
+      "description": "Hymne Jaggerkin\nClés : rituel\nEn réussissant un test de caractéristique BAG difficulté 1, vous commencez à chanter l’hymne des Följesjaggerkin, tant que vous chantez vous êtes immunisé à la peur. De plus, toutes les créatures alliées peuvent au début de leurs tour en action gratuite se relever automatiquement (voir Inconscience et mort) et\\ou commencer à chanter avec vous. Si au moins 5 créatures chantent en même temps, tous les adversaires doivent effectuer un test de Résistance (INS) ou subir l’état déstabiliser tant que le chant continue.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage culturel",
+          "description": "Hymne Jaggerkin\nClés : rituel\nEn réussissant un test de caractéristique BAG difficulté 1, vous commencez à chanter l’hymne des Följesjaggerkin, tant que vous chantez vous êtes immunisé à la peur. De plus, toutes les créatures alliées peuvent au début de leurs tour en action gratuite se relever automatiquement (voir Inconscience et mort) et\\ou commencer à chanter avec vous. Si au moins 5 créatures chantent en même temps, tous les adversaires doivent effectuer un test de Résistance (INS) ou subir l’état déstabiliser tant que le chant continue.",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.foljesjaggerkin.cultural",
+        "catalogRevision": 1,
+        "speciesKey": "foljesjaggerkin",
+        "heritageVariant": "cultural",
+        "displayNameEn": "Cultural heritage — Följesjaggerkin"
+      }
+    }
+  },
+  {
+    "name": "Héritage Demi — Följesjaggerkin",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Comme un roc (demi)\nClés : passif\nVotre sauvegarde insensible à la douleur est améliorée de 1.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage Demi",
+          "description": "Comme un roc (demi)\nClés : passif\nVotre sauvegarde insensible à la douleur est améliorée de 1.",
+          "isActive": true,
+          "hasActorBonuses": true,
+          "actorBonuses": [
+            {
+              "id": "b0",
+              "notes": "",
+              "targetKey": "saves.pain",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.foljesjaggerkin.half",
+        "catalogRevision": 1,
+        "speciesKey": "foljesjaggerkin",
+        "heritageVariant": "half",
+        "displayNameEn": "Half heritage — Följesjaggerkin"
+      }
+    }
+  },
+  {
+    "name": "Héritage ancestral — Éternel",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Résistance végétale\nClés : passif\nVous obtenez un avantage au test de caractéristique ou de Résistance ROB pour résister à une maladie ou un poison.\nRath Taea’ne\nClés : rituel\nEn réussissant un test de caractéristique INS difficulté égale l’INS/2 de la cible, vous percevez l’état émotionnel de cette créature, même si celle-ci essaye de cacher ses émotions.\nEmpathique\nClés : passif\nCe passif utilise une piste de progression d’une difficulté égale à 3 + INS/2.\nSi une créature à moins de 30m est dans un était émotionnel fort, vous cochez une case pour une valeur de 1 par créature. Si vous atteignez l’objectif de cette piste de progression alors vous êtes submergé par ces émotions vous subissez l’état folie et peur tant qu’il y a une créature qui ressent une émotion forte autour de vous. Cette piste est réinitialisée après un long repos.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage ancestral",
+          "description": "Résistance végétale\nClés : passif\nVous obtenez un avantage au test de caractéristique ou de Résistance ROB pour résister à une maladie ou un poison.\nRath Taea’ne\nClés : rituel\nEn réussissant un test de caractéristique INS difficulté égale l’INS/2 de la cible, vous percevez l’état émotionnel de cette créature, même si celle-ci essaye de cacher ses émotions.\nEmpathique\nClés : passif\nCe passif utilise une piste de progression d’une difficulté égale à 3 + INS/2.\nSi une créature à moins de 30m est dans un était émotionnel fort, vous cochez une case pour une valeur de 1 par créature. Si vous atteignez l’objectif de cette piste de progression alors vous êtes submergé par ces émotions vous subissez l’état folie et peur tant qu’il y a une créature qui ressent une émotion forte autour de vous. Cette piste est réinitialisée après un long repos.",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.eternal.ancestral",
+        "catalogRevision": 1,
+        "speciesKey": "eternal",
+        "heritageVariant": "ancestral",
+        "displayNameEn": "Ancestral heritage — Eternal"
+      }
+    }
+  },
+  {
+    "name": "Héritage culturel — Éternel",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "cultural",
+      "featureType": "passive",
+      "active": false,
+      "description": "Magicien innée\nClés : passif\nLes techniques que vous créez avec la clé Sort coûtent 1 XP de moins.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage culturel",
+          "description": "Magicien innée\nClés : passif\nLes techniques que vous créez avec la clé Sort coûtent 1 XP de moins.",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.eternal.cultural",
+        "catalogRevision": 1,
+        "speciesKey": "eternal",
+        "heritageVariant": "cultural",
+        "displayNameEn": "Cultural heritage — Eternal"
+      }
+    }
+  },
+  {
+    "name": "Héritage Demi — Éternel",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Empathique (demi)\nClés : passif\nCe passif utilise une piste de progression d’une difficulté égale à votre INS/2.\nSi une créature à moins de 30m est dans un était émotionnel fort, vous cochez une case pour une valeur de 1 par créature. Si vous atteignez l’objectif de cette piste de progression alors vous êtes submergé par ces émotions vous subissez l’état folie et peur tant qu’il y a une créature qui ressent une émotion forte autour de vous. Cette piste est réinitialisée après un long repos.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage Demi",
+          "description": "Empathique (demi)\nClés : passif\nCe passif utilise une piste de progression d’une difficulté égale à votre INS/2.\nSi une créature à moins de 30m est dans un était émotionnel fort, vous cochez une case pour une valeur de 1 par créature. Si vous atteignez l’objectif de cette piste de progression alors vous êtes submergé par ces émotions vous subissez l’état folie et peur tant qu’il y a une créature qui ressent une émotion forte autour de vous. Cette piste est réinitialisée après un long repos.",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.eternal.half",
+        "catalogRevision": 1,
+        "speciesKey": "eternal",
+        "heritageVariant": "half",
+        "displayNameEn": "Half heritage — Eternal"
+      }
+    }
+  },
+  {
+    "name": "Héritage ancestral — Silvindari",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Résistance végétale\nClés : passif\nVous obtenez un avantage au test de caractéristique ou de Résistance ROB pour résister à une maladie ou un poison.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage ancestral",
+          "description": "Résistance végétale\nClés : passif\nVous obtenez un avantage au test de caractéristique ou de Résistance ROB pour résister à une maladie ou un poison.",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.silvindari.ancestral",
+        "catalogRevision": 1,
+        "speciesKey": "silvindari",
+        "heritageVariant": "ancestral",
+        "displayNameEn": "Ancestral heritage — Silvindari"
+      }
+    }
+  },
+  {
+    "name": "Héritage culturel — Silvindari",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "cultural",
+      "featureType": "passive",
+      "active": false,
+      "description": "Art du combattant\nClés : passif\nLes techniques que vous créez avec la clé attaque coûtent 1 XP de moins.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage culturel",
+          "description": "Art du combattant\nClés : passif\nLes techniques que vous créez avec la clé attaque coûtent 1 XP de moins.",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.silvindari.cultural",
+        "catalogRevision": 1,
+        "speciesKey": "silvindari",
+        "heritageVariant": "cultural",
+        "displayNameEn": "Cultural heritage — Silvindari"
+      }
+    }
+  },
+  {
+    "name": "Héritage Demi — Silvindari",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Résistance végétale (demi)\nClés : passif\nVous obtenez un avantage au test de caractéristique ou de Résistance ROB pour résister à une maladie ou un poison.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage Demi",
+          "description": "Résistance végétale (demi)\nClés : passif\nVous obtenez un avantage au test de caractéristique ou de Résistance ROB pour résister à une maladie ou un poison.",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.silvindari.half",
+        "catalogRevision": 1,
+        "speciesKey": "silvindari",
+        "heritageVariant": "half",
+        "displayNameEn": "Half heritage — Silvindari"
+      }
+    }
+  },
+  {
+    "name": "Héritage ancestral — Rohrk",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Myogenèse\nClés : passif\nVous obtenez un bonus de +2 en FOR.\nVision d’aigle\nClés : passif\nVous avez une vision périphérique de 340 degrés et pouvez voir des détails jusqu'à 12 mètres.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage ancestral",
+          "description": "Myogenèse\nClés : passif\nVous obtenez un bonus de +2 en FOR.\nVision d’aigle\nClés : passif\nVous avez une vision périphérique de 340 degrés et pouvez voir des détails jusqu'à 12 mètres.",
+          "isActive": true,
+          "hasActorBonuses": true,
+          "actorBonuses": [
+            {
+              "id": "b0",
+              "notes": "",
+              "targetKey": "attributesValue.strength",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.rohrk.ancestral",
+        "catalogRevision": 1,
+        "speciesKey": "rohrk",
+        "heritageVariant": "ancestral",
+        "displayNameEn": "Ancestral heritage — Rohrk"
+      }
+    }
+  },
+  {
+    "name": "Héritage culturel — Rohrk",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "cultural",
+      "featureType": "passive",
+      "active": false,
+      "description": "Recherche de la perfection\nClés : passif\nVous choisissez un domaine de prédilection, (combat, architecture, cuisine, etc). \nVous obtenez un dé supplémentaire lors d’un Test de caractéristique ou d'un Test en opposition de ce domaine.\nVous obtenez un avantage pour les tests de ce domaine quand vous êtes en compétition avec une autre créature.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage culturel",
+          "description": "Recherche de la perfection\nClés : passif\nVous choisissez un domaine de prédilection, (combat, architecture, cuisine, etc). \nVous obtenez un dé supplémentaire lors d’un Test de caractéristique ou d'un Test en opposition de ce domaine.\nVous obtenez un avantage pour les tests de ce domaine quand vous êtes en compétition avec une autre créature.",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.rohrk.cultural",
+        "catalogRevision": 1,
+        "speciesKey": "rohrk",
+        "heritageVariant": "cultural",
+        "displayNameEn": "Cultural heritage — Rohrk"
+      }
+    }
+  },
+  {
+    "name": "Héritage Demi — Rohrk",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Myogenèse (demi)\nClés : passif\nVous obtenez un bonus de +1 en FOR.\nVision d’aigle (demi)\nClés : passif\nVous pouvez voir des détails jusqu'à 12 mètres.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage Demi",
+          "description": "Myogenèse (demi)\nClés : passif\nVous obtenez un bonus de +1 en FOR.\nVision d’aigle (demi)\nClés : passif\nVous pouvez voir des détails jusqu'à 12 mètres.",
+          "isActive": true,
+          "hasActorBonuses": true,
+          "actorBonuses": [
+            {
+              "id": "b0",
+              "notes": "",
+              "targetKey": "attributesValue.strength",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.rohrk.half",
+        "catalogRevision": 1,
+        "speciesKey": "rohrk",
+        "heritageVariant": "half",
+        "displayNameEn": "Half heritage — Rohrk"
+      }
+    }
+  },
+  {
+    "name": "Héritage ancestral — Nexien",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Quadrupède\nClés : réaction\nLors d’un déplacement, vous pouvez vous mettre à 4 pattes et effectuer une action sprinter. Si vous tenez un objet qui pèse au moins 1 Emplacement d’inventaire vous devrez le ranger ou le lâcher au sol.\nMagie naturelle\nClés : passif, recharge (1 fois par long repos) \nVous pouvez relancer un test d'amélioration échoué si vous pratiquez la magie par canalisation ou un jet de mana si vous pratiquez la magie par fascination.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage ancestral",
+          "description": "Quadrupède\nClés : réaction\nLors d’un déplacement, vous pouvez vous mettre à 4 pattes et effectuer une action sprinter. Si vous tenez un objet qui pèse au moins 1 Emplacement d’inventaire vous devrez le ranger ou le lâcher au sol.\nMagie naturelle\nClés : passif, recharge (1 fois par long repos) \nVous pouvez relancer un test d'amélioration échoué si vous pratiquez la magie par canalisation ou un jet de mana si vous pratiquez la magie par fascination.",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.nexian.ancestral",
+        "catalogRevision": 1,
+        "speciesKey": "nexian",
+        "heritageVariant": "ancestral",
+        "displayNameEn": "Ancestral heritage — Nexien"
+      }
+    }
+  },
+  {
+    "name": "Héritage culturel — Nexien",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "cultural",
+      "featureType": "passive",
+      "active": false,
+      "description": "Caste\nClés : passif\nLe choix de votre caste définira vos compétences et votre devoir parmi les Nexien. Chacune des trois castes (présentée à la page suivante) offrent une voie différente : Ordre ou Chaos. A vous de choisir votre voie. \n\n \nLa Lyria\nClés : rituel\nOrdre\nEn réussissant un test de caractéristique MAG difficulté 1, une mélodie accompagne votre voix et appuis vos propos pendant 3 tours. Quand vous communiquez avec une créature, vous obtenez un bonus de 1 dé supplémentaire pour toutes les interactions sociales. Ce bonus fonctionne aussi avec les créatures qui ne vous comprennent pas. La Lyria ne permet pas de communiquer avec les animaux ou de substituer une langue étrangère, mais vient appuyer vos propos avec une atmosphère adéquate.\nAmélioration :\n4 XP : Vous obtenez 2 dés supplémentaires au lieu de 1.\n6 XP : Lyria dure 6 tours au lieu de 3.\n8 XP : Vous obtenez 3 dés supplémentaires au lieu de 1.\n10 XP : Lyria durent 1 heure au lieu de 3 tours.\n12 XP : Votre indice de réussite est amélioré de 1.\n\nChaos\nEn réussissant un test de caractéristique MAG difficulté 1, vous pouvez ouvrir un lien mental avec une créature. Si elle accepte le lien, vous pouvez communiquer mentalement avec toutes les créatures liées. La connexion mentale cesse quand une créature rejette le lien, que vous tombez inconscient ou que vous vous éloignez de 72m. Vous pouvez ouvrir un lien mental avec qu'une seule créature.\nAmélioration : \n4 XP : Vous pouvez ouvrir un lien mental avec 2 créatures maximum.\n6 XP : Vous pouvez ouvrir un lien mental avec 3 créatures maximum.\n8 XP : Vous pouvez ouvrir un lien mental avec 4 créatures maximum.\n10 XP : Vous pouvez vous éloigner jusqu'à 1km.\n12 XP : Vous pouvez ouvrir un lien mental avec MAG êtres maximum.\n\nLa Catalyse\nClés : passif\nOrdre\nAu début de votre tour, vous pouvez vous appliquer un bonus de +1 en précision, mais vous subissez 2 PV par effet cumulé au début de votre tour suivant. Cet effet est cumulable 1 fois.\nAmélioration : \n4 XP : Cet effet est cumulable 2 fois.\n6 XP : Vous vous appliquez un bonus de +2 en attaque au lieu de 1.\n8 XP : Vous subissez désormais 1 PV par effet cumulé.\n10 XP : Vous vous appliquez un bonus de +3 en attaque au lieu de 1.\n12 XP Cet effet est cumulable 3 fois.\nChaos\nAu début de votre tour, vous pouvez vous appliquer un bonus de 1 en puissance sur vos attaques, mais vous subissez 2 PV par effet cumulé au début de votre tour suivant. Cet effet est cumulable 1 fois.\nAmélioration :\n4 XP : Cet effet est cumulable 2 fois.\n6 XP : Vous vous appliquez un bonus de 2 en puissance au lieu de 1.\n8 XP : Vous perdez désormais 1 PV par effet cumulé.\n10 XP : Vous vous appliquez un bonus de 3 en puissance au lieu de 1.\n12 XP : Cet effet est cumulable 3 fois.\n\nL’Aisthesis\nClés : passif, recharge (1 fois par long repos)\nOrdre\nSi vous utilisez la magie par canalisation, désormais quand vous échouez un test d’amélioration, au lieu d’échouez le sort, vous pouvez subir 3 PV. \nAmélioration : \n4 XP : Vous subissez 2 PV au lieu de 3 PV.\n6 XP : Aisthesis est recharge (2 fois par long repos).\n8 XP : Vous subissez 1 PV au lieu de 3.\n10 XP : Aisthesis est recharge (3 fois par long repos).\n12 XP : Aisthesis est recharge (5 fois par long repos).\nChaos\nSi vous utilisez la magie par fascination, lorsque vous lancez un sort et que vous n’avez pas assez de PM, vous pouvez consommer vos PV à la place afin de pouvoir lancer votre sort et ne pas subir l’état affaibli.\nAmélioration :\n4 XP : Désormais 1 PV vaut 2 PM.\n6 XP : Aisthesis est recharge (2 fois par long repos).\n8 XP : Désormais 1 PV vaut 3 PM.\n10 XP : Aisthesis est recharge (3 fois par long repos).\n12 XP : Aisthesis est recharge (5 fois par long repos).",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage culturel",
+          "description": "Caste\nClés : passif\nLe choix de votre caste définira vos compétences et votre devoir parmi les Nexien. Chacune des trois castes (présentée à la page suivante) offrent une voie différente : Ordre ou Chaos. A vous de choisir votre voie. \n\n \nLa Lyria\nClés : rituel\nOrdre\nEn réussissant un test de caractéristique MAG difficulté 1, une mélodie accompagne votre voix et appuis vos propos pendant 3 tours. Quand vous communiquez avec une créature, vous obtenez un bonus de 1 dé supplémentaire pour toutes les interactions sociales. Ce bonus fonctionne aussi avec les créatures qui ne vous comprennent pas. La Lyria ne permet pas de communiquer avec les animaux ou de substituer une langue étrangère, mais vient appuyer vos propos avec une atmosphère adéquate.\nAmélioration :\n4 XP : Vous obtenez 2 dés supplémentaires au lieu de 1.\n6 XP : Lyria dure 6 tours au lieu de 3.\n8 XP : Vous obtenez 3 dés supplémentaires au lieu de 1.\n10 XP : Lyria durent 1 heure au lieu de 3 tours.\n12 XP : Votre indice de réussite est amélioré de 1.\n\nChaos\nEn réussissant un test de caractéristique MAG difficulté 1, vous pouvez ouvrir un lien mental avec une créature. Si elle accepte le lien, vous pouvez communiquer mentalement avec toutes les créatures liées. La connexion mentale cesse quand une créature rejette le lien, que vous tombez inconscient ou que vous vous éloignez de 72m. Vous pouvez ouvrir un lien mental avec qu'une seule créature.\nAmélioration : \n4 XP : Vous pouvez ouvrir un lien mental avec 2 créatures maximum.\n6 XP : Vous pouvez ouvrir un lien mental avec 3 créatures maximum.\n8 XP : Vous pouvez ouvrir un lien mental avec 4 créatures maximum.\n10 XP : Vous pouvez vous éloigner jusqu'à 1km.\n12 XP : Vous pouvez ouvrir un lien mental avec MAG êtres maximum.\n\nLa Catalyse\nClés : passif\nOrdre\nAu début de votre tour, vous pouvez vous appliquer un bonus de +1 en précision, mais vous subissez 2 PV par effet cumulé au début de votre tour suivant. Cet effet est cumulable 1 fois.\nAmélioration : \n4 XP : Cet effet est cumulable 2 fois.\n6 XP : Vous vous appliquez un bonus de +2 en attaque au lieu de 1.\n8 XP : Vous subissez désormais 1 PV par effet cumulé.\n10 XP : Vous vous appliquez un bonus de +3 en attaque au lieu de 1.\n12 XP Cet effet est cumulable 3 fois.\nChaos\nAu début de votre tour, vous pouvez vous appliquer un bonus de 1 en puissance sur vos attaques, mais vous subissez 2 PV par effet cumulé au début de votre tour suivant. Cet effet est cumulable 1 fois.\nAmélioration :\n4 XP : Cet effet est cumulable 2 fois.\n6 XP : Vous vous appliquez un bonus de 2 en puissance au lieu de 1.\n8 XP : Vous perdez désormais 1 PV par effet cumulé.\n10 XP : Vous vous appliquez un bonus de 3 en puissance au lieu de 1.\n12 XP : Cet effet est cumulable 3 fois.\n\nL’Aisthesis\nClés : passif, recharge (1 fois par long repos)\nOrdre\nSi vous utilisez la magie par canalisation, désormais quand vous échouez un test d’amélioration, au lieu d’échouez le sort, vous pouvez subir 3 PV. \nAmélioration : \n4 XP : Vous subissez 2 PV au lieu de 3 PV.\n6 XP : Aisthesis est recharge (2 fois par long repos).\n8 XP : Vous subissez 1 PV au lieu de 3.\n10 XP : Aisthesis est recharge (3 fois par long repos).\n12 XP : Aisthesis est recharge (5 fois par long repos).\nChaos\nSi vous utilisez la magie par fascination, lorsque vous lancez un sort et que vous n’avez pas assez de PM, vous pouvez consommer vos PV à la place afin de pouvoir lancer votre sort et ne pas subir l’état affaibli.\nAmélioration :\n4 XP : Désormais 1 PV vaut 2 PM.\n6 XP : Aisthesis est recharge (2 fois par long repos).\n8 XP : Désormais 1 PV vaut 3 PM.\n10 XP : Aisthesis est recharge (3 fois par long repos).\n12 XP : Aisthesis est recharge (5 fois par long repos).",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.nexian.cultural",
+        "catalogRevision": 1,
+        "speciesKey": "nexian",
+        "heritageVariant": "cultural",
+        "displayNameEn": "Cultural heritage — Nexien"
+      }
+    }
+  },
+  {
+    "name": "Héritage ancestral — LX",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Symbiose\nClés : rituel\nCette compétence utilise une piste de progression de difficulté 6. Chaque test correspond à 3 heures de travail.\nEn effectuant un test de caractéristique SAV, vous pouvez remplacer un de vos membre perdu par celui d’une autre créature ou vous implanter un membre supplémentaire en dépensant 9 XP. Celui-ci peut vous donner un l'avantage (la capacité de voler avec ailes par exemple), mais chaque nouveau membre vous empirez de 1 tous vos tests de sociale par membre supplémentaire. \nVision complète\nClés : passif\nVous avez une vison a  360 degré.\nAquatique\nClés : passif\nVous obtenez une vitesse de nage de 18m et vous pouvez respirer sous l’eau.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage ancestral",
+          "description": "Symbiose\nClés : rituel\nCette compétence utilise une piste de progression de difficulté 6. Chaque test correspond à 3 heures de travail.\nEn effectuant un test de caractéristique SAV, vous pouvez remplacer un de vos membre perdu par celui d’une autre créature ou vous implanter un membre supplémentaire en dépensant 9 XP. Celui-ci peut vous donner un l'avantage (la capacité de voler avec ailes par exemple), mais chaque nouveau membre vous empirez de 1 tous vos tests de sociale par membre supplémentaire. \nVision complète\nClés : passif\nVous avez une vison a  360 degré.\nAquatique\nClés : passif\nVous obtenez une vitesse de nage de 18m et vous pouvez respirer sous l’eau.",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.lx.ancestral",
+        "catalogRevision": 1,
+        "speciesKey": "lx",
+        "heritageVariant": "ancestral",
+        "displayNameEn": "Ancestral heritage — LX"
+      }
+    }
+  },
+  {
+    "name": "Héritage culturel — LX",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "cultural",
+      "featureType": "passive",
+      "active": false,
+      "description": "Biologiste\nClés : passif\nVous obtenez un bonus de 1 dé supplémentaire à tous vos tests de caractéristique SAV liée à la médecine.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage culturel",
+          "description": "Biologiste\nClés : passif\nVous obtenez un bonus de 1 dé supplémentaire à tous vos tests de caractéristique SAV liée à la médecine.",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.lx.cultural",
+        "catalogRevision": 1,
+        "speciesKey": "lx",
+        "heritageVariant": "cultural",
+        "displayNameEn": "Cultural heritage — LX"
+      }
+    }
+  },
+  {
+    "name": "Héritage ancestral — Gobelin",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "ancestral",
+      "featureType": "passive",
+      "active": false,
+      "description": "Résonnance\nClés : rituel\nCette compétence utilise une piste de progression de difficulté 6. \nVous essayez de fabriquer un mécanisme, une machine, un objet et qu’il n’y a aucune chance de fonctionner, par exemple un planeur à base de branche et de feuille. Vous pouvez effectuer jusqu’à 3 tests de caractéristique RAI. Si vous atteignez l’objectif de la piste de progression vous arrivez à fabriquer l’objet. Mais il y aura des dysfonctionnements et des réactions inattendues à l’appréciation du MJ. Chaque test correspond à 1 heures de travail.\nHétéroclite\nClé : passif\nA la création de votre personnage choisissez l’origine de votre gobelin entre forêt, montagne, plaine, marais et rivière et obtenez les bonus correspondants.\nMontagne\nGriffes \tArme naturelle\nCarapace\tArmure naturelle\nVotre sauvegarde d’armure octroyée par votre carapace est améliorée de 1.\nForêt\nGriffes\tArme naturelle\nRapide\tVous obtenez un bonus de +3m en vitesse de déplacement\nAgile\tAvantage aux tests de caractéristique ou AGI\nPeau\tArmure naturelle\nMarais\nDard\tArme naturelle\nImmunité\tVous êtes immunisé aux maladies et à l’état empoisonné\nChimiste\tAvantage aux tests de caractéristique SAV liée à la chimie\nPeau \tArmure naturelle\nPlaine\nInitiative\tVous obtenez un bonus de +3 en initiative\nDomptage\tAvantage aux tests de caractéristique AUR liée au domptage\nFourrure\tArmure naturelle\nRivière\nGriffes\tArme naturelle\nNageur\tVous obtenez une vitesse de nage de 12 m\nBranchies\tVous pouvez respirer sous l’eau\nPeau \tArmure naturelle",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage ancestral",
+          "description": "Résonnance\nClés : rituel\nCette compétence utilise une piste de progression de difficulté 6. \nVous essayez de fabriquer un mécanisme, une machine, un objet et qu’il n’y a aucune chance de fonctionner, par exemple un planeur à base de branche et de feuille. Vous pouvez effectuer jusqu’à 3 tests de caractéristique RAI. Si vous atteignez l’objectif de la piste de progression vous arrivez à fabriquer l’objet. Mais il y aura des dysfonctionnements et des réactions inattendues à l’appréciation du MJ. Chaque test correspond à 1 heures de travail.\nHétéroclite\nClé : passif\nA la création de votre personnage choisissez l’origine de votre gobelin entre forêt, montagne, plaine, marais et rivière et obtenez les bonus correspondants.\nMontagne\nGriffes \tArme naturelle\nCarapace\tArmure naturelle\nVotre sauvegarde d’armure octroyée par votre carapace est améliorée de 1.\nForêt\nGriffes\tArme naturelle\nRapide\tVous obtenez un bonus de +3m en vitesse de déplacement\nAgile\tAvantage aux tests de caractéristique ou AGI\nPeau\tArmure naturelle\nMarais\nDard\tArme naturelle\nImmunité\tVous êtes immunisé aux maladies et à l’état empoisonné\nChimiste\tAvantage aux tests de caractéristique SAV liée à la chimie\nPeau \tArmure naturelle\nPlaine\nInitiative\tVous obtenez un bonus de +3 en initiative\nDomptage\tAvantage aux tests de caractéristique AUR liée au domptage\nFourrure\tArmure naturelle\nRivière\nGriffes\tArme naturelle\nNageur\tVous obtenez une vitesse de nage de 12 m\nBranchies\tVous pouvez respirer sous l’eau\nPeau \tArmure naturelle",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.goblin.ancestral",
+        "catalogRevision": 1,
+        "speciesKey": "goblin",
+        "heritageVariant": "ancestral",
+        "displayNameEn": "Ancestral heritage — Goblin"
+      }
+    }
+  },
+  {
+    "name": "Héritage culturel — Gobelin",
+    "type": "heritage",
+    "img": "icons/svg/book.svg",
+    "system": {
+      "heritageType": "cultural",
+      "featureType": "passive",
+      "active": false,
+      "description": "Bricoleur de génie\nClé : passif\nVous obtenez 2 dés supplémentaires à tous vos tests de caractéristique ou en opposition RAI liée à la fabrication.",
+      "passives": [
+        {
+          "id": "feature",
+          "name": "Héritage culturel",
+          "description": "Bricoleur de génie\nClé : passif\nVous obtenez 2 dés supplémentaires à tous vos tests de caractéristique ou en opposition RAI liée à la fabrication.",
+          "isActive": true,
+          "hasActorBonuses": false,
+          "actorBonuses": []
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "heritage.goblin.cultural",
+        "catalogRevision": 1,
+        "speciesKey": "goblin",
+        "heritageVariant": "cultural",
+        "displayNameEn": "Cultural heritage — Goblin"
+      }
+    }
+  }
+]

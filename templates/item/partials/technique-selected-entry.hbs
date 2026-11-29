@@ -1,0 +1,35 @@
+{{!-- Entrée sélectionnée ; les métadonnées techniques sont masquées par défaut. --}}
+<details class="et-compose-selected-entry">
+  <summary><strong>{{entry.name}}</strong><span>{{entry.signedXpLabel}} XP</span><small>{{localize 'ETERN.REFONTE.EDIT_COMPONENT'}}</small></summary>
+  <div class="et-compose-selected-edit">
+    <label>{{localize 'ETERN.UI.NAME'}}
+      <input type="text" value="{{entry.name}}" data-builder-field="1" data-array-key="{{section.key}}" data-entry-index="{{entry.index}}" data-entry-field="name"/>
+    </label>
+    <label>{{localize 'ETERN.TECHNIQUE.XP_COST'}}
+      <input type="number" value="{{entry.xpCost}}" step="1" data-builder-field="1" data-array-key="{{section.key}}" data-entry-index="{{entry.index}}" data-entry-field="xpCost"/>
+    </label>
+    <label class="et-compose-wide">{{localize 'ETERN.ITEM.DESCRIPTION'}}
+      <textarea rows="3" data-builder-field="1" data-array-key="{{section.key}}" data-entry-index="{{entry.index}}" data-entry-field="description">{{entry.description}}</textarea>
+    </label>
+    {{#if section.withExtraStatisticSlots}}
+      <label>{{localize 'ETERN.TECHNIQUE.SLOTS.EXTRA_STATISTIC_SLOTS'}}
+        <input type="number" min="0" value="{{entry.extraStatisticSlots}}" data-builder-field="1" data-array-key="{{section.key}}" data-entry-index="{{entry.index}}" data-entry-field="extraStatisticSlots"/>
+      </label>
+    {{/if}}
+    <details class="et-compose-advanced et-compose-wide"><summary>{{localize 'ETERN.LINKED.ADVANCED'}}</summary>
+      <label>{{localize 'ETERN.PROFESSION.REFERENCE_KEY'}}
+        <input type="text" value="{{entry.referenceKey}}" data-builder-field="1" data-array-key="{{section.key}}" data-entry-index="{{entry.index}}" data-entry-field="referenceKey"/>
+      </label>
+    </details>
+    {{#if owner}}
+      <div class="et-compose-actions et-compose-wide">
+        {{#if entry.sourceStatus.canSync}}<button type="button" data-action="technique-sync-source-entry" data-array-key="{{section.key}}" data-entry-index="{{entry.index}}">{{localize 'ETERN.TECHNIQUE.ACTION.SYNC_SOURCE'}}</button>{{/if}}
+        {{#if entry.canMoveUp}}<button type="button" data-action="builder-move-entry" data-array-key="{{section.key}}" data-entry-index="{{entry.index}}" data-direction="-1">{{localize 'ETERN.UI.MOVE_UP'}}</button>{{/if}}
+        {{#if entry.canMoveDown}}<button type="button" data-action="builder-move-entry" data-array-key="{{section.key}}" data-entry-index="{{entry.index}}" data-direction="1">{{localize 'ETERN.UI.MOVE_DOWN'}}</button>{{/if}}
+        {{#if entry.sourceProfessionId}}<button type="button" data-action="technique-open-source-profession" data-profession-id="{{entry.sourceProfessionId}}">{{localize 'ETERN.UI.OPEN'}}</button>{{/if}}
+        <button type="button" data-action="builder-duplicate-entry" data-array-key="{{section.key}}" data-entry-index="{{entry.index}}">{{localize 'ETERN.UI.DUPLICATE'}}</button>
+        <button type="button" data-action="builder-remove-entry" data-array-key="{{section.key}}" data-entry-index="{{entry.index}}">{{localize 'ETERN.UI.DELETE'}}</button>
+      </div>
+    {{/if}}
+  </div>
+</details>

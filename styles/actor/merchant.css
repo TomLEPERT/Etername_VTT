@@ -1,0 +1,56 @@
+.window-content:has(.etername-merchant-sheet) { overflow: hidden; }
+.etername-merchant-sheet { color: var(--color-text-light-primary); padding: var(--etern-space-lg); height: 100%; overflow: auto; display: flex; flex-direction: column; gap: var(--etern-space-lg); }
+.etername-merchant-sheet .merchant-card { border: 1px solid rgba(255,255,255,0.12); border-radius: var(--etern-radius-3xl); background: rgba(255,255,255,0.05); box-shadow: 0 8px 24px rgba(0,0,0,0.18); padding: 14px; }
+.etername-merchant-sheet .merchant-topbar { display: grid; grid-template-columns: 1fr 92px; gap: var(--etern-space-xl); align-items: center; }
+.etername-merchant-sheet .merchant-title { margin: 0; }
+.etername-merchant-sheet .merchant-title input { font-size: 1.6rem; font-weight: 700; min-height: 46px; }
+.etername-merchant-sheet .merchant-subtitle,.etername-merchant-sheet .merchant-muted,.etername-merchant-sheet .merchant-stock-copy,.etername-merchant-sheet .merchant-meta-copy { opacity: 0.82; }
+.etername-merchant-sheet .merchant-portrait { width: 92px; height: 92px; object-fit: cover; border-radius: var(--etern-radius-2xl); border: 1px solid rgba(255,255,255,0.12); }
+.etername-merchant-sheet .merchant-sheet-tabs { margin: 0; }
+.etername-merchant-sheet .merchant-tab { display: flex; flex-direction: column; gap: var(--etern-space-lg); min-height: 0; }
+.etername-merchant-sheet .merchant-main-stack,.etername-merchant-sheet .merchant-config-layout { display: flex; flex-direction: column; gap: var(--etern-space-lg); min-height: 0; }
+.etername-merchant-sheet .merchant-card-head { display: flex; align-items: center; margin-bottom: 10px; }
+.etername-merchant-sheet .merchant-card-head--split { justify-content: space-between; gap: var(--etern-space-lg); }
+.etername-merchant-sheet .merchant-card-head h2,.etername-merchant-sheet .merchant-fieldset h3 { margin: 0; }
+.etername-merchant-sheet .merchant-fieldset + .merchant-fieldset { margin-top: 14px; }
+.etername-merchant-sheet input[type="text"],.etername-merchant-sheet input[type="number"],.etername-merchant-sheet select,.etername-merchant-sheet textarea,.merchant-price-dialog input[type="text"],.merchant-price-dialog input[type="number"] { width: 100%; min-height: 42px; background: rgba(255,255,255,0.92); color: #111; border-radius: var(--etern-radius-lg); border: 1px solid rgba(255,255,255,0.18); padding: var(--etern-space-md) 12px; }
+.etername-merchant-sheet textarea { min-height: 120px; resize: vertical; }
+.etername-merchant-sheet .merchant-money-grid,.merchant-price-dialog .merchant-money-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--etern-space-md); }
+.merchant-price-dialog .merchant-money-grid { margin-top: 10px; }
+.etername-merchant-sheet .merchant-check-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--etern-space-sm); }
+.etername-merchant-sheet .merchant-check-grid--single { grid-template-columns: 1fr; }
+.etername-merchant-sheet .merchant-check { display: inline-flex; align-items: center; gap: var(--etern-space-sm); }
+.etername-merchant-sheet .merchant-negotiation-row { display: grid; grid-template-columns: 100px 1fr 1fr; gap: var(--etern-space-sm); align-items: center; }
+.etername-merchant-sheet .merchant-trade-actor-picker { display: grid; grid-template-columns: 180px minmax(180px, 320px); gap: var(--etern-space-sm); align-items: center; margin-top: 10px; }
+.etername-merchant-sheet .merchant-action-button,.etername-merchant-sheet .merchant-inline-button { min-height: 38px; border-radius: var(--etern-radius-lg); border: 1px solid rgba(255,255,255,0.16); background: rgba(255,255,255,0.09); color: inherit; padding: var(--etern-space-sm) 12px; cursor: pointer; white-space: nowrap; }
+.etername-merchant-sheet .merchant-action-button--secondary { background: rgba(255,255,255,0.04); }
+.etername-merchant-sheet .merchant-discount-pill,.etername-merchant-sheet .merchant-drop-hint,.etername-merchant-sheet .merchant-warning { margin-top: 10px; padding: var(--etern-space-sm) 10px; border-radius: var(--etern-radius-pill); background: rgba(255,255,255,0.08); display: inline-flex; align-self: flex-start; }
+.etername-merchant-sheet .merchant-warning { border-radius: var(--etern-radius-xl); background: rgba(255,170,0,0.16); }
+.etername-merchant-sheet .merchant-stock-dropzone,.etername-merchant-sheet [data-merchant-dropzone="sell"] { outline: 1px dashed rgba(255,255,255,0.16); outline-offset: -6px; }
+.etername-merchant-sheet .merchant-stock-table { display: flex; flex-direction: column; gap: var(--etern-space-sm); }
+.etername-merchant-sheet .merchant-stock-row { display: grid; grid-template-columns: minmax(220px, 2.2fr) minmax(90px, .8fr) minmax(90px, .8fr) 110px 170px minmax(220px, 1.5fr); gap: var(--etern-space-lg); align-items: center; padding: var(--etern-space-md) 12px; border-radius: var(--etern-radius-xl); background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); }
+.etername-merchant-sheet .merchant-stock-row--head { font-weight: 700; background: transparent; border: none; padding-top: 0; padding-bottom: 0; }
+.etername-merchant-sheet .merchant-stock-item { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: var(--etern-space-md); align-items: center; min-width: 0; }
+.etername-merchant-sheet .merchant-stock-item img { width: 44px; height: 44px; object-fit: cover; border-radius: var(--etern-radius-lg); border: 1px solid rgba(255,255,255,0.12); }
+.etername-merchant-sheet .merchant-stock-item strong { display: block; color: var(--color-text-light-primary); }
+.etername-merchant-sheet .merchant-stock-copy { color: var(--color-text-light-primary); opacity: 0.75; overflow-wrap: anywhere; }
+.etername-merchant-sheet .merchant-qty-cell,.etername-merchant-sheet .merchant-actions-cell { display: flex; gap: var(--etern-space-sm); align-items: center; flex-wrap: wrap; }
+.etername-merchant-sheet .merchant-actions-cell { flex-direction: column; align-items: stretch; }
+.etername-merchant-sheet .merchant-actions-cell .merchant-action-button { width: 100%; justify-content: center; }
+.etername-merchant-sheet .merchant-price-old { text-decoration: line-through; opacity: 0.72; font-size: 0.85rem; }
+.etername-merchant-sheet .merchant-empty { padding: var(--etern-space-xl) 10px; text-align: center; opacity: 0.8; }
+
+@media (max-width: 980px) {
+  .etername-merchant-sheet .merchant-stock-row { grid-template-columns: minmax(200px, 1.8fr) repeat(3, minmax(70px, .7fr)) minmax(120px, .9fr) minmax(170px, 1.1fr); }
+}
+
+@media (max-width: 760px) {
+  .etername-merchant-sheet .merchant-topbar { grid-template-columns: 1fr; }
+  .etername-merchant-sheet .merchant-negotiation-row,
+  .etername-merchant-sheet .merchant-money-grid,
+  .etername-merchant-sheet .merchant-check-grid,
+  .etername-merchant-sheet .merchant-trade-actor-picker { grid-template-columns: 1fr; }
+  .etername-merchant-sheet .merchant-stock-row,
+  .etername-merchant-sheet .merchant-stock-row--head { grid-template-columns: 1fr; }
+  .etername-merchant-sheet .merchant-stock-row--head { display: none; }
+}

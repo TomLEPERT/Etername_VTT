@@ -1,0 +1,32 @@
+<section class="etern-counter-manager" aria-label="{{localize 'ETERN.COUNTERS.TITLE'}}">
+  <header class="etern-panel-heading">
+    <h3>{{localize 'ETERN.COUNTERS.TITLE'}}</h3>
+    {{#if isOwner}}
+      <button type="button" class="etern-panel-add" data-action="counter-add" title="{{localize 'ETERN.COUNTERS.ADD'}}">
+        <i class="fas fa-plus" aria-hidden="true"></i> <span>{{localize 'ETERN.COUNTERS.ADD'}}</span>
+      </button>
+    {{/if}}
+  </header>
+  <div class="etern-counter-list">
+    {{#each manualCounters as |counter|}}
+      <div class="etern-counter-line" data-counter-id="{{counter.id}}">
+        <div class="etern-counter-identity">
+          <input data-counter-field="name" value="{{counter.name}}" placeholder="{{localize 'ETERN.COUNTERS.NAME'}}" aria-label="{{localize 'ETERN.COUNTERS.NAME'}}" {{#unless @root.isOwner}}disabled{{/unless}} />
+          <label class="etern-counter-limit"><span>{{localize 'ETERN.COUNTERS.MAX'}}</span>
+            <input type="number" min="1" step="1" data-counter-field="max" value="{{counter.max}}" {{#unless @root.isOwner}}disabled{{/unless}} />
+          </label>
+        </div>
+        <div class="etern-counter-operations">
+          <button type="button" data-counter-action="decrease" title="{{localize 'ETERN.COUNTERS.DECREASE'}}" {{#unless counter.canDecrease}}disabled{{/unless}} {{#unless @root.isOwner}}disabled{{/unless}} aria-label="{{localize 'ETERN.COUNTERS.DECREASE'}}"><i class="fas fa-minus" aria-hidden="true"></i></button>
+          <output aria-live="polite">{{counter.current}} / {{counter.max}}</output>
+          <button type="button" data-counter-action="increase" title="{{localize 'ETERN.COUNTERS.INCREASE'}}" {{#unless counter.canIncrease}}disabled{{/unless}} {{#unless @root.isOwner}}disabled{{/unless}} aria-label="{{localize 'ETERN.COUNTERS.INCREASE'}}"><i class="fas fa-plus" aria-hidden="true"></i></button>
+          {{#if @root.isOwner}}
+            <button type="button" class="etern-panel-remove" data-counter-action="remove" title="{{localize 'ETERN.COUNTERS.REMOVE'}}" aria-label="{{localize 'ETERN.COUNTERS.REMOVE'}}"><i class="fas fa-trash-alt" aria-hidden="true"></i></button>
+          {{/if}}
+        </div>
+      </div>
+    {{else}}
+      <p class="etern-panel-empty">{{localize 'ETERN.COUNTERS.EMPTY'}}</p>
+    {{/each}}
+  </div>
+</section>

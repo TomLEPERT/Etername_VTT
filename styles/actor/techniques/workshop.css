@@ -1,0 +1,48 @@
+/* Atelier des techniques : couleurs et éléments de la fiche Etern'Âme. */
+.et-techniques-workspace {display:flex;flex-direction:column;gap:16px;color:#322b25;}
+.et-techniques-heading {display:flex;align-items:center;justify-content:space-between;gap:16px;border:2px solid #39332e;border-radius:13px;background:#ded8ce;padding:15px 18px;}
+.et-techniques-heading h2{margin:1px 0;font-size:24px;font-family:serif;color:#342a22;}
+.et-techniques-eyebrow{font-size:10px;font-weight:800;letter-spacing:2px;color:#825a3d;}
+.et-technique-new{background:#493b30;color:#fff2dc;border:1px solid #271c15;padding:10px 15px;border-radius:8px;white-space:nowrap;font-weight:700;}
+.et-techniques-top-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(250px,1fr);gap:16px;}
+.et-tech-panel{border:2px solid #4a4036;border-radius:13px;background:#e2ddd4;padding:13px 17px;box-shadow:inset 0 1px 0 #fff6e7;}
+.et-tech-panel-heading{border-bottom:1px solid #b9ae9e;margin-bottom:13px;padding:3px 1px 10px;}
+.et-tech-panel-heading h3{font-family:serif;font-size:20px;margin:0;color:#382b21;}
+.et-heritage-choices{display:grid;gap:12px;}
+.et-heritage-choice label{display:block;font-weight:700;font-size:13px;margin-bottom:5px;color:#493329;}
+.et-heritage-select-row{display:flex;align-items:center;gap:8px;}
+.et-heritage-select-row select{flex:1;min-width:0;background:#fffaf2;border:1px solid #a09283;color:#352b22;min-height:36px;border-radius:6px;padding:5px;}
+.et-heritage-open{width:38px;height:36px;border:1px solid #9d8b79;border-radius:6px;color:#3b3029;background:#ede3d5;}
+.et-heritage-description{font-size:12px;line-height:1.45;max-height:95px;overflow:auto;margin:8px 0 0;color:#554638;white-space:pre-line;}
+.et-heritage-half{border-top:1px dashed #ab9e8d;padding-top:10px;}
+.et-heritage-half summary{cursor:pointer;font-weight:700;color:#694b31;}
+.et-heritage-half .et-heritage-choice{padding-top:12px;}
+.et-heritage-note,.et-tech-rules-note{font-size:12px;color:#65594b;line-height:1.45;}
+.et-tech-rules{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.et-tech-rules>div{background:#f3ece1;border:1px solid #bcae9d;border-radius:9px;padding:11px;display:flex;align-items:center;gap:12px;}
+.et-tech-rules strong{font-size:24px;color:#8b4d2a;min-width:26px;}
+.et-tech-rules span{font-size:12px;font-weight:700;}
+.et-tech-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:10px;}
+.et-tech-card{background:#f5f0e8;border:1px solid #b7a899;border-radius:9px;display:flex;align-items:center;gap:10px;padding:10px;}
+.et-tech-card img{width:45px;height:45px;object-fit:cover;border-radius:7px;border:1px solid #c9bbae;}
+.et-tech-card-description{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px;}
+.et-tech-card-description strong{font-weight:800;color:#3c3026;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.et-tech-card-description span{font-size:11px;color:#74604b;}
+.et-tech-card-actions{display:flex;gap:5px;}
+.et-tech-card-actions button{width:31px;height:31px;background:#e3d6c5;border:1px solid #b09d87;border-radius:6px;color:#3b2e20;}
+.et-tech-empty{padding:16px;text-align:center;color:#685443;}
+@media(max-width:800px){.et-techniques-top-grid{grid-template-columns:1fr;}}
+
+/* Ateliers de techniques et invocations : actions compactes sur parchemin. */
+.et-tech-card-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.et-tech-action-use{display:inline-flex!important;gap:6px;align-items:center;justify-content:center;background:#654b34!important;color:#fff4dd!important;border:1px solid #3c2b20!important;border-radius:7px!important;padding:7px 10px!important;font-weight:700}
+.et-tech-action-use:hover{background:#846142!important}
+.et-techniques-heading .et-technique-invoke{background:#ede0c9!important;color:#3a3025!important;border:1px solid #8d755a!important}
+.et-techniques-heading{flex-wrap:wrap;gap:9px}
+.et-invocations-catalogue{margin-top:14px}
+
+/* Actions des techniques : mêmes boutons d'icônes que les attaques de statistiques. */
+.et-tech-card-actions .et-tech-action-use{width:34px!important;height:34px!important;padding:0!important;min-width:34px;font-size:17px;border:1px solid #695644!important;background:#f1e5d2!important;color:#443124!important;}
+.et-tech-card-actions .et-tech-action-use:hover{background:#dac9ae!important;}
+.et-tech-card-actions .et-tech-action-delete{color:#7c3027;background:#f1e5d2;}
+.et-tech-card-actions .et-tech-action-delete:hover{background:#e4c4b5;border-color:#a36152;}

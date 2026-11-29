@@ -1,0 +1,201 @@
+[
+  {
+    "name": "Humain",
+    "type": "species",
+    "img": "systems/etername/assets/icons/species.svg",
+    "system": {
+      "speciesKey": "human",
+      "description": "",
+      "ancestralDescription": "Résilient : +2 PV.\nResilient: +2 HP.",
+      "culturalDescription": "Adaptable : +1 dé sur les tests liés à une caractéristique au choix.\nAdaptable: +1 die on checks involving a chosen attribute.",
+      "actorBonuses": [
+        {
+          "targetKey": "hpMax",
+          "value": 2
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "species.human",
+        "catalogRevision": 1,
+        "translatedNameEn": "Human"
+      }
+    }
+  },
+  {
+    "name": "Affligé",
+    "type": "species",
+    "img": "systems/etername/assets/icons/species.svg",
+    "system": {
+      "speciesKey": "afflicted",
+      "description": "",
+      "ancestralDescription": "Attributs des Affligés et Rage Primale ; attributs et émotion au choix.\nAfflicted traits and Primal Rage; choose traits and a dominant emotion.",
+      "culturalDescription": "Contrôle émotionnel : voir le Guide de l’Aventurier.\nEmotional control: see the Adventurer’s Guide.",
+      "actorBonuses": []
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "species.afflicted",
+        "catalogRevision": 1,
+        "translatedNameEn": "Afflicted"
+      }
+    }
+  },
+  {
+    "name": "Anima",
+    "type": "species",
+    "img": "systems/etername/assets/icons/species.svg",
+    "system": {
+      "speciesKey": "anima",
+      "description": "",
+      "ancestralDescription": "Attributs selon l’ancêtre animal choisi.\nFeatures based on the selected animal ancestor.",
+      "culturalDescription": "Astronomie : +1 dé aux tests SAV liés à l’astronomie.\nAstronomy: +1 die to Knowledge checks related to astronomy.",
+      "actorBonuses": []
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "species.anima",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Följesjaggerkin",
+    "type": "species",
+    "img": "systems/etername/assets/icons/species.svg",
+    "system": {
+      "speciesKey": "foljesjaggerkin",
+      "description": "",
+      "ancestralDescription": "Comme un roc : améliore la sauvegarde insensible à la douleur de 2 ; Sinnesrel.\nLike a Rock: increases Pain Resistance save by 2; Sinnesrel.",
+      "culturalDescription": "Hymne Jaggerkin : rituel culturel.\nJaggerkin Hymn: cultural ritual.",
+      "actorBonuses": [
+        {
+          "targetKey": "saves.pain",
+          "value": 2
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "species.foljesjaggerkin",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Éternel",
+    "type": "species",
+    "img": "systems/etername/assets/icons/species.svg",
+    "system": {
+      "speciesKey": "eternal",
+      "description": "",
+      "ancestralDescription": "Résistance végétale, Rath Taea’ne et Empathique.\nPlant resistance, Rath Taea’ne and Empathic.",
+      "culturalDescription": "Magicien inné : techniques avec clé Sort coûtent 1 XP de moins.\nInnate Mage: techniques using the Spell key cost 1 less XP.",
+      "actorBonuses": []
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "species.eternal",
+        "catalogRevision": 1,
+        "translatedNameEn": "Eternal"
+      }
+    }
+  },
+  {
+    "name": "Silvindari",
+    "type": "species",
+    "img": "systems/etername/assets/icons/species.svg",
+    "system": {
+      "speciesKey": "silvindari",
+      "description": "",
+      "ancestralDescription": "Résistance végétale contre poison et maladie.\nPlant resistance to poison and disease.",
+      "culturalDescription": "Art du combattant : techniques avec clé Attaque coûtent 1 XP de moins.\nCombat Art: techniques using the Attack key cost 1 less XP.",
+      "actorBonuses": []
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "species.silvindari",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Rohrk",
+    "type": "species",
+    "img": "systems/etername/assets/icons/species.svg",
+    "system": {
+      "speciesKey": "rohrk",
+      "description": "",
+      "ancestralDescription": "Myogenèse : +2 FOR ; Vision d’aigle.\nMyogenesis: +2 Strength; Eagle Vision.",
+      "culturalDescription": "Recherche de la perfection : domaine de prédilection au choix.\nPursuit of Perfection: choose a field of expertise.",
+      "actorBonuses": [
+        {
+          "targetKey": "attributesValue.strength",
+          "value": 2
+        }
+      ]
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "species.rohrk",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Nexian",
+    "type": "species",
+    "img": "systems/etername/assets/icons/species.svg",
+    "system": {
+      "speciesKey": "nexian",
+      "description": "",
+      "ancestralDescription": "Quadrupède et Magie naturelle.\nQuadruped and Natural Magic.",
+      "culturalDescription": "Caste : choisir une des trois castes.\nCaste: choose one of three castes.",
+      "actorBonuses": []
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "species.nexian",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "LX",
+    "type": "species",
+    "img": "systems/etername/assets/icons/species.svg",
+    "system": {
+      "speciesKey": "lx",
+      "description": "",
+      "ancestralDescription": "Symbiose, Vision complète et Aquatique.\nSymbiosis, Full Vision and Aquatic.",
+      "culturalDescription": "Biologiste : +1 dé sur les tests SAV liés à la médecine.\nBiologist: +1 die on Knowledge checks involving medicine.",
+      "actorBonuses": []
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "species.lx",
+        "catalogRevision": 1
+      }
+    }
+  },
+  {
+    "name": "Gobelin",
+    "type": "species",
+    "img": "systems/etername/assets/icons/species.svg",
+    "system": {
+      "speciesKey": "goblin",
+      "description": "",
+      "ancestralDescription": "Résonance et Hétéroclite : origine du gobelin à choisir.\nResonance and Heterogeneous: choose a goblin origin.",
+      "culturalDescription": "Bricoleur de génie : +2 dés sur les tests RAI liés à la fabrication.\nIngenious Tinkerer: +2 dice on Reasoning checks related to crafting.",
+      "actorBonuses": []
+    },
+    "flags": {
+      "etername": {
+        "catalogId": "species.goblin",
+        "catalogRevision": 1,
+        "translatedNameEn": "Goblin"
+      }
+    }
+  }
+]

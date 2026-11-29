@@ -1,0 +1,21 @@
+<section class="bonus-tab bonus-workspace">
+  <header class="bonus-workspace-title"><div>
+    <span class="bonus-eyebrow">ETERN’ÂME · {{localize "ETERN.TAB.BONUS"}}</span>
+    <h2>{{localize "ETERN.BONUS_UI.TITLE"}}</h2>
+
+  </div></header>
+  <nav class="bonus-nav" aria-label="{{localize 'ETERN.TAB.BONUS'}}">
+    <button type="button" data-bonus-tab="states" class="active"><i class="fas fa-heart-pulse" aria-hidden="true"></i>{{localize "ETERN.STATES.TITLE"}}</button>
+    <button type="button" data-bonus-tab="attributes"><i class="fas fa-chart-simple" aria-hidden="true"></i>{{localize "ETERN.BONUSES.ATTRIBUTES_TITLE"}}</button>
+    <button type="button" data-bonus-tab="combat"><i class="fas fa-swords" aria-hidden="true"></i>{{localize "ETERN.BONUSES.COMBAT_TITLE"}}</button>
+    <button type="button" data-bonus-tab="resources"><i class="fas fa-gauge-high" aria-hidden="true"></i>{{localize "ETERN.BONUSES.GENERAL_TITLE"}}</button>
+    <button type="button" data-bonus-tab="saves"><i class="fas fa-shield" aria-hidden="true"></i>{{localize "ETERN.BONUSES.SAVES_TITLE"}}</button>
+  </nav>
+  <div class="bonus-workspace-body">
+    {{> "systems/etername/templates/actor/parts/bonus/states.hbs"}}
+    {{> "systems/etername/templates/actor/parts/bonus/attributes.hbs"}}
+    {{> "systems/etername/templates/actor/parts/bonus/combat.hbs"}}
+    {{> "systems/etername/templates/actor/parts/bonus/resources.hbs"}}
+    {{> "systems/etername/templates/actor/parts/bonus/saves.hbs"}}
+  </div>
+</section>

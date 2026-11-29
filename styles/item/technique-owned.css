@@ -1,0 +1,9 @@
+/* Composants locaux acquis : présentation compacte du constructeur. */
+.et-tech-component-picker{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+.et-tech-component-group{border:1px solid #c7baac;background:#f5f0e8;border-radius:9px;padding:11px;display:flex;flex-direction:column;gap:7px;}
+.et-tech-component-group>strong{font:700 16px Georgia,serif;color:#413226;border-bottom:1px solid #c5b6a4;padding-bottom:7px;}
+.et-tech-component-choice{display:flex;align-items:center;justify-content:space-between;gap:7px;padding:7px 10px!important;background:#e7d9c8!important;border:1px solid #ad9580!important;border-radius:7px;color:#3f3126!important;text-align:left;min-height:34px;}
+.et-tech-component-choice span{font-size:12px;flex:1;}
+.et-tech-component-choice small{font-size:10px;color:#72543b;white-space:nowrap;}
+.et-tech-component-choice:disabled{opacity:.45;cursor:default;}
+@media(max-width:680px){.et-tech-component-picker{grid-template-columns:1fr;}}

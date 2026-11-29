@@ -1,0 +1,360 @@
+{
+  "main": {
+    "11": "Vous obtenez une action supplémentaire.",
+    "12": "Lancez le septième sort de la sous table associée à votre magie sauvage.",
+    "13": "Vos sauvegardes sont améliorées de 1 pendant 3 tours.",
+    "14": "Lancez le premier sort de la sous table associée à votre magie sauvage.",
+    "15": "Vous obtenez un bonus de 1 dé sur tous vos tests de caractéristique ou tests en opposition pendant 3 tours.",
+    "16": "La prochaine créature que vous touchez obtient 3 PV supplémentaires jusqu'à son prochain repos.",
+    "21": "Lancez le huitième sort de la sous table associée à votre magie sauvage.",
+    "22": "Votre vitesse de déplacement est réduite à 0 pour ce tour.",
+    "23": "Lancez le deuxième sort de la sous table associée à votre magie sauvage.",
+    "24": "Vous lancez 1 dé supplémentaire pour vos tests de résistance pendant 3 tours.",
+    "25": "Pendant 1 heure, vous parlez avec une voix qui n’est pas la vôtre.",
+    "26": "Une structure à 30m de rayon autour de vous est téléporter jusqu’à 60 km.",
+    "31": "Lancez le troisième sort de la sous table associée à votre magie sauvage.",
+    "32": "Vous obtenez un désavantage sur tous vos tests de caractéristique ou tests en opposition.",
+    "33": "Lancez 1d6, vous grandissez d’une taille sur un résultat pair, sinon vous rapetissez d’une taille.",
+    "34": "Votre prochaine attaque se fait avec un avantage",
+    "35": "Vous téléportez à 30 m dans une direction aléatoire.",
+    "36": "Lancez le neuvième sort de la sous table associée à votre magie sauvage.",
+    "41": "Un élémentaire de la sous table associée à votre magie sauvage apparaît, il est hostile envers n’importe qui.",
+    "42": "Vous obtenez un malus de 1 dé sur tous vos tests de caractéristique ou tests en opposition.",
+    "43": "Lancez le dixième sort de la sous table associée à votre magie sauvage.",
+    "44": "Vous obtenez un bonus de 6m de vitesse de déplacement pour ce tour.",
+    "45": "Lancez le quatrième sort de la sous table associée à votre magie sauvage.",
+    "46": "Vos sauvegardes sont empirées de 1 pendant 3 tours.",
+    "51": "Vous devenez invisible pendant 3 tours.",
+    "52": "Pendant la prochaine heure, des lettres flottent audessus de votre tête, si on vous pose une question, des mots se forment pour répondre à la question, vous empêchant de mentir.",
+    "53": "Votre prochaine attaque se fait avec un désavantage.",
+    "54": "Lancez le onzième sort de la sous table associée à votre magie sauvage.",
+    "55": "Vous lévitez à 3 m de haut pendant 3 tours.",
+    "56": "Lancez le cinquième sort de la sous table associée à votre magie sauvage.",
+    "61": "Vous lancez 1 dé de moins pour vos tests de résistance pendant 3 tours.",
+    "62": "Lancez le sixième sort de la sous table associée à votre magie sauvage.",
+    "63": "Vous soignez de 3 PV au début de votre tour, pendant 3 tours.",
+    "64": "Vous obtenez un avantage sur tous vos tests de caractéristique ou tests en opposition.",
+    "65": "Lancez le douzième sort de la sous table associée à votre magie sauvage.",
+    "66": "Vous obtenez une action de réaction supplémentaire."
+  },
+  "specializations": {
+    "Géomancien": {
+      "spells": {
+        "1": {
+          "name": "Fracas sismique",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM qui touche toutes les créatures dans votre zone de contrôle, elles subissent 1d6 + MAG/2 DM de terre et doivent effectuer un test de résistance (ROB) ou subir l’état renversé."
+        },
+        "2": {
+          "name": "Armure de pierre",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, vous obtenez un bonus de +1 en DEF pendant 2 tours."
+        },
+        "3": {
+          "name": "Javelot de pierre",
+          "text": "Clés : Sort, attaque Vous effectuez une ATM sur 3 créatures différentes à 6m, elles subissent 1d6 + MAG/2 de terre."
+        },
+        "4": {
+          "name": "Terrain boueux",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, une zone de boue apparaît dans votre zone de contrôle pendant 5 tours. C’est un terrain difficile."
+        },
+        "5": {
+          "name": "Éboulement",
+          "text": "Clé : Sort, Attaque Vous effectuez une ATM sur une zone de 3m de rayon à 12m. Toutes les créatures subissent 5d6 + MAG/2 DM de terre et le terrain devient difficile."
+        },
+        "6": {
+          "name": "Main de pierre",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, pendant 6 tours, 2 mains de pierre apparaissent, la première peut frapper une créature dans votre zone de contrôle. L’autre vous améliore votre sauvegarde de parade de 1."
+        },
+        "7": {
+          "name": "Empalement",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM sur une créature à 18m, elle subit 7d6 + MAG/2 DM de terre et doit effectuer un test de résistance (ROB) ou subir l’état immobilisé pendant 1 tour."
+        },
+        "8": {
+          "name": "Ceinture de roche",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, une ceinture de rocher flotte autour de vous pendant 8 tours. Vous améliorez votre sauvegarde de parade de 3."
+        },
+        "9": {
+          "name": "Sarcophage de pierre",
+          "text": "Puissance : 0 (DM) Clés : Sort, Attaque Puissance : 8 (DM) Vous effectuez une ATM sur une créature à 18m, un sarcophage de pierre l’entoure et elle subit 9d6 + MAG/2 DM de terre. Elle suffoque et subit la règle pour respirer sous l’eau. C’est une structure de pierre de taille moyenne."
+        },
+        "10": {
+          "name": "Tremblement",
+          "text": "Puissance : 1 (Durée) Puissance : 2 (cible) Clés : Sort, Rituel Puissance : 9 (Rayon) En réussissant un test de caractéristique MAG, le sol se met à trembler pendant 4 tours, toutes les créatures à 30m de rayon autour de vous doivent effectuer un test de résistance (AGI) au début de leur tour ou subir l’état déstabilisé pendant 1 tour."
+        },
+        "11": {
+          "name": "Séisme",
+          "text": "Clés : Sort, attaque Puissance : 3 (Durée) Puissance : 10 (DM) Vous effectuez une ATM sur toutes les structures à 15m de rayon autour de vous, elles subissent 11d6 + MAG/2 DM de terre. Une créature à l'intérieur ou à côté de la structure subissent la moitié des DM."
+        },
+        "12": {
+          "name": "Fissure des mondes",
+          "text": "Puissance : 4 (DM) Puissance : 5 (Durée) Clés : Sort, Rituel Puissance : 10 (Portée) En réussissant un test de caractéristique MAG, une fissure de 30m de long, 15m de large et 60m de profondeur s’ouvre sous les pieds d’une créature à 66m. Elle doit réussir un test de caractéristique AGI difficulté 3 ou tomber dans le vide. Le tour suivant vous pouvez utiliser tout votre tour pour commencer à refermer la fissure. Elle se refermera au début de votre prochain tour. Puissance : 6 (DM) Puissance : 7 (Durée)"
+        }
+      },
+      "elemental": "Élémentaire Nom Avatar de pierre XP PV Archétype Élémentaire Taille Très grand Vitesse Initiative DEF Magie 18m 5 6 Fascination FOR ROB HAB AGI 8 (4+) 10 (4+) 3 (5+) 1 (6+) PER INS RAI SAV 3 (5+) 4 (5+) 3 (5+) 1 (6+) AUR BAG MAG* CHA 4 (5+) 0 (_) 8 (4+) 3 (5+) PRC PRD PRM 4 1 4 Action 2 Réaction 1 Point fort Foudre (6) Point faible Vent Immunité Terre, Empoisonnée, Ralenti, Saignement Sauvegardes Insensible Esquive Parade Couvert Mentale Armure Nom Précision Portée DM Main nue 5 PRC CAC 4d6 DM Contondant Nom Description Main nue Surpuissant Autodéfense Robe de pierre Clés : Passif Vous vous entourez d’une fine couche de pierre et améliorez votre sauvegarde d’armure de 3. Sensation terrestre Clés : Passif Vous êtes connecté à la terre et ressentez chaque vibration dans un rayon de 18m autour de vous. Vous êtes capable de savoir où sont les créatures invisibles et ne pouvez pas être surpris par une créature dans ce périmètre. Main de pierre (C) Clés : Sort, Rituel Puissance : 5 (Durée) En réussissant un test de caractéristique MAG, pendant 6 tours, 2 mains de pierre apparaissent, la première peut frapper une créature dans votre zone de contrôle. L’autre vous améliore votre sauvegarde de parade de 1. Eboulement (C) Clé : Sort, Attaque Puissance : 4 (DM) Vous effectuez une ATM sur une zone de 3m de rayon à 12m. Toutes les créatures subissent 5d6 + MAG/2 DM de terre et le terrain devient difficile."
+    },
+    "Pyromancien": {
+      "spells": {
+        "1": {
+          "name": "Tir incendiaire",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM sur une cible à 6 m, elle subit 1d6 + MAG/2 DM de feu et l’état Brulure."
+        },
+        "2": {
+          "name": "Barriere de flamme",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, une barrière de feu apparait autour de vous pendant 2 tours. Toutes les créatures qui rentrent ou finissent leur tour dans votre zone de contrôle subissent 1d6 + MAG/2 DM de feu et l’état Brulure."
+        },
+        "3": {
+          "name": "Boulet de flamme",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM sur une zone de 6m de long et 3 m de large qui inflige 3d6 + MAG/2 DM de feu."
+        },
+        "4": {
+          "name": "Combustion spontanée",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG de difficulté égale à ROB/2 d’une cible à 30m, elle subit l’état brulure, relancer le jet de brulure tant qu’il ne s’éteint pas. Une fois éteint la cible est immunisé a l’état brulure jusqu’à la fin du combat."
+        },
+        "5": {
+          "name": "Explosion de flamme",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM sur cible à 12 m, Une vague de flamme brule toutes les créatures dans un rayon de 3m qui leurs infligent 5d6 + MAG/2 DM de feu et l’état Brulure."
+        },
+        "6": {
+          "name": "Sècheresse",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, vous créez une zone sèche à 6m dans un rayon de 6 m pendant 6 tours. A l’intérieur de la zone toutes l’état brûlure s’éteint uniquement sur un 1 et les créatures s’enflamme à partir d’un 2 sur le jet de brulure."
+        },
+        "7": {
+          "name": "Souffle enflammée",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM dans une zone de souffle petit qui inflige 9d6 + MAG/2 DM de feu et l’état Brulure."
+        },
+        "8": {
+          "name": "Pyrokinésie",
+          "text": "Clés : Sort, Rituel Puissance : 1 (Durée) Puissance : 7 (Rayon) En réussissant un test de caractéristique MAG, vous pouvez déplacer les flammes de 6m dans un rayon de 24m, pendant 3 tours en utilisant une action « utiliser un objet ». Toutes créature toucher par une flamme de cette manière subissent l’état Brûlure."
+        },
+        "9": {
+          "name": "Boule de feu",
+          "text": "Clés : Sort, Attaque Puissance : 2 (DM) Puissance : 8 (DM) Vous effectuez une ATM à 18m qui inflige 9d6 + MAG/2 DM de feu et l’état Brûlure dans un rayon de 3m."
+        },
+        "10": {
+          "name": "Flammes volatiles",
+          "text": "Clés : Sort, Rituel Puissance : 3 (Portée) Puissance : 9 (Rayon) En réussissant un test de caractéristique MAG, les flammes dans un rayon de 30m autour de vous explosent pendant 4 tours. A chaque fois qu’une créature subit des DM de l’état brulure, elle inflige les DM a toures les créatures dans sa zone de contrôle."
+        },
+        "11": {
+          "name": "Météore",
+          "text": "Clés : Sort, Attaque Puissance : 4 (DM) Puissance : 10 (DM) Vous effectuez une ATM à 18m qui inflige 11d6 + MAG/2 DM de feu et l’état renversé dans un rayon de 9m."
+        },
+        "12": {
+          "name": "Enfer sur terre",
+          "text": "Clés : Sort, Rituel Puissance : 5 (Durée) Puissance : 10 (Rayon) En réussissant un test de caractéristique MAG, l’air devient brulant dans un rayon de 33m autour de vous pendant 5 tours. Désormais l’état brulure MAG/2 DM de feu supplémentaire."
+        }
+      },
+      "elemental": "Élémentaire Nom Avatar de feu XP PV Archétype Élémentaire Taille Très grand Vitesse Initiative DEF Magie 18m 12 5 Fascination FOR ROB HAB AGI 3 (5+) 6 (4+) 3 (5+) 8 (4+) PER INS RAI SAV 3 (5+) 4 (5+) 3 (5+) 1 (6+) AUR BAG MAG* CHA 4 (5+) 0 (_) 10 (4+) 3 (5+) PRC PRD PRM 1 1 5 Action 2 Réaction 1 Point fort Vent (6) Point faible Glace Immunité Feu, Empoisonnée, Brûlure, Saignement Sauvegardes Insensible Esquive Parade Couvert Mentale Nom Précision Portée DM Main nue 2 PRC CAC 1d6 DM feu Nom Description Barriere de flamme Clés : Passif Toutes les créatures qui rentrent ou finissent leur tour dans votre zone de contrôle subissent 1d6 + MAG/2 DM de feu et l’état Brulure. Flammes persistantes Clés : Passif Vos techniques laissent une source de flamme à l’endroit où vous avez lancé vos sorts de Feu. Cette source de flamme reste 3 tours. Quand vous lancez un sort qui inflige des DM de feu, vous pouvez absorber jusqu'à 3 sources de flamme ou annuler l’état brûlure d’une créature à 6 mètres pour obtenir un bonus de 3 PRM par source de flamme absorbé pendant 1 tour. Explosion de flamme (C) Clés : Sort, Attaque Puissance : 4 (DM) Vous effectuez une ATM sur cible à 12 m, Une vague de flamme brule toutes les créatures dans un rayon de 3m qui leurs infligent 5d6 + MAG/2 DM de feu et l’état Brulure. Combustion spontanée (C) Clés : Sort, Rituel Puissance : 3 (Portée) En réussissant un test de caractéristique MAG de difficulté égale à ROB/2 d’une cible à 30m, elle subit l’état brulure, relancer le jet de brulure tant qu’il ne s’éteint pas. Une fois éteint la cible est immunisé à l’état brulure jusqu’à la fin du combat."
+    },
+    "Hydromancien": {
+      "spells": {
+        "1": {
+          "name": "Pique de glace",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM sur une cible à 6 m, elle subit 1d6 + MAG/2 DM de glace et l’état gelée."
+        },
+        "2": {
+          "name": "Création d'eau",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, vous créez 18m 3 d’eau à 6m."
+        },
+        "3": {
+          "name": "Sous pression",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM qui envoie un jet d’eau à 18m qui inflige 1d6 + MAG/2 DM."
+        },
+        "4": {
+          "name": "Respiration aquatique",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, une cible à 6m peut respirer sous l’eau pendant 5 tours."
+        },
+        "5": {
+          "name": "Assèchement",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM qui assèche une cible a 12m. Elle subit 5d6 + MAG/2 DM. Si elle meurt de cette technique alors elle est complétement déshydratée."
+        },
+        "6": {
+          "name": "Marche sur l’eau",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, une cible à 12m peut marcher sur l’eau pendant 6 tours."
+        },
+        "7": {
+          "name": "Bulle",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM à 18 m qui inflige 7d6 + MAG/2 DM de glace et l’état gelé. Si la cible obtient une valeur de gèle par cette technique, à la place une bulle avec une valeur de bouclier égal à la valeur de gèle apparait et entour la cible qui s’envole le de la valeur de gèle m dans les aires."
+        },
+        "8": {
+          "name": "Humidité",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, vous créez une zone humide à 12m dans un rayon de 6 m pendant 8 tours. A l’intérieur de la zone toutes l’état brûlure s’éteint uniquement sur un 3 ou moins et les créatures s’enflamme à partir d’un 4 sur le jet de brulure. Puissance : 1 (m 3) Puissance : 2 (Portée) Puissance : 3 (Durée) Puissance : 4 (DM) Puissance : 5 (Durée) Puissance : 6 (DM)"
+        },
+        "9": {
+          "name": "Nova de glace",
+          "text": "Clés : Sort, Attaque Puissance : 8 (DM) Vous effectuez une ATM sur cible à 12 m, Une vague de glace frappe toutes les créatures dans un rayon de 6m qui leurs infligent 9d6 + MAG/2 DM de glace et l’état Gelé."
+        },
+        "10": {
+          "name": "Sphère aqueuse",
+          "text": "Clés : Sort, Rituel Puissance : 9 (Durée) En réussissant un test de caractéristique MAG, vous créez une sphère de protection autour d’une cible à 6m. Elle obtient une sauvegarde au feu 4 pendant 10 tours."
+        },
+        "11": {
+          "name": "Hydrosphère",
+          "text": "Clés : Sort, Attaque, Canalisation Puissance : 10 (DM) Vous effectuez une ATM à 24m qui créer une sphère aqueuse qui inflige 11d6 + MAG/2 et l’état gelée à toutes les créatures à 6m de rayon. A chaque tour de canalisation vous pouvez déplacer la sphère de 6m."
+        },
+        "12": {
+          "name": "Blizzard",
+          "text": "Clés : Sort, Rituel Puissance : 10 (Rayon) En réussissant un test de caractéristique MAG, vous créez un blizzard dans une zone de 33m de rayon autour de vous pendant 5 tours. Toutes les créatures qui commencent leur tour dans cette zone subissent l’état gelée."
+        }
+      },
+      "elemental": "Élémentaire Nom Avatar de Glace XP PV Archétype Élémentaire Taille Très grand Vitesse Initiative DEF Magie 18m 5 6 Fascination FOR ROB HAB AGI 8 (4+) 10 (4+) 3 (5+) 1 (6+) PER INS RAI SAV 3 (5+) 4 (5+) 3 (5+) 1 (6+) AUR BAG MAG* CHA 4 (5+) 0 (_) 8 (4+) 3 (5+) PRC PRD PRM 4 1 4 Action 2 Réaction 1 Point fort Feu (6) Point faible Foudre Immunité Glace, Empoisonnée, Gelée, Saignement Sauvegardes Insensible Esquive Parade Couvert Mentale Armure Nom Précision Portée DM Main nue 5 PRC CAC 4d6 DM Contondant Nom Description Main nue Surpuissant Autodéfense Armure de glace Clés : Passif Vous êtes immunisé à l’état gelée, de plus à chaque fois que vous appliquez un état gelé, un bouclier de glace qui peut absorber 3 DM apparaît et vous entoure. Cet effet est cumulable et le bouclier reste jusqu'à la fin du combat ou jusqu'à sa destruction. Nova de glace (C) Clés : Sort, Attaque Puissance : 8 (DM) Vous effectuez une ATM sur cible à 12 m, Une vague de glace frappe toutes les créatures dans un rayon de 6m qui leurs infligent 9d6 + MAG/2 DM de glace et l’état Gelé. Blizzard (C) Clés : Sort, Rituel Puissance : 10 (Rayon) En réussissant un test de caractéristique MAG, vous créez un blizzard dans une zone de 33m de rayon autour de vous pendant 5 tours. Toutes les créatures qui commencent leur tour dans cette zone subissent l’état gelée"
+    },
+    "Aéromancien": {
+      "spells": {
+        "1": {
+          "name": "Dépression",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM qui envoie un projectile d’air sur une cible a 6m, elle subit 1d6 + MAG/2 DM de vent."
+        },
+        "2": {
+          "name": "Propulsion",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, vous effectuer un saut de 12m de distance."
+        },
+        "3": {
+          "name": "Frappe pénétrante",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM au contact qui inflige 3d6 + MAG/2 DM de vent. La cible ne peut pas utiliser sa sauvegarde d’armure et de parade."
+        },
+        "4": {
+          "name": "Marche des vents",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, une créature à 6 m, obtient un bonus de 4m de vitesse pendant 2 tours."
+        },
+        "5": {
+          "name": "Lame de vent",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM dans une zone de 12 m de long et 6 m de large, toutes les créatures touchées subissent 5d6 + MAG/2 DM de vent et doivent effectuer un test de résistance (ROB) ou subir l’état renversé."
+        },
+        "6": {
+          "name": "Barriere des vents",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, une créature à 6 m obtient un bonus de +6 en DEF contre les ATM pendant 2 tours."
+        },
+        "7": {
+          "name": "Libération",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM dans votre zone de contrôle. Toutes les créatures touchées subissent 9d6 + MAG/2 DM de vent et doivent effectuer un test de résistance (ROB) ou être repoussé de 1d6 m."
+        },
+        "8": {
+          "name": "Couloir d’air",
+          "text": "Puissance : 1 (Portée) Clés : Sort, Rituel Puissance : 7 (Vitesse) En réussissant un test de caractéristique MAG, vous créez un couloir d’air de 6m de long et 3 m de large pendant 1 tours. Vous choisissez la direction du vent au début de chaque tour. Puissance : 2 (DM) Puissance : 3 (Vitesse) Puissance : 4 (DM) Puissance : 5 (DEF) Une créature qui va dans le sens du vent obtient un bonus de 8 de vitesse, si au contraire la créature est face au vent elle doit effectuer un test de résistance (FOR) ou être ralenti pendant 1 tours."
+        },
+        "9": {
+          "name": "Frappe repoussante",
+          "text": "Clés : Sort, Attaque Puissance : 8 (DM) Vous effectuez une ATM au contact qui inflige 11d6 + MAG/2 DM de vent et doit effectuer un test de résistance (ROB) ou être repoussé de 1d6 m."
+        },
+        "10": {
+          "name": "Aspiration",
+          "text": "Clés : Sort, Rituel Puissance : 9 (PRD) En réussissant un test de caractéristique MAG, vous créez une petite tornade immobile à 6m pendant 4 tours. Quand projectile percute cette tornade, elle l’envoie sur une cible de votre choix jusqu’à une distance égal au reste de la portée de ATD avec un bonus de +10 en PRD."
+        },
+        "11": {
+          "name": "Tornade",
+          "text": "Clés : Sort, Attaque Puissance : 10 (DM) Vous effectuez une ATM dans une zone de 18 m de long et 9 m de large, toutes les créatures touchées subissent 13d6 + MAG/2 DM de vent et doivent effectuer un test de résistance (ROB) ou subir l’état dans les aires."
+        },
+        "12": {
+          "name": "Cyclone",
+          "text": "Clés : Sort, Rituel Puissance : 10 (Rayon) En réussissant un test de caractéristique MAG, vous créez un gigantesque cyclone autour de vous de 33m de rayon. L’œil du cyclone est centré sur vous et fait 6 m de rayon pendant 3 tours Toutes les créatures qui entrent ou commence son tour dans le cyclone doit effectuer un test de résistance (FOR) ou subir l’état renversé. Le cyclone est un couvert moyen."
+        }
+      },
+      "elemental": "Élémentaire Nom Avatar des vents XP PV Archétype Élémentaire Taille Très grand Vitesse Initiative DEF Magie 18m 12 5 Fascination FOR ROB HAB AGI 3 (5+) 6 (4+) 3 (5+) 8 (4+) PER INS RAI SAV 3 (5+) 4 (5+) 3 (5+) 1 (6+) AUR BAG MAG* CHA 4 (5+) 0 (_) 10 (4+) 3 (5+) PRC PRD PRM 1 1 5 Action 2 Réaction 1 Point fort Terre (6) Point faible Feu Immunité Vent, Empoisonnée, Renversé, Saignement Sauvegardes Insensible Esquive Parade Couvert Mentale Nom Précision Portée DM Main nue 2 PRC CAC 1d6 DM vent Nom Description Barriere de flamme Clés : Passif Toutes les créatures qui rentrent ou finissent leur tour dans votre zone de contrôle subissent 1d6 + MAG/2 DM de vent et doivent effectuer un test de résistance (ROB) ou subir l’état renversé. Tempête déchaînée Clés : Passif Quand vous effectuez une attaque qui n’est pas réduite par une sauvegarde, les DM de cette attaque deviennent sans limite. Tornade (C) Clés : Sort, Attaque Puissance : 10 (DM) Vous effectuez une ATM dans une zone de 18 m de long et 9 m de large, toutes les créatures touchées subissent 13d6 + MAG/2 DM de vent et doivent effectuer un test de résistance (ROB) ou subir l’état dans les aires. Frappe pénétrante (C) Clés : Sort, Attaque Puissance : 2 (DM) Vous effectuez une ATM au contact qui inflige 3d6 + MAG/2 DM de vent. La cible ne peut pas utiliser sa sauvegarde d’armure et de parade."
+    },
+    "Envoûteur": {
+      "spells": {
+        "1": {
+          "name": "Peur",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM sur une cible à 6m, elle subit 1d6 + MAG/2 DM mentaux et doit effectuer un test de résistance (INS) ou subit l’état peur."
+        },
+        "2": {
+          "name": "Sommeil",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG de difficulté égale à INS/2 d’une cible à 6m, en cas de réussite, elle subit l’état sommeil pendant 2 tours."
+        },
+        "3": {
+          "name": "Attaque mentale",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM sur une cible à 6m, elle subit 3d6 + MAG/2 DM mentaux."
+        },
+        "4": {
+          "name": "Charme",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG de difficulté égale à INS/2 d’une cible à 12m, en cas de réussite, elle subit l’état charmer pendant 4 tours."
+        },
+        "5": {
+          "name": "Folie",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM sur une cible à 30m, elle subit 1d6 + MAG/2 DM mentaux et doit effectuer un test de résistance (INS) ou subit l’état folie pendant 2 tours."
+        },
+        "6": {
+          "name": "Barriere mentale",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, une cible à 6m voit sa sauvegarde mentale amélioré de 2 pendant 6 tours."
+        },
+        "7": {
+          "name": "Surdité de masse",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM sur une zone de 3m de rayon à 12m, les créatures subissent 7d6 + MAG/2 DM mentaux et doit effectuer un test de résistance (INS) ou subir l’état sourd pendant 2 tours."
+        },
+        "8": {
+          "name": "Combat kinétique",
+          "text": "Clés : Sort, Rituel Puissance : 7 (DEF) En réussissant un test de caractéristique MAG, une cible à 6m obtient un bonus de +8 en DEF contre les ATC et ATD, pendant 3 tours. Puissance : 1 (Durée) Puissance : 2 (DM) Puissance : 3 (Durée) Puissance : 4 (Portée) Puissance : 5 (Durée) Puissance : 6 (DM)"
+        },
+        "9": {
+          "name": "Vague mentale",
+          "text": "Clés : Sort, Attaque Puissance : 8 (DM) Vous effectuez une ATM de 9m de rayon centré sur vous qui inflige 9d6 + MAG/2 DM mentaux."
+        },
+        "10": {
+          "name": "Envole télékinétique",
+          "text": "Clés : Sort, Rituel Puissance : 9 (Durée) En réussissant un test de caractéristique MAG, une cible à 18m peut léviter jusqu’à 6m de haut, pendant 10 tours."
+        },
+        "11": {
+          "name": "Zone de contrôle",
+          "text": "Clés : Sort, Rituel Puissance : 10(Durée) En réussissant un test de caractéristique MAG, vous créez une zone de 15m de rayon centré sur vous, toutes les créatures qui tente de la pénétrer ou commence leurs tours doivent effectuer un test de résistance (FOR) ou subit l’état renversé. Si la créature est déjà renversée et qu’elle a échouer le test alors elle ne peut pas se relever."
+        },
+        "12": {
+          "name": "Contrôle mentale",
+          "text": "Clés : Sort, Rituel (Durée) Puissance : 10 En réussissant un test de caractéristique MAG de difficulté égale à INS/2 d’une cible à 30m. Vous prenez son contrôle pendant 11 tours. Au début de chaque tour et quand elle subit des DM, elle peut effectuer un tes de caractéristique INS Pour se libérer. Se libérer est une piste de progression de difficulté 3 + MAG/2."
+        }
+      },
+      "elemental": "Élémentaire Nom Cauchemar XP PV Archétype Anomalie Taille Très grand Vitesse Initiative DEF Magie 18m 14 8 Fascination FOR ROB HAB AGI 1 (6+) 6 (4+) 8 (4+) 10 (4+) PER INS RAI SAV 3 (5+) 4 (5+) 3 (5+) 1 (6+) AUR BAG MAG* CHA 6 (4+) 0 (_) 10 (4+) 1 (6+) PRC PRD PRM 0 4 5 Action 2 Réaction 1 Point fort Physique (6) Point faible Magique Immunité Empoisonnée, Renversé, Saignement, Folie, Charmer, Peur Sauvegardes Insensible Esquive Parade Couvert Mentale Nom Précision Portée DM Griffe 4 PRC CAC 4d6 DM mentaux Nom Description Serre Auto-défense Mortel Présence Clés : Passif Ce passif utilise une piste de progression d’une difficulté égale à 3+ AUR/2. Au début du combat, tous les adversaires qui vous ont à portée de vue effectue un test de caractéristique INS. Vous obtenez un bonus de +1 en PRM face aux créatures qui n’ont pas atteint l’objectif de la piste de progression. Chaque créature qui échoue ce test est tétanisée et incapable d’agir sauf pour faire progresser la piste de progression. Vague mentale (C) Clés : Sort, Attaque Puissance : 8 (DM) Vous effectuez une ATM de 9m de rayon centré sur vous qui inflige 9d6 + MAG/2 DM mentaux. Zone de contrôle (C) Clés : Sort, Rituel Puissance : 10(Durée) En réussissant un test de caractéristique MAG, vous créez une zone de 15m de rayon centré sur vous, toutes les créatures qui tente de la pénétrer ou commence leurs tours doivent effectuer un test de résistance (FOR) ou subit l’état renversé. Si la créature est déjà renversée et qu’elle a échouer le test alors elle ne peut pas se relever."
+    },
+    "Illusionniste": {
+      "spells": {
+        "1": {
+          "name": "Lumière",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, vous créez une source de lumière intangible à 6m qui éclaire à 3m de rayon autour d’elle pendant 1 tours."
+        },
+        "2": {
+          "name": "Aveuglément",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM éblouissant une cible à 12m, la cible subit 1d6 + MAG/2 D6 DM magique et doit effectuer un test de résistance (ROB) ou subir l’état aveuglé pendant 1 tour."
+        },
+        "3": {
+          "name": "Arme illusoire",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, vous enchantez une arme dans votre zone de contrôle pour que celle-ci soit plus difficile à percevoir pour vos ennemis pendant 1 tours. Une attaque effectuée avec cette arme se fait avec un bonus de +3 en PRC."
+        },
+        "4": {
+          "name": "Faisceau",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM qui envoie un rayon de lumière concentré sur une cible à 12 m, la cible subit 4d6 + MAG/2 D6 DM de feu."
+        },
+        "5": {
+          "name": "Clone illusoire",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, vous créez un clone illusoire de vous pendant 6 tours. Il agit indépendamment de vous. S’il subit des DM, il disparaît."
+        },
+        "6": {
+          "name": "Flash",
+          "text": "Clés : Sort, Attaque Vous effectuez une ATM éblouissant une zone de 6m de rayon, à 36 m, les cibles subissent 1d6 + MAG/2 D6 DM magique et doivent effectuer un test de résistance (ROB) ou subir l’état aveuglé pendant 1 tour."
+        },
+        "7": {
+          "name": "Flou",
+          "text": "Clés : Sort, Rituel En réussissant un test de caractéristique MAG, vous vous entourez d’illusions visuelles vous rendant difficile à cibler pendant 7 tours. Vous obtenez une Sauvegarde d’esquive amélioré de 3."
+        },
+        "8": {
+          "name": "Feu follet",
+          "text": "Puissance : 1 (Portée) Clés : Sort, Attaque Puissance : 7 (DM) Vous effectuez une ATM qui envahit de lumière multicolore, une zone de 3m de rayon, à 18 m, les créatures qui commencent leur tour dans cette zone subissent 8d6 + MAG/2 D6 DM de feu."
+        },
+        "9": {
+          "name": "Invisibilité",
+          "text": "Clés : Sort, Rituel Puissance : 2 (PRC) Puissance : 8 (Durée) En réussissant un test de caractéristique MAG, vous distordez la lumière autour de vous et vous devenez invisible pendant 11 tours."
+        },
+        "10": {
+          "name": "Lumières dansantes",
+          "text": "Clés : Sort, Attaque Puissance : 3 (DM) Puissance : 9 (DM) Vous effectuez une ATM qui éblouit toutes les créatures dans votre zone de contrôle, les cibles subissent 10d6 + MAG/2 D6 DM magique et doivent effectuer un test de résistance (ROB) ou subir l’état aveuglé pendant 1 tour."
+        },
+        "11": {
+          "name": "Illusion Fantasmagorique",
+          "text": "Clés : Sort, Rituel Puissance : 4 (Durée) Puissance : 10 (Durée) En réussissant un test de caractéristique MAG, vous créez une illusion de 41 m³ pendant 11 tours. L’illusion est visuelle et sonore, mais ne peut pas être une créature vivante. L’illusion est tellement réelle que les créatures peuvent la toucher, l'escalader et même la manipuler ! Une créature peut utiliser une action pour identifier l’illusion en réussissant un test de caractéristique INS difficulté 3. En cas de réussite, elle peut ignorer l’illusion et passer au travers par exemple."
+        },
+        "12": {
+          "name": "Sphère chromatique",
+          "text": "Puissance : 5 (Portée) Clés : Sort, Attaque Puissance : 10 (Portée) Vous crée une sphère de lumière de couleur changeante à 18m pendant 3 tours qui éclaire à 3m de rayon. A la fin de votre tour vous effectuez une ATM sur une cible à 6m, les cibles subissent 11d6 + MAG/2 D6 DM magique. A la création de la sphère et au début de chaque tour vous pouvez changer la couleur et appliquer les effets du passif couleur d’ambiance sur toutes les créatures dans la zone d’effet de la lumière de la sphère, mais qui applique les effets inverses."
+        }
+      },
+      "elemental": "Élémentaire Nom Avatar illusoire XP PV Archétype Élémentaire Taille Très grand Vitesse Initiative DEF Magie 18m 12 5 Fascination FOR ROB HAB AGI 0 (_) 6 (4+) 8 (4+) 8 (4+) PER INS RAI SAV 3 (5+) 4 (5+) 3 (5+) 1 (6+) AUR BAG MAG* CHA 4 (5+) 0 (_) 10 (4+) 1 (3+) PRC PRD PRM 0 4 5 Action 2 Réaction 1 Immunité Physique, Mentaux, Folie, Peur, Saignement Sauvegardes Insensible Esquive Parade Couvert Mentale Nom Précision Portée DM Griffe 4 PRC CAC 4d6 DM mentaux Nom Description Mauvaise pioche Clés : Passif À chaque fois qu’une créature entre en contact avec une de vos Illusions, vous pouvez effectuer une ATM qui déclenche une décharge d’énergie qui inflige 6d6 DM magique à la créature. Clone illusoire (C) Clés : Sort, Rituel Puissance : 4 (Durée) En réussissant un test de caractéristique MAG, vous créez un clone illusoire de vous pendant 6 tours. Il agit indépendamment de vous. S’il subit des DM, il disparaît. Lumières dansantes (C) Clés : Sort, Attaque Puissance : 9 (DM) Vous effectuez une ATM qui éblouit toutes les créatures dans votre zone de contrôle, les cibles subissent 10d6 + MAG/2 D6 DM magique et doivent effectuer un test de résistance (ROB) ou subir l’état aveuglé pendant 1 tour."
+    }
+  }
+}

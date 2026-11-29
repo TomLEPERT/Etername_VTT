@@ -1,0 +1,30 @@
+<section class="bonus-pane" data-bonus-panel="states">
+  <header class="bonus-pane-heading"><div>
+    <h3>{{localize "ETERN.STATES.TITLE"}}</h3>
+    <p>{{localize "ETERN.BONUS_UI.STATES_INTRO"}}</p>
+  </div>
+  <label class="bonus-search"><span>{{localize "ETERN.BONUS_UI.SEARCH"}}</span>
+    <input type="search" class="bonus-state-search" placeholder="{{localize 'ETERN.BONUS_UI.SEARCH_HINT'}}">
+  </label></header>
+  <div class="bonus-active-strip">
+    <strong>{{localize "ETERN.BONUS_UI.ACTIVE_STATES"}}</strong>
+    {{#each activeStates as |state|}}<span class="bonus-state-chip">{{state.name}}</span>{{else}}
+    <span class="bonus-muted">{{localize "ETERN.BONUS_UI.NO_ACTIVE_STATES"}}</span>{{/each}}
+  </div>
+  <div class="bonus-state-list">
+    {{#each stateList as |state|}}
+      <article class="bonus-state-row" data-state-search="{{state.name}} {{state.category}} {{state.description}}" data-state-active="{{state.active}}">
+        <div class="bonus-state-label">
+          <div><strong>{{state.name}}</strong> <small>{{state.category}}</small></div>
+          <p>{{state.description}}</p>
+        </div>
+        <label class="bonus-state-switch"><span>{{localize "ETERN.STATES.ACTIVE"}}</span>
+          <input type="checkbox" name="system.states.{{state.id}}.active" {{#if state.active}}checked{{/if}}>
+        </label>
+        <label class="bonus-state-value"><span>{{localize "ETERN.STATES.VALUE_DURATION"}}</span>
+          <input type="number" name="system.states.{{state.id}}.value" value="{{state.value}}" step="1">
+        </label>
+      </article>
+    {{/each}}
+  </div>
+</section>

@@ -1,0 +1,17 @@
+<section class="bonus-pane" data-bonus-panel="attributes" hidden>
+  <header class="bonus-pane-heading"><div><h3>{{localize "ETERN.BONUSES.ATTRIBUTES_TITLE"}}</h3>
+  <p>{{localize "ETERN.BONUS_UI.ATTRIBUTES_INTRO"}}</p></div></header>
+  <div class="bonus-table-wrapper"><table class="bonus-table bonus-attributes-table"><thead><tr>
+    <th>{{localize "ETERN.BONUSES.ATTRIBUTE"}}</th>
+    <th>{{localize "ETERN.BONUSES.VALUE_BONUS"}}</th>
+    <th>{{localize "ETERN.BONUSES.INDEX_BONUS"}}</th>
+    <th>{{localize "ETERN.BONUSES.DICE_BONUS"}}</th>
+  </tr></thead><tbody>
+  {{#each system.attributes as |attr key|}}<tr>
+    <td><strong>{{attr.abbr}}</strong><small>{{localize attr.label}}</small></td>
+    <td><input type="number" name="system.bonuses.attributesValue.{{key}}" value="{{lookup ../system.bonuses.attributesValue key}}" step="1"></td>
+    <td><input type="number" name="system.bonuses.attributesIndex.{{key}}" value="{{lookup ../system.bonuses.attributesIndex key}}" step="1"></td>
+    <td><input type="number" min="0" max="4" name="system.bonuses.attributesDice.{{key}}" value="{{lookup ../system.bonuses.attributesDice key}}" step="1"></td>
+  </tr>{{/each}}
+  </tbody></table></div>
+</section>
