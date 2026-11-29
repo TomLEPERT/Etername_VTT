@@ -1,0 +1,29 @@
+# Dépendances
+node_modules/
+
+# Fichiers temporaires
+*.tmp
+*.bak
+__pycache__/
+
+# Système d'exploitation
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Archives de distribution
+*.zip
+
+# Fichiers confidentiels
+.env
+.env.*
+!.env.example
+
+# Fichiers temporaires LevelDB
+packs/**/LOCK
+packs/**/LOG
+packs/**/LOG.old
